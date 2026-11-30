@@ -1,35 +1,30 @@
 {
   "platform": "TopCV",
-  "timestamp": "2026-11-27T22:34:11.754998",
-  "todo_count": 40,
+  "timestamp": "2026-11-30T08:28:50.242067",
+  "todo_count": 47,
   "applied_count": 0,
   "applied_jobs": [],
   "skipped_counts": {
     "already_applied": 0,
-    "expired": 1,
+    "expired": 0,
     "cf_blocked": 0,
     "daily_limit": 0,
     "errors": 3
   },
   "skipped_details": [
     {
-      "url": "https://www.topcv.vn/viec-lam/pho-giam-doc-kinh-doanh-marketing/2174492.html",
-      "title": "Tin hết hạn / Chuyển hướng trang chủ",
-      "reason": "Tin tuyển dụng hết hạn hoặc đã đóng"
-    },
-    {
-      "url": "https://www.topcv.vn/viec-lam/giam-doc-kinh-doanh-sales-director/2357674.html",
-      "title": "Giám Đốc Kinh Doanh / Sales Director (Ngành Giáo Dục)",
+      "url": "https://www.topcv.vn/viec-lam/quan-ly-kinh-doanh-va-tuyen-sinh-thu-nhap-hap-dan-upto-35-trieu-2-nam-kinh-nghiem-ha-noi-bach-mai-tu-liem/2366643.html",
+      "title": "Quản Lý Kinh Doanh Và Tuyển Sinh - Thu Nhập Hấp Dẫn, Upto 35 Triệu - 2 Năm Kinh Nghiệm - Hà Nội (Bạch Mai, Từ Liêm)",
       "reason": "Modal ứng tuyển không mở được"
     },
     {
-      "url": "https://www.topcv.vn/viec-lam/quan-ly-kinh-doanh-thuong-mai-dien-tu-lam-viec-tai-ha-noi/2364650.html",
-      "title": "Quản Lý Kinh Doanh Thương Mại Điện Tử (Làm Việc Tại Hà Nội)",
+      "url": "https://www.topcv.vn/viec-lam/giam-doc-kinh-doanh-bat-dong-thu-nhap-tu-30-trieu-hoa-hap-dan/1531540.html",
+      "title": "Giám Đốc Kinh Doanh Bất Động ( Thu Nhập Từ 30 Triệu + Hoa Hấp Dẫn )",
       "reason": "Modal ứng tuyển không mở được"
     },
     {
-      "url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh/1876898.html",
-      "title": "Trưởng Phòng Kinh Doanh",
+      "url": "https://www.topcv.vn/viec-lam/giam-doc-kinh-doanh-du-an/2324578.html",
+      "title": "Giám Đốc Kinh Doanh Dự Án",
       "reason": "Modal ứng tuyển không mở được"
     }
   ]
