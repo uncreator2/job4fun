@@ -1,7 +1,7 @@
 {
   "platform": "TopCV",
-  "timestamp": "2026-11-30T08:28:50.242067",
-  "todo_count": 47,
+  "timestamp": "2026-11-30T10:06:35.730108",
+  "todo_count": 49,
   "applied_count": 0,
   "applied_jobs": [],
   "skipped_counts": {
@@ -13,18 +13,18 @@
   },
   "skipped_details": [
     {
-      "url": "https://www.topcv.vn/viec-lam/quan-ly-kinh-doanh-va-tuyen-sinh-thu-nhap-hap-dan-upto-35-trieu-2-nam-kinh-nghiem-ha-noi-bach-mai-tu-liem/2366643.html",
-      "title": "Quản Lý Kinh Doanh Và Tuyển Sinh - Thu Nhập Hấp Dẫn, Upto 35 Triệu - 2 Năm Kinh Nghiệm - Hà Nội (Bạch Mai, Từ Liêm)",
+      "url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-b2b/2367653.html",
+      "title": "Trưởng Phòng Kinh Doanh B2B",
       "reason": "Modal ứng tuyển không mở được"
     },
     {
-      "url": "https://www.topcv.vn/viec-lam/giam-doc-kinh-doanh-bat-dong-thu-nhap-tu-30-trieu-hoa-hap-dan/1531540.html",
-      "title": "Giám Đốc Kinh Doanh Bất Động ( Thu Nhập Từ 30 Triệu + Hoa Hấp Dẫn )",
+      "url": "https://www.topcv.vn/viec-lam/giam-doc-kinh-doanh/2368394.html",
+      "title": "Giám Đốc Kinh Doanh",
       "reason": "Modal ứng tuyển không mở được"
     },
     {
-      "url": "https://www.topcv.vn/viec-lam/giam-doc-kinh-doanh-du-an/2324578.html",
-      "title": "Giám Đốc Kinh Doanh Dự Án",
+      "url": "https://www.topcv.vn/viec-lam/giam-doc-kinh-doanh-sales-director/2357674.html",
+      "title": "Giám Đốc Kinh Doanh / Sales Director (Ngành Giáo Dục)",
       "reason": "Modal ứng tuyển không mở được"
     }
   ]

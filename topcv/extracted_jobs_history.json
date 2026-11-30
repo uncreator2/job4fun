@@ -13834,5 +13834,29 @@
     "exp": "5 năm",
     "first_extracted_at": "2026-11-30 08:27:47",
     "source_search_url": "https://www.topcv.vn/tim-viec-lam-truong-phong-kinh-doanh-tai-ha-noi-kl1?type_keyword=1&sba=1&locations=l1"
+  },
+  "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-b2b/2367653.html": {
+    "job_id": "2367653",
+    "title": "",
+    "raw_url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-b2b/2367653.html?ta_source=JobSearchList_LinkDetail&u_sr_id=BvEavbAiO3A5Mj9geyLfFDHsSULAMVt6rFFQ7Yns_1796033085",
+    "clean_url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-b2b/2367653.html",
+    "company": "CÔNG TY TNHH FUMO AUTO",
+    "salary": "35 - 50 triệu",
+    "location": "Hà Nội",
+    "exp": "3 năm",
+    "first_extracted_at": "2026-11-30 10:05:00",
+    "source_search_url": "https://www.topcv.vn/tim-viec-lam-giam-doc-kinh-doanh-tai-ha-noi-kl1?type_keyword=1&sba=1&locations=l1"
+  },
+  "https://www.topcv.vn/viec-lam/giam-doc-kinh-doanh/2368394.html": {
+    "job_id": "2368394",
+    "title": "",
+    "raw_url": "https://www.topcv.vn/viec-lam/giam-doc-kinh-doanh/2368394.html?ta_source=JobSearchList_LinkDetail&u_sr_id=BvEavbAiO3A5Mj9geyLfFDHsSULAMVt6rFFQ7Yns_1796033085",
+    "clean_url": "https://www.topcv.vn/viec-lam/giam-doc-kinh-doanh/2368394.html",
+    "company": "CÔNG TY CỔ PHẦN XUẤT NHẬP KHẨU PML GLOBAL",
+    "salary": "Thoả thuận",
+    "location": "Hà Nội",
+    "exp": "2 năm",
+    "first_extracted_at": "2026-11-30 10:05:00",
+    "source_search_url": "https://www.topcv.vn/tim-viec-lam-giam-doc-kinh-doanh-tai-ha-noi-kl1?type_keyword=1&sba=1&locations=l1"
   }
 }
