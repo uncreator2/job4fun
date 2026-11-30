@@ -5096,5 +5096,26 @@
     "title": "Giám Đốc Kinh Doanh (Mạnh B2B Hoặc Mảng Xe Điện Và Trạm Sạc Điện)",
     "applied_at": "portal_sync",
     "status": "APPLIED_PORTAL"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/pho-giam-doc-kinh-doanh-quan-12-c13p210000187id201006641.html",
+    "id": "201006641",
+    "title": "Phó Giám Đốc Kinh Doanh (Quận 12)",
+    "applied_at": "portal_sync",
+    "status": "APPLIED_PORTAL"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/truong-nhom-kinh-doanh-quan-2-c13p210000187id201005781.html",
+    "id": "201005781",
+    "title": "Trưởng Nhóm Kinh Doanh (Quận 2)",
+    "applied_at": "portal_sync",
+    "status": "APPLIED_PORTAL"
+  },
+  {
+    "url": "https://vieclam24h.vn/cham-soc-khach-hang/truong-nhom-kinh-doanh-phu-gia-huong-lieu-thuc-pham-c30p210000160id201006635.html",
+    "id": "201006635",
+    "title": "Trưởng Nhóm Kinh Doanh Phụ Gia, Hương Liệu Thực Phẩm",
+    "applied_at": "portal_sync",
+    "status": "APPLIED_PORTAL"
   }
 ]
