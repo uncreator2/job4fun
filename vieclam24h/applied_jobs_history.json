@@ -5117,5 +5117,23 @@
     "title": "Trưởng Nhóm Kinh Doanh Phụ Gia, Hương Liệu Thực Phẩm",
     "applied_at": "portal_sync",
     "status": "APPLIED_PORTAL"
+  },
+  {
+    "url": "https://vieclam24h.vn/tai-chinh-dau-tu-chung-khoan/truong-phong-kinh-doanh-lam-viec-tai-tphcm-di-lam-ngay-c18p210000187id201007369.html",
+    "id": "201007369",
+    "title": "Trưởng Phòng Kinh Doanh (Làm Việc Tại TPHCM Đi Làm Ngay)",
+    "applied_at": "portal_sync",
+    "status": "APPLIED_PORTAL"
+  },
+  {
+    "url": "https://vieclam24h.vn/khach-san-nha-hang-du-lich/quan-ly-cua-hang-c5p210000187id200802899.html",
+    "id": "200802899",
+    "title": "Quản Lý Cửa Hàng",
+    "company": "Công Ty TNHH King Sun Industry Việt Nam",
+    "salary": "15 - 20 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-11-30T19:33:58.472263",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_200802899.png"
   }
 ]
