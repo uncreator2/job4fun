@@ -1,7 +1,7 @@
 {
   "platform": "TopCV",
-  "timestamp": "2026-11-30T10:06:35.730108",
-  "todo_count": 49,
+  "timestamp": "2026-11-30T19:45:49.764999",
+  "todo_count": 50,
   "applied_count": 0,
   "applied_jobs": [],
   "skipped_counts": {
@@ -13,18 +13,18 @@
   },
   "skipped_details": [
     {
-      "url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-b2b/2367653.html",
-      "title": "Trưởng Phòng Kinh Doanh B2B",
-      "reason": "Modal ứng tuyển không mở được"
-    },
-    {
-      "url": "https://www.topcv.vn/viec-lam/giam-doc-kinh-doanh/2368394.html",
-      "title": "Giám Đốc Kinh Doanh",
+      "url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh/2368436.html",
+      "title": "Trưởng Phòng Kinh Doanh",
       "reason": "Modal ứng tuyển không mở được"
     },
     {
       "url": "https://www.topcv.vn/viec-lam/giam-doc-kinh-doanh-sales-director/2357674.html",
       "title": "Giám Đốc Kinh Doanh / Sales Director (Ngành Giáo Dục)",
+      "reason": "Modal ứng tuyển không mở được"
+    },
+    {
+      "url": "https://www.topcv.vn/viec-lam/quan-ly-kinh-doanh-thuong-mai-dien-tu-lam-viec-tai-ha-noi/2364650.html",
+      "title": "Quản Lý Kinh Doanh Thương Mại Điện Tử (Làm Việc Tại Hà Nội)",
       "reason": "Modal ứng tuyển không mở được"
     }
   ]
