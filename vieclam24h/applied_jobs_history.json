@@ -5167,5 +5167,67 @@
     "status": "APPLIED_SUCCESS",
     "applied_at": "2026-12-01T04:17:14.121874",
     "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201007790.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/hisense-quan-ly-khu-vuc-c13p210000160id201008148.html",
+    "id": "201008148",
+    "title": "Hisense - Quản Lý Khu Vực",
+    "applied_at": "portal_sync",
+    "status": "APPLIED_PORTAL"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/truong-phong-kinh-doanh-dich-vu-sau-ban-hang-khu-vuc-mien-bac-c13p210000160id201008433.html",
+    "id": "201008433",
+    "title": "Trưởng Phòng Kinh Doanh Dịch Vụ Sau Bán Hàng (Khu Vực Miền Bắc)",
+    "company": "Công Ty TNHH Giống Gia Cầm Minh Dư",
+    "salary": "Thoả thuận",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-01T17:28:02.377695",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201008433.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/giam-sat-ban-hang-du-an-c13p210000160id201008566.html",
+    "id": "201008566",
+    "title": "Giám Sát Bán Hàng Dự Án",
+    "company": "Công Ty TNHH Thương Mại Và Đầu Tư Srt Miền Bắc",
+    "salary": "Thoả thuận",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-01T17:28:21.100622",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201008566.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-si-ban-le-quan-ly-cua-hang/truong-nhom-kinh-doanh-noi-that-tai-ha-noi-luong-cung-tu-15-trieu-hoa-hong-thuong-c6p210000160id201008407.html",
+    "id": "201008407",
+    "title": "Trưởng Nhóm Kinh Doanh Nội Thất Tại Hà Nội (Lương Cứng Từ 15 Triệu + % Hoa Hồng + Thưởng)",
+    "company": "Chi nhánh Công ty Cổ phần Dược Hà Tĩnh tại Hà Nội",
+    "salary": "25 - 30 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-01T17:28:40.606767",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201008407.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-si-ban-le-quan-ly-cua-hang/truong-nhom-kinh-doanh-vat-lieu-xay-dung-tai-ha-noi-luong-cung-tu-15-trieu-hoa-hong-thuong-c6p210000160id201008410.html",
+    "id": "201008410",
+    "title": "Trưởng Nhóm Kinh Doanh Vật Liệu Xây Dựng Tại Hà Nội (Lương Cứng Từ 15 Triệu + % Hoa Hồng + Thưởng)",
+    "company": "Chi nhánh Công ty Cổ phần Dược Hà Tĩnh tại Hà Nội",
+    "salary": "25 - 30 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-01T17:28:58.900700",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201008410.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-si-ban-le-quan-ly-cua-hang/truong-nhom-kinh-doanh-thiet-bi-phong-tam-tai-ha-noi-luong-cung-tu-15-trieu-hoa-hong-thuong-c6p210000160id201008416.html",
+    "id": "201008416",
+    "title": "Trưởng Nhóm Kinh Doanh Thiết Bị Phòng Tắm Tại Hà Nội (Lương Cứng Từ 15 Triệu + % Hoa Hồng + Thưởng)",
+    "company": "Chi nhánh Công ty Cổ phần Dược Hà Tĩnh tại Hà Nội",
+    "salary": "25 - 30 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-01T17:29:16.497350",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201008416.png"
   }
 ]
