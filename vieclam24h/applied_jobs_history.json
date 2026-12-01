@@ -5135,5 +5135,37 @@
     "status": "APPLIED_SUCCESS",
     "applied_at": "2026-11-30T19:33:58.472263",
     "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_200802899.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-si-ban-le-quan-ly-cua-hang/quan-ly-cua-hang-c6p210000180id201007791.html",
+    "id": "201007791",
+    "title": "Quản Lý Cửa Hàng",
+    "applied_at": "portal_sync",
+    "status": "APPLIED_PORTAL"
+  },
+  {
+    "url": "https://vieclam24h.vn/khach-san-nha-hang-du-lich/quan-ly-cua-hang-c5p210000187id201007693.html",
+    "id": "201007693",
+    "title": "Quản Lý Cửa Hàng",
+    "applied_at": "portal_sync",
+    "status": "APPLIED_PORTAL"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-si-ban-le-quan-ly-cua-hang/cua-hang-truong-nu-di-lam-ngay-c6p210000160id201007734.html",
+    "id": "201007734",
+    "title": "Cửa Hàng Trưởng - Nữ - Đi Làm Ngay",
+    "applied_at": "portal_sync",
+    "status": "APPLIED_PORTAL"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/quan-ly-khu-vuc-asm-kenh-etc-khu-vuc-ha-noi-central-mekong-c13p210000160id201007790.html",
+    "id": "201007790",
+    "title": "Quản Lý Khu Vực (ASM) Kênh ETC - Khu Vực Hà Nội, Central, Mekong",
+    "company": "Công Ty TNHH Thời Trang Gf",
+    "salary": "25 - 45 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-01T04:17:14.121874",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201007790.png"
   }
 ]
