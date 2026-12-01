@@ -1,17 +1,44 @@
 {
   "platform": "VietnamWorks",
-  "timestamp": "2026-11-30T22:58:05.287504",
-  "todo_count": 11,
-  "applied_count": 0,
-  "applied_jobs": [],
+  "timestamp": "2026-12-01T04:23:21.273508",
+  "todo_count": 15,
+  "applied_count": 3,
+  "applied_jobs": [
+    {
+      "title": "Mới Giám đốc bán lẻ",
+      "company": "Tập Đoàn Vàng Bạc Đá Quý DOJI",
+      "url": "https://www.vietnamworks.com/giam-doc-ban-le-1796094894112410636-2137150-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2137150.png"
+    },
+    {
+      "title": "Mới Business Solutions Manager",
+      "company": "FUJIFILM Business Innovation Vietnam",
+      "url": "https://www.vietnamworks.com/business-solutions-manager-1796093652585633693-2137135-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2137135.png"
+    },
+    {
+      "title": "Mới Giám Đốc Kinh Doanh Logistics",
+      "company": "Navigos Search",
+      "url": "https://www.vietnamworks.com/giam-doc-kinh-doanh-logistics-5-2137134-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2137134.png"
+    }
+  ],
   "skipped_counts": {
-    "already_applied": 0,
+    "already_applied": 1,
     "expired": 0,
     "cf_blocked": 0,
     "daily_limit": 0,
     "errors": 11
   },
   "skipped_details": [
+    {
+      "url": "https://www.vietnamworks.com/nhan-vien-kinh-doanh-phat-trien-dai-ly-sam-lop-o-to-1796092982179589033-2130682-jv",
+      "title": "Nhân viên Kinh doanh Phát triển Đại lý – Săm lốp ô tô",
+      "reason": "Đã ứng tuyển trước đó"
+    },
     {
       "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-logistics-2131359-jv/",
       "title": "Trưởng Phòng Kinh Doanh Logistics",
@@ -30,7 +57,7 @@
     {
       "url": "https://www.vietnamworks.com/giam-djoc-khach-hang-trong-djiem-uu-tien-kinh-nghiem-thuc-chien-kenh-etc-2118186-jv/",
       "title": "Giám Đốc Khách Hàng Trọng Điểm (Ưu Tiên Kinh Nghiệm Thực Chiến Kênh ETC)",
-      "reason": "EXPIRED"
+      "reason": "NO_BUTTON"
     },
     {
       "url": "https://www.vietnamworks.com/koc-booking-operator-meta-tiktok-shop-2123569-jv",
@@ -40,12 +67,12 @@
     {
       "url": "https://www.vietnamworks.com/truong-phong-quan-tri-rui-ro-tin-dung-ban-le-khoi-quan-tri-rui-ro-2104854-jv",
       "title": "Trưởng Phòng Quản Trị Rủi Ro Tín Dụng Bán Lẻ - Khối Quản Trị Rủi Ro",
-      "reason": "EXPIRED"
+      "reason": "NO_BUTTON"
     },
     {
       "url": "https://www.vietnamworks.com/destination-expert-taiwan-or-thailand-or-oceania-2097215-jv",
       "title": "Destination Expert (Taiwan Or Thailand Or Oceania)",
-      "reason": "EXPIRED"
+      "reason": "NO_BUTTON"
     },
     {
       "url": "https://www.vietnamworks.com/quan-ly-kinh-doanh-sales-manager-mang-khach-san-nghi-duong-2096276-jv",
@@ -55,17 +82,17 @@
     {
       "url": "https://www.vietnamworks.com/chuyen-vien-kinh-doanh-tieng-trung-nhat-2096265-jv",
       "title": "Chuyên Viên Kinh Doanh (Tiếng Trung / Nhật)",
-      "reason": "EXPIRED"
+      "reason": "NO_BUTTON"
     },
     {
       "url": "https://www.vietnamworks.com/chuyen-vien-thuc-day-kinh-doanh--2101117-jv",
       "title": "Chuyên Viên Thúc Đẩy Kinh Doanh",
-      "reason": "EXPIRED"
+      "reason": "NO_BUTTON"
     },
     {
       "url": "https://www.vietnamworks.com/product-marketing-manager-2084750-jv/",
       "title": "Product Marketing Manager",
-      "reason": "EXPIRED"
+      "reason": "NO_BUTTON"
     }
   ]
 }
