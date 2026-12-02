@@ -14002,5 +14002,41 @@
     "exp": "3 năm",
     "first_extracted_at": "2026-12-01 17:42:35",
     "source_search_url": "https://www.topcv.vn/tim-viec-lam-truong-phong-kinh-doanh-tai-ha-noi-kl1?type_keyword=1&sba=1&locations=l1"
+  },
+  "https://www.topcv.vn/viec-lam/sales-manager/2370103.html": {
+    "job_id": "2370103",
+    "title": "",
+    "raw_url": "https://www.topcv.vn/viec-lam/sales-manager/2370103.html?ta_source=JobSearchList_LinkDetail&u_sr_id=BvEavbAiO3A5Mj9geyLfFDHsSULAMVt6rFFQ7Yns_1796181537",
+    "clean_url": "https://www.topcv.vn/viec-lam/sales-manager/2370103.html",
+    "company": "CÔNG TY TNHH GL EVENTS VIỆT NAM",
+    "salary": "Thoả thuận",
+    "location": "Hà Nội",
+    "exp": "5 năm",
+    "first_extracted_at": "2026-12-02 03:19:18",
+    "source_search_url": "https://www.topcv.vn/tim-viec-lam-giam-doc-kinh-doanh-tai-ha-noi-kl1?type_keyword=1&sba=1&locations=l1"
+  },
+  "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-asm/1233715.html": {
+    "job_id": "1233715",
+    "title": "",
+    "raw_url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-asm/1233715.html?ta_source=JobSearchList_LinkDetail&u_sr_id=BvEavbAiO3A5Mj9geyLfFDHsSULAMVt6rFFQ7Yns_1796181613",
+    "clean_url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-asm/1233715.html",
+    "company": "CÔNG TY TNHH THANG MÁY PACIFIC",
+    "salary": "30 - 50 triệu",
+    "location": "Hà Nội & 2 nơi khác",
+    "exp": "2 năm",
+    "first_extracted_at": "2026-12-02 03:20:32",
+    "source_search_url": "https://www.topcv.vn/tim-viec-lam-truong-phong-kinh-doanh-tai-ha-noi-kl1?type_keyword=1&sba=1&locations=l1"
+  },
+  "https://www.topcv.vn/viec-lam/dieu-hanh-phat-trien-kinh-doanh-vi-dien-tu-umoney/2370186.html": {
+    "job_id": "2370186",
+    "title": "",
+    "raw_url": "https://www.topcv.vn/viec-lam/dieu-hanh-phat-trien-kinh-doanh-vi-dien-tu-umoney/2370186.html?ta_source=JobSearchList_LinkDetail&u_sr_id=BvEavbAiO3A5Mj9geyLfFDHsSULAMVt6rFFQ7Yns_1796181637",
+    "clean_url": "https://www.topcv.vn/viec-lam/dieu-hanh-phat-trien-kinh-doanh-vi-dien-tu-umoney/2370186.html",
+    "company": "CÔNG TY CỔ PHẦN ĐẦU TƯ QUỐC TẾ DGLOBAL",
+    "salary": "Thoả thuận",
+    "location": "Nước Ngoài",
+    "exp": "2 năm",
+    "first_extracted_at": "2026-12-02 03:20:53",
+    "source_search_url": "https://www.topcv.vn/tim-viec-lam-kinh-doanh-tai-nuoc-ngoai-kl100?type_keyword=1&sba=1&locations=l100_l10001_l10002&saturday_status=0"
   }
 }

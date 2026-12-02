@@ -1,7 +1,7 @@
 {
   "platform": "TopCV",
-  "timestamp": "2026-12-01T17:43:40.652999",
-  "todo_count": 61,
+  "timestamp": "2026-12-02T03:21:31.536318",
+  "todo_count": 64,
   "applied_count": 0,
   "applied_jobs": [],
   "skipped_counts": {
@@ -13,18 +13,18 @@
   },
   "skipped_details": [
     {
-      "url": "https://www.topcv.vn/viec-lam/leader-sale-truong-nhom-kinh-doanh/1203448.html",
-      "title": "Leader Sale- Trưởng Nhóm Kinh Doanh",
-      "reason": "Modal ứng tuyển không mở được"
-    },
-    {
-      "url": "https://www.topcv.vn/viec-lam/truong-phong-sale-online-du-lich/2352351.html",
-      "title": "Trưởng Phòng Sale Online Du Lịch",
-      "reason": "Modal ứng tuyển không mở được"
-    },
-    {
-      "url": "https://www.topcv.vn/viec-lam/sales-manager/2369916.html",
+      "url": "https://www.topcv.vn/viec-lam/sales-manager/2370103.html",
       "title": "Sales Manager",
+      "reason": "Modal ứng tuyển không mở được"
+    },
+    {
+      "url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-asm/1233715.html",
+      "title": "Trưởng Phòng Kinh Doanh - ASM",
+      "reason": "Modal ứng tuyển không mở được"
+    },
+    {
+      "url": "https://www.topcv.vn/viec-lam/dieu-hanh-phat-trien-kinh-doanh-vi-dien-tu-umoney/2370186.html",
+      "title": "Điều Hành Phát Triển Kinh Doanh Ví Điện Tử UMoney",
       "reason": "Modal ứng tuyển không mở được"
     }
   ]
