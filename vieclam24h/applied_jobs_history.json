@@ -5333,5 +5333,12 @@
     "status": "APPLIED_SUCCESS",
     "applied_at": "2026-12-02T12:04:41.519692",
     "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201009829.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/giam-doc-kinh-doanh-nganh-bao-hiem-c13p210000187id201009246.html",
+    "id": "201009246",
+    "title": "Giám Đốc Kinh Doanh (Ngành Bảo Hiểm)",
+    "applied_at": "portal_sync",
+    "status": "APPLIED_PORTAL"
   }
 ]

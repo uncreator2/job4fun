@@ -1,17 +1,9 @@
 {
   "platform": "Vieclam24h",
-  "timestamp": "2026-12-02T12:04:10.113356",
-  "todo_count": 2,
-  "applied_count": 1,
-  "applied_jobs": [
-    {
-      "title": "Phó Giám Đốc Kinh Doanh Kênh Phân Phối - Thị Trường Miền Bắc",
-      "company": "Công Ty TNHH Hồng Đạt",
-      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/pho-giam-doc-kinh-doanh-kenh-phan-phoi-thi-truong-mien-bac-c13p210000160id201009829.html",
-      "status": "APPLIED_SUCCESS",
-      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201009829.png"
-    }
-  ],
+  "timestamp": "2026-12-02T22:46:45.541572",
+  "todo_count": 1,
+  "applied_count": 0,
+  "applied_jobs": [],
   "skipped_counts": {
     "already_applied": 0,
     "expired": 0,
