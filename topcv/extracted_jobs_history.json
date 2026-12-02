@@ -14038,5 +14038,29 @@
     "exp": "2 năm",
     "first_extracted_at": "2026-12-02 03:20:53",
     "source_search_url": "https://www.topcv.vn/tim-viec-lam-kinh-doanh-tai-nuoc-ngoai-kl100?type_keyword=1&sba=1&locations=l100_l10001_l10002&saturday_status=0"
+  },
+  "https://www.topcv.vn/viec-lam/giam-doc-kinh-doanh/2346146.html": {
+    "job_id": "2346146",
+    "title": "",
+    "raw_url": "https://www.topcv.vn/viec-lam/giam-doc-kinh-doanh/2346146.html?ta_source=JobSearchList_LinkDetail&u_sr_id=BvEavbAiO3A5Mj9geyLfFDHsSULAMVt6rFFQ7Yns_1796196682",
+    "clean_url": "https://www.topcv.vn/viec-lam/giam-doc-kinh-doanh/2346146.html",
+    "company": "CÔNG TY CỔ PHẦN Ô TÔ THƯƠNG MẠI QUỐC TẾ VIỆT",
+    "salary": "50 - 100 triệu",
+    "location": "Hà Nội",
+    "exp": "3 năm",
+    "first_extracted_at": "2026-12-02 07:31:40",
+    "source_search_url": "https://www.topcv.vn/tim-viec-lam-giam-doc-kinh-doanh-tai-ha-noi-kl1?type_keyword=1&sba=1&locations=l1"
+  },
+  "https://www.topcv.vn/viec-lam/giam-doc-kinh-doanh-khu-vuc-quan-ly-vung-nganh-xe-dien-luong-co-ban-tu-20m-thang/2349754.html": {
+    "job_id": "2349754",
+    "title": "",
+    "raw_url": "https://www.topcv.vn/viec-lam/giam-doc-kinh-doanh-khu-vuc-quan-ly-vung-nganh-xe-dien-luong-co-ban-tu-20m-thang/2349754.html?ta_source=JobSearchList_LinkDetail&u_sr_id=BvEavbAiO3A5Mj9geyLfFDHsSULAMVt6rFFQ7Yns_1796196682",
+    "clean_url": "https://www.topcv.vn/viec-lam/giam-doc-kinh-doanh-khu-vuc-quan-ly-vung-nganh-xe-dien-luong-co-ban-tu-20m-thang/2349754.html",
+    "company": "CÔNG TY TNHH SẢN XUẤT, LẮP RÁP TUẤN NGHĨA",
+    "salary": "25 - 35 triệu",
+    "location": "Hà Nội",
+    "exp": "2 năm",
+    "first_extracted_at": "2026-12-02 07:31:40",
+    "source_search_url": "https://www.topcv.vn/tim-viec-lam-giam-doc-kinh-doanh-tai-ha-noi-kl1?type_keyword=1&sba=1&locations=l1"
   }
 }
