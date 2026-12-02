@@ -3088,5 +3088,25 @@
     "location": "Hà Nội",
     "source": "vieclam24h",
     "crawled_at": "2026-12-01T17:26:34.938201"
+  },
+  {
+    "id": "201009151",
+    "title": "Trưởng Phòng Đăng Ký Thuốc",
+    "url": "https://vieclam24h.vn/duoc-pham/truong-phong-dang-ky-thuoc-c42p210000160id201009151.html",
+    "company": "Công Ty TNHH Dược Phẩm Rồng Vàng",
+    "salary": "15 - 25 triệu",
+    "location": "Hà Nội",
+    "source": "vieclam24h",
+    "crawled_at": "2026-12-02T03:07:23.717519"
+  },
+  {
+    "id": "201009114",
+    "title": "Quản Lý Hệ Thống Phân Phối - Đi Làm Ngay",
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/quan-ly-he-thong-phan-phoi-di-lam-ngay-c13p210000160id201009114.html",
+    "company": "Công Ty TNHH Nhà Máy Bia Heineken Việt Nam",
+    "salary": "15 - 25 triệu",
+    "location": "Hà Nội",
+    "source": "vieclam24h",
+    "crawled_at": "2026-12-02T03:07:29.419746"
   }
 ]

@@ -1,43 +1,15 @@
 {
   "platform": "Vieclam24h",
-  "timestamp": "2026-12-01T17:27:30.867727",
-  "todo_count": 6,
-  "applied_count": 5,
+  "timestamp": "2026-12-02T03:08:26.646564",
+  "todo_count": 2,
+  "applied_count": 1,
   "applied_jobs": [
     {
-      "title": "Trưởng Phòng Kinh Doanh Dịch Vụ Sau Bán Hàng (Khu Vực Miền Bắc)",
-      "company": "Công Ty TNHH Giống Gia Cầm Minh Dư",
-      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/truong-phong-kinh-doanh-dich-vu-sau-ban-hang-khu-vuc-mien-bac-c13p210000160id201008433.html",
+      "title": "Trưởng Phòng Đăng Ký Thuốc",
+      "company": "Công Ty TNHH Dược Phẩm Rồng Vàng",
+      "url": "https://vieclam24h.vn/duoc-pham/truong-phong-dang-ky-thuoc-c42p210000160id201009151.html",
       "status": "APPLIED_SUCCESS",
-      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201008433.png"
-    },
-    {
-      "title": "Giám Sát Bán Hàng Dự Án",
-      "company": "Công Ty TNHH Thương Mại Và Đầu Tư Srt Miền Bắc",
-      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/giam-sat-ban-hang-du-an-c13p210000160id201008566.html",
-      "status": "APPLIED_SUCCESS",
-      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201008566.png"
-    },
-    {
-      "title": "Trưởng Nhóm Kinh Doanh Nội Thất Tại Hà Nội (Lương Cứng Từ 15 Triệu + % Hoa Hồng + Thưởng)",
-      "company": "Chi nhánh Công ty Cổ phần Dược Hà Tĩnh tại Hà Nội",
-      "url": "https://vieclam24h.vn/ban-si-ban-le-quan-ly-cua-hang/truong-nhom-kinh-doanh-noi-that-tai-ha-noi-luong-cung-tu-15-trieu-hoa-hong-thuong-c6p210000160id201008407.html",
-      "status": "APPLIED_SUCCESS",
-      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201008407.png"
-    },
-    {
-      "title": "Trưởng Nhóm Kinh Doanh Vật Liệu Xây Dựng Tại Hà Nội (Lương Cứng Từ 15 Triệu + % Hoa Hồng + Thưởng)",
-      "company": "Chi nhánh Công ty Cổ phần Dược Hà Tĩnh tại Hà Nội",
-      "url": "https://vieclam24h.vn/ban-si-ban-le-quan-ly-cua-hang/truong-nhom-kinh-doanh-vat-lieu-xay-dung-tai-ha-noi-luong-cung-tu-15-trieu-hoa-hong-thuong-c6p210000160id201008410.html",
-      "status": "APPLIED_SUCCESS",
-      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201008410.png"
-    },
-    {
-      "title": "Trưởng Nhóm Kinh Doanh Thiết Bị Phòng Tắm Tại Hà Nội (Lương Cứng Từ 15 Triệu + % Hoa Hồng + Thưởng)",
-      "company": "Chi nhánh Công ty Cổ phần Dược Hà Tĩnh tại Hà Nội",
-      "url": "https://vieclam24h.vn/ban-si-ban-le-quan-ly-cua-hang/truong-nhom-kinh-doanh-thiet-bi-phong-tam-tai-ha-noi-luong-cung-tu-15-trieu-hoa-hong-thuong-c6p210000160id201008416.html",
-      "status": "APPLIED_SUCCESS",
-      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201008416.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201009151.png"
     }
   ],
   "skipped_counts": {

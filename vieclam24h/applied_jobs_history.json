@@ -5229,5 +5229,37 @@
     "status": "APPLIED_SUCCESS",
     "applied_at": "2026-12-01T17:29:16.497350",
     "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201008416.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/nhan-vien-kinh-doanh-may-moc-thiet-bi-san-xuat-luong-cung-12-18-trieu-thuong-doanh-so-c13p210000160id201009028.html",
+    "id": "201009028",
+    "title": "Nhân Viên Kinh Doanh Máy Móc, Thiết Bị Sản Xuất (Lương Cứng 12-18 Triệu + Thưởng Doanh Số)",
+    "applied_at": "portal_sync",
+    "status": "APPLIED_PORTAL"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/quan-ly-he-thong-phan-phoi-di-lam-ngay-c13p210000160id201009114.html",
+    "id": "201009114",
+    "title": "Quản Lý Hệ Thống Phân Phối - Đi Làm Ngay",
+    "applied_at": "portal_sync",
+    "status": "APPLIED_PORTAL"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/nhan-vien-kinh-doanh-tai-ha-noi-tu-25-30-tuoi-thu-nhap-toi-14-trieu-c13p210000160id201006946.html",
+    "id": "201006946",
+    "title": "Nhân Viên Kinh Doanh Tại Hà Nội, Từ 25-30 Tuổi (Thu Nhập Tới 14 Triệu)",
+    "applied_at": "portal_sync",
+    "status": "APPLIED_PORTAL"
+  },
+  {
+    "url": "https://vieclam24h.vn/duoc-pham/truong-phong-dang-ky-thuoc-c42p210000160id201009151.html",
+    "id": "201009151",
+    "title": "Trưởng Phòng Đăng Ký Thuốc",
+    "company": "Công Ty TNHH Dược Phẩm Rồng Vàng",
+    "salary": "15 - 25 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-02T03:08:59.210317",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201009151.png"
   }
 ]
