@@ -1,13 +1,31 @@
 {
   "platform": "CareerViet",
-  "timestamp": "2026-12-02T03:05:54.522189",
-  "todo_count": 1,
-  "applied_count": 1,
+  "timestamp": "2026-12-02T11:59:57.694919",
+  "todo_count": 4,
+  "applied_count": 4,
   "applied_jobs": [
     {
-      "title": "Sales Manager - Đống Đa, Hà Nội 29106",
-      "company": "Công Ty TNHH Reeracoen Việt Nam",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/sales-manager-dong-da-ha-noi-29106.35C8F775.html",
+      "title": "Phó Giám đốc Kinh doanh",
+      "company": "Công ty cổ phần văn phòng phẩm Hồng Hà",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/pho-giam-doc-kinh-doanh.35C8F958.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "Trưởng Phòng Kinh doanh",
+      "company": "Công ty TNHH Kinh doanh Bất động sản MIK Home",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh.35C8F935.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "M&A MANAGER",
+      "company": "Công Ty TNHH ONE-VALUE Việt Nam",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/m-a-manager.35C8F901.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "Account Manager ( Junior/Middle/Senior)",
+      "company": "Công ty TNHH Viettel - CHT",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/account-manager-junior-middle-senior.35C8F64E.html",
       "status": "APPLIED_OK"
     }
   ],
