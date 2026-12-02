@@ -1,29 +1,15 @@
 {
   "platform": "Vieclam24h",
-  "timestamp": "2026-12-02T07:16:11.928753",
-  "todo_count": 4,
-  "applied_count": 3,
+  "timestamp": "2026-12-02T12:04:10.113356",
+  "todo_count": 2,
+  "applied_count": 1,
   "applied_jobs": [
     {
-      "title": "Giám Đốc Chi Nhánh - Showroom / Kinh Doanh Ô Tô (Hà Nôi)",
-      "company": "Công Ty TNHH Giống Gia Cầm Minh Dư",
-      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/giam-doc-chi-nhanh-showroom-kinh-doanh-o-to-ha-noi-c13p210000160id201009220.html",
+      "title": "Phó Giám Đốc Kinh Doanh Kênh Phân Phối - Thị Trường Miền Bắc",
+      "company": "Công Ty TNHH Hồng Đạt",
+      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/pho-giam-doc-kinh-doanh-kenh-phan-phoi-thi-truong-mien-bac-c13p210000160id201009829.html",
       "status": "APPLIED_SUCCESS",
-      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201009220.png"
-    },
-    {
-      "title": "Trưởng Phòng Trade Marketing - Chuỗi Winmart+",
-      "company": "Công Ty TNHH Nhà Máy Bia Heineken Việt Nam",
-      "url": "https://vieclam24h.vn/marketing/truong-phong-trade-marketing-chuoi-winmart-c12p210000160id201008436.html",
-      "status": "APPLIED_SUCCESS",
-      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201008436.png"
-    },
-    {
-      "title": "Trưởng Nhóm Vận Hành Sàn Tmđt - Leader Ecom",
-      "company": "Công Ty TNHH Core HR Solution Việt Nam",
-      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/truong-nhom-van-hanh-san-tmdt-leader-ecom-c13p210000160id201008745.html",
-      "status": "APPLIED_SUCCESS",
-      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201008745.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201009829.png"
     }
   ],
   "skipped_counts": {
