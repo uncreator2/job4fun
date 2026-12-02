@@ -1,43 +1,36 @@
 {
   "platform": "VietnamWorks",
-  "timestamp": "2026-12-01T17:33:22.123320",
-  "todo_count": 16,
-  "applied_count": 5,
+  "timestamp": "2026-12-02T03:14:02.608250",
+  "todo_count": 15,
+  "applied_count": 4,
   "applied_jobs": [
     {
-      "title": "Mới Quản Lý Sản Xuất",
-      "company": "CÔNG TY TNHH NEW WING INTERCONNECT TECHNOLOGY (BẮC GIANG)",
-      "url": "https://www.vietnamworks.com/quan-ly-san-xuat-1796118026952611469-2137361-jv",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2137361.png"
-    },
-    {
-      "title": "Mới Quản Lý Kinh Doanh Vùng (Ô Tô/ Xe Máy)",
-      "company": "Vinfast Global",
-      "url": "https://www.vietnamworks.com/quan-ly-kinh-doanh-vung-o-to-xe-may-1796117972105832222-2137398-jv",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2137398.png"
-    },
-    {
-      "title": "Chuyên Viên Cao Cấp/Chuyên Gia Sản Phẩm; Giải Pháp Kinh Doanh (Quản Lý Dòng Tiền) - Cash Sales Specialist - Khối Khách Hàng Doanh Nghiệp",
-      "company": "Ngân Hàng TMCP Quốc Dân ( NCB )",
-      "url": "https://www.vietnamworks.com/chuyen-vien-cao-cap-chuyen-gia-san-pham-giai-phap-kinh-doanh-quan-ly-dong-tien-cash-sales-specialist-khoi-khach-hang-doanh-nghiep-1796014842055662712-2136509-jv",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2136509.png"
-    },
-    {
-      "title": "Senior Manager, Sales (Insurance Field)",
+      "title": "Trưởng Văn Phòng Đại Diện Tại Philippines (Chief Representative)",
       "company": "Navigos Search",
-      "url": "https://www.vietnamworks.com/senior-manager-sales-insurance-field-2136287-jv",
+      "url": "https://www.vietnamworks.com/truong-van-phong-dai-dien-tai-philippines-chief-representative-2135851-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2136287.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2135851.png"
     },
     {
-      "title": "Sales/ BD Manager - Chinese Market",
-      "company": "Navigos Search",
-      "url": "https://www.vietnamworks.com/sales-bd-manager-chinese-market-2131052-jv",
+      "title": "Phó Phòng Kinh Doanh",
+      "company": "",
+      "url": "https://www.vietnamworks.com/pho-phong-kinh-doanh-1796178435555469541-2133170-jv/",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2131052.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1796181259.png"
+    },
+    {
+      "title": "Trưởng Phòng Kinh Doanh Dịch Vụ Sau Bán Hàng (Khu Vực Miền Bắc)",
+      "company": "Công Ty TNHH Hữu Toàn Group",
+      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-dich-vu-sau-ban-hang-khu-vuc-mien-bac-1796111646301228152-2137306-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2137306.png"
+    },
+    {
+      "title": "Sales Director | Giám Đốc Kinh Doanh",
+      "company": "CÔNG TY TNHH UNIVERSAL ENGINEERING CORPORATION",
+      "url": "https://www.vietnamworks.com/sales-director-giam-doc-kinh-doanh-1796122715895835136-2137457-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2137457.png"
     }
   ],
   "skipped_counts": {
