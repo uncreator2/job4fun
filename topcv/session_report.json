@@ -1,7 +1,7 @@
 {
   "platform": "TopCV",
-  "timestamp": "2026-12-02T07:33:36.353962",
-  "todo_count": 66,
+  "timestamp": "2026-12-02T12:16:39.979870",
+  "todo_count": 71,
   "applied_count": 0,
   "applied_jobs": [],
   "skipped_counts": {
@@ -13,18 +13,18 @@
   },
   "skipped_details": [
     {
-      "url": "https://www.topcv.vn/viec-lam/giam-doc-kinh-doanh/2346146.html",
+      "url": "https://www.topcv.vn/viec-lam/sales-manager-thu-nhap-hap-dan/2369916.html",
+      "title": "Sales Manager - Thu Nhập Hấp Dẫn",
+      "reason": "Modal ứng tuyển không mở được"
+    },
+    {
+      "url": "https://www.topcv.vn/viec-lam/giam-doc-kinh-doanh-mien/2368611.html",
+      "title": "Giám Đốc Kinh Doanh Miền",
+      "reason": "Modal ứng tuyển không mở được"
+    },
+    {
+      "url": "https://www.topcv.vn/viec-lam/giam-doc-kinh-doanh/2068788.html",
       "title": "Giám Đốc Kinh Doanh",
-      "reason": "Modal ứng tuyển không mở được"
-    },
-    {
-      "url": "https://www.topcv.vn/viec-lam/giam-doc-kinh-doanh-khu-vuc-quan-ly-vung-nganh-xe-dien-luong-co-ban-tu-20m-thang/2349754.html",
-      "title": "Giám Đốc Kinh Doanh Khu Vực / Quản Lý Vùng - Ngành Xe Điện, Lương Cơ Bản Từ 20M/Tháng",
-      "reason": "Modal ứng tuyển không mở được"
-    },
-    {
-      "url": "https://www.topcv.vn/viec-lam/giam-doc-kinh-doanh-sales-director/2357674.html",
-      "title": "Giám Đốc Kinh Doanh / Sales Director (Ngành Giáo Dục)",
       "reason": "Modal ứng tuyển không mở được"
     }
   ]
