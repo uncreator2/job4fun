@@ -14242,5 +14242,29 @@
     "exp": "3 năm",
     "first_extracted_at": "2026-12-03 12:15:31",
     "source_search_url": "https://www.topcv.vn/tim-viec-lam-truong-phong-kinh-doanh-tai-ha-noi-kl1?type_keyword=1&sba=1&locations=l1"
+  },
+  "https://www.topcv.vn/viec-lam/business-development-manager-partner/2371956.html": {
+    "job_id": "2371956",
+    "title": "",
+    "raw_url": "https://www.topcv.vn/viec-lam/business-development-manager-partner/2371956.html?ta_source=JobSearchList_LinkDetail&u_sr_id=BvEavbAiO3A5Mj9geyLfFDHsSULAMVt6rFFQ7Yns_1796314726",
+    "clean_url": "https://www.topcv.vn/viec-lam/business-development-manager-partner/2371956.html",
+    "company": "CÔNG TY TNHH GIẢI PHÁP SỐ SAVIS",
+    "salary": "Thoả thuận",
+    "location": "Hà Nội",
+    "exp": "3 năm",
+    "first_extracted_at": "2026-12-03 16:19:04",
+    "source_search_url": "https://www.topcv.vn/tim-viec-lam-giam-doc-kinh-doanh-tai-ha-noi-kl1?type_keyword=1&sba=1&locations=l1"
+  },
+  "https://www.topcv.vn/viec-lam/giam-sat-kinh-doanh-truong-nhom-kinh-doanh/2371908.html": {
+    "job_id": "2371908",
+    "title": "",
+    "raw_url": "https://www.topcv.vn/viec-lam/giam-sat-kinh-doanh-truong-nhom-kinh-doanh/2371908.html?ta_source=JobSearchList_LinkDetail&u_sr_id=BvEavbAiO3A5Mj9geyLfFDHsSULAMVt6rFFQ7Yns_1796314726",
+    "clean_url": "https://www.topcv.vn/viec-lam/giam-sat-kinh-doanh-truong-nhom-kinh-doanh/2371908.html",
+    "company": "CÔNG TY TNHH CƠ KHÍ ÔTÔ AN THÁI",
+    "salary": "11 - 20 triệu",
+    "location": "Hà Nội, Hưng Yên",
+    "exp": "1 năm",
+    "first_extracted_at": "2026-12-03 16:19:04",
+    "source_search_url": "https://www.topcv.vn/tim-viec-lam-giam-doc-kinh-doanh-tai-ha-noi-kl1?type_keyword=1&sba=1&locations=l1"
   }
 }
