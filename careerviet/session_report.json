@@ -1,43 +1,13 @@
 {
   "platform": "CareerViet",
-  "timestamp": "2026-12-03T07:51:42.098770",
-  "todo_count": 6,
-  "applied_count": 6,
+  "timestamp": "2026-12-03T12:01:21.876739",
+  "todo_count": 1,
+  "applied_count": 1,
   "applied_jobs": [
     {
-      "title": "Phó Tổng Giám Đốc Khối Kinh Doanh",
-      "company": "Công ty Cổ phần Tập đoàn Meey Land",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/pho-tong-giam-doc-khoi-kinh-doanh.35C8F730.html",
-      "status": "APPLIED_OK"
-    },
-    {
-      "title": "Sales Manager",
-      "company": "Kale Technologies Pte. Ltd",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/sales-manager.35C8F01D.html",
-      "status": "APPLIED_OK"
-    },
-    {
-      "title": "Giám Đốc Kinh Doanh (Chuỗi: VinWonders)",
-      "company": "VinWonders",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-kinh-doanh-chuoi-vinwonders.35C8F9CE.html",
-      "status": "APPLIED_OK"
-    },
-    {
-      "title": "Giám đốc Kinh doanh (Chuỗi: Vinpearl Golf)",
-      "company": "Vinpearl",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-kinh-doanh-chuoi-vinpearl-golf.35C8F9E3.html",
-      "status": "APPLIED_OK"
-    },
-    {
-      "title": "Trưởng Phòng Nhân Sự ( Sàn Bất Động Sản )",
-      "company": "CÔNG TY CỔ PHẦN TẬP ĐOÀN ONSEN FUJI",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-nhan-su-san-bat-dong-san.35C8FA71.html",
-      "status": "APPLIED_OK"
-    },
-    {
-      "title": "Giám Sát Kinh Doanh Khu Vực (Thời Trang Thể Thao)",
-      "company": "CÔNG TY TNHH ANTA SPORTS VIỆT NAM",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-sat-kinh-doanh-khu-vuc-thoi-trang-the-thao.35C8F9DA.html",
+      "title": "Trưởng phòng Kinh doanh (Mảng đồng Phục)",
+      "company": "Công Ty Cổ Phần Tập Đoàn Thời Trang Việt Nam",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-mang-dong-phuc.35C8FB4E.html",
       "status": "APPLIED_OK"
     }
   ],
