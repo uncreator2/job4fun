@@ -5340,5 +5340,16 @@
     "title": "Giám Đốc Kinh Doanh (Ngành Bảo Hiểm)",
     "applied_at": "portal_sync",
     "status": "APPLIED_PORTAL"
+  },
+  {
+    "url": "https://vieclam24h.vn/marketing/giam-doc-marketing-c12p210000160id201007926.html",
+    "id": "201007926",
+    "title": "Giám Đốc Marketing",
+    "company": "Công Ty TNHH Thương Mại Và Đầu Tư Srt Miền Bắc",
+    "salary": "Thoả thuận",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-03T07:57:33.087790",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201007926.png"
   }
 ]

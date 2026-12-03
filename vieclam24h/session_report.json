@@ -1,9 +1,17 @@
 {
   "platform": "Vieclam24h",
-  "timestamp": "2026-12-02T22:46:45.541572",
-  "todo_count": 1,
-  "applied_count": 0,
-  "applied_jobs": [],
+  "timestamp": "2026-12-03T07:56:58.448109",
+  "todo_count": 2,
+  "applied_count": 1,
+  "applied_jobs": [
+    {
+      "title": "Giám Đốc Marketing",
+      "company": "Công Ty TNHH Thương Mại Và Đầu Tư Srt Miền Bắc",
+      "url": "https://vieclam24h.vn/marketing/giam-doc-marketing-c12p210000160id201007926.html",
+      "status": "APPLIED_SUCCESS",
+      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201007926.png"
+    }
+  ],
   "skipped_counts": {
     "already_applied": 0,
     "expired": 0,
