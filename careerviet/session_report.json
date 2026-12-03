@@ -1,31 +1,43 @@
 {
   "platform": "CareerViet",
-  "timestamp": "2026-12-02T11:59:57.694919",
-  "todo_count": 4,
-  "applied_count": 4,
+  "timestamp": "2026-12-03T07:51:42.098770",
+  "todo_count": 6,
+  "applied_count": 6,
   "applied_jobs": [
     {
-      "title": "Phó Giám đốc Kinh doanh",
-      "company": "Công ty cổ phần văn phòng phẩm Hồng Hà",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/pho-giam-doc-kinh-doanh.35C8F958.html",
+      "title": "Phó Tổng Giám Đốc Khối Kinh Doanh",
+      "company": "Công ty Cổ phần Tập đoàn Meey Land",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/pho-tong-giam-doc-khoi-kinh-doanh.35C8F730.html",
       "status": "APPLIED_OK"
     },
     {
-      "title": "Trưởng Phòng Kinh doanh",
-      "company": "Công ty TNHH Kinh doanh Bất động sản MIK Home",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh.35C8F935.html",
+      "title": "Sales Manager",
+      "company": "Kale Technologies Pte. Ltd",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/sales-manager.35C8F01D.html",
       "status": "APPLIED_OK"
     },
     {
-      "title": "M&A MANAGER",
-      "company": "Công Ty TNHH ONE-VALUE Việt Nam",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/m-a-manager.35C8F901.html",
+      "title": "Giám Đốc Kinh Doanh (Chuỗi: VinWonders)",
+      "company": "VinWonders",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-kinh-doanh-chuoi-vinwonders.35C8F9CE.html",
       "status": "APPLIED_OK"
     },
     {
-      "title": "Account Manager ( Junior/Middle/Senior)",
-      "company": "Công ty TNHH Viettel - CHT",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/account-manager-junior-middle-senior.35C8F64E.html",
+      "title": "Giám đốc Kinh doanh (Chuỗi: Vinpearl Golf)",
+      "company": "Vinpearl",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-kinh-doanh-chuoi-vinpearl-golf.35C8F9E3.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "Trưởng Phòng Nhân Sự ( Sàn Bất Động Sản )",
+      "company": "CÔNG TY CỔ PHẦN TẬP ĐOÀN ONSEN FUJI",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-nhan-su-san-bat-dong-san.35C8FA71.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "Giám Sát Kinh Doanh Khu Vực (Thời Trang Thể Thao)",
+      "company": "CÔNG TY TNHH ANTA SPORTS VIỆT NAM",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-sat-kinh-doanh-khu-vuc-thoi-trang-the-thao.35C8F9DA.html",
       "status": "APPLIED_OK"
     }
   ],
