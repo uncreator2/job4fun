@@ -1,43 +1,64 @@
 {
   "platform": "VietnamWorks",
-  "timestamp": "2026-12-02T22:50:37.855472",
-  "todo_count": 16,
-  "applied_count": 5,
+  "timestamp": "2026-12-03T08:02:04.599317",
+  "todo_count": 19,
+  "applied_count": 8,
   "applied_jobs": [
     {
-      "title": "Mới Fresher QA Engineer",
-      "company": "Công Ty Cổ Phần Navous",
-      "url": "https://www.vietnamworks.com/fresher-qa-engineer-2056-2137989-jv",
+      "title": "Customer Experience Agent",
+      "company": "Qatar Airways",
+      "url": "https://www.vietnamworks.com/customer-experience-agent-1795932092734075658-2136281-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2137989.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2136281.png"
     },
     {
-      "title": "Giám đốc Kinh doanh Khu vực – Tài chính & Cho vay",
-      "company": "Công Ty Cổ Phần Finy",
-      "url": "https://www.vietnamworks.com/giam-doc-kinh-doanh-khu-vuc-tai-chinh-cho-vay-1796178382773492155-2136634-jv",
+      "title": "Quản Lý Dự Án Điện Gió Tại Lào (Project Manager)",
+      "company": "Công ty TNHH Dịch vụ và Kỹ thuật Năng lượng PECC2",
+      "url": "https://www.vietnamworks.com/quan-ly-du-an-djien-gio-tai-lao-project-manager-2131379-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2136634.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2131379.png"
     },
     {
-      "title": "Business Development Manager (Enterprise)",
+      "title": "Export Sales/ Nhân Viên Kinh Doanh Xuất Khẩu (Thu Nhập Trung Bình 30 Triệu/ Tháng))",
       "company": "",
-      "url": "https://www.vietnamworks.com/business-development-manager-enterprise-1796183058856120666-2137584-jv/",
+      "url": "https://www.vietnamworks.com/export-sales-nhan-vien-kinh-doanh-xuat-khau-thu-nhap-trung-binh-30-trieu-thang-1794801948590453503-2131481-jv/",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1796251872.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1796284959.png"
     },
     {
-      "title": "Oversea Sales Manager| Trưởng Phòng Kinh Doanh Quốc Tế Lương Upto 1500$",
+      "title": "Business Development Manager (B2B) - Salary Up to VND 40 Million",
       "company": "",
-      "url": "https://www.vietnamworks.com/oversea-sales-manager-truong-phong-kinh-doanh-quoc-te-luong-upto-1500-1795768812393273279-2136037-jv/",
+      "url": "https://www.vietnamworks.com/business-development-manager-b2b-salary-up-to-vnd-40-million-2127505-jv/",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1796251889.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1796284978.png"
     },
     {
-      "title": "Trưởng Phòng Kinh Doanh Dịch Vụ Sau Bán Hàng (Khu Vực Miền Bắc)",
+      "title": "Chuyên Viên Kinh Doanh",
       "company": "",
-      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-dich-vu-sau-ban-hang-khu-vuc-mien-bac-1796111646301228152-2137306-jv/",
+      "url": "https://www.vietnamworks.com/chuyen-vien-kinh-doanh--2127877-jv/",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1796251906.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1796284997.png"
+    },
+    {
+      "title": "Phó Phòng Kinh Doanh - Ngành Vật Liệu Xây Dựng / Trần Nhôm (Lương 20 - 50 Triệu)",
+      "company": "",
+      "url": "https://www.vietnamworks.com/pho-phong-kinh-doanh-nganh-vat-lieu-xay-dung-tran-nhom-luong-20-50-trieu-1796284312792005338-2133170-jv/",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1796285014.png"
+    },
+    {
+      "title": "Mới Phó Giám Đốc Kinh Doanh (Dịch Vụ Cảng)",
+      "company": "Công ty Cổ phần Dịch vụ Cảng Quốc tế Long River",
+      "url": "https://www.vietnamworks.com/pho-giam-doc-kinh-doanh-dich-vu-cang-1796279363821410727-2138191-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2138191.png"
+    },
+    {
+      "title": "Mới Giám Đốc Kinh Doanh (Inhouse)",
+      "company": "Công ty Cổ phần Vinhomes",
+      "url": "https://www.vietnamworks.com/giam-doc-kinh-doanh-inhouse-1796264254678438783-2138032-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2138032.png"
     }
   ],
   "skipped_counts": {
@@ -66,7 +87,7 @@
     {
       "url": "https://www.vietnamworks.com/giam-djoc-khach-hang-trong-djiem-uu-tien-kinh-nghiem-thuc-chien-kenh-etc-2118186-jv/",
       "title": "Giám Đốc Khách Hàng Trọng Điểm (Ưu Tiên Kinh Nghiệm Thực Chiến Kênh ETC)",
-      "reason": "EXPIRED"
+      "reason": "NO_BUTTON"
     },
     {
       "url": "https://www.vietnamworks.com/koc-booking-operator-meta-tiktok-shop-2123569-jv",
