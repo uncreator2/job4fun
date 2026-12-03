@@ -1,15 +1,15 @@
 {
   "platform": "Vieclam24h",
-  "timestamp": "2026-12-03T07:56:58.448109",
+  "timestamp": "2026-12-03T12:04:37.044760",
   "todo_count": 2,
   "applied_count": 1,
   "applied_jobs": [
     {
-      "title": "Giám Đốc Marketing",
-      "company": "Công Ty TNHH Thương Mại Và Đầu Tư Srt Miền Bắc",
-      "url": "https://vieclam24h.vn/marketing/giam-doc-marketing-c12p210000160id201007926.html",
+      "title": "Quản Lý Khu Vực (F&b) - Hà Nội",
+      "company": "Công Ty TNHH Azuki Global",
+      "url": "https://vieclam24h.vn/ban-si-ban-le-quan-ly-cua-hang/quan-ly-khu-vuc-f-b-ha-noi-c6p210000160id201011275.html",
       "status": "APPLIED_SUCCESS",
-      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201007926.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201011275.png"
     }
   ],
   "skipped_counts": {
