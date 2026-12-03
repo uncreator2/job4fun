@@ -1,53 +1,44 @@
 {
   "platform": "VietnamWorks",
-  "timestamp": "2026-12-03T12:09:41.838837",
-  "todo_count": 16,
-  "applied_count": 5,
+  "timestamp": "2026-12-03T16:13:54.492842",
+  "todo_count": 15,
+  "applied_count": 3,
   "applied_jobs": [
     {
-      "title": "Mới Site Managers & Construction Supervisors",
-      "company": "Waratah Ltd",
-      "url": "https://www.vietnamworks.com/site-managers-construction-supervisors-1796269152888250774-2137494-jv",
+      "title": "South Korea Representative",
+      "company": "Source Of Asia",
+      "url": "https://www.vietnamworks.com/south-korea-representative-1796023419152307285-2136641-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2137494.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2136641.png"
     },
     {
-      "title": "Mới Business Development Manager",
-      "company": "CÔNG TY TNHH GEBRUDER WEISS",
-      "url": "https://www.vietnamworks.com/business-development-manager-1796265018590449161-2138022-jv",
+      "title": "Trưởng Phòng Kinh Doanh Xe Nâng Người (Toàn Quốc) – Làm Việc Remote",
+      "company": "CÔNG TY TNHH HORIZON CONSTRUCTION DEVELOPMENT OVERSEAS (VIỆT NAM)",
+      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-xe-nang-nguoi-toan-quoc-lam-viec-remote-2135539-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2138022.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2135539.png"
     },
     {
-      "title": "Mới Trưởng Phòng Kinh Doanh Chip Bán Dẫn",
-      "company": "Công Ty Cổ Phần Ô Tô Gel-O&J",
-      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-chip-ban-dan-1795602910402266286-2134922-jv",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2134922.png"
-    },
-    {
-      "title": "SENIOR LEASING EXECUTIVE",
-      "company": "Tập Đoàn Vingroup - Công Ty Cổ Phần Vincom Retail",
-      "url": "https://www.vietnamworks.com/senior-leasing-executive-2133133-jv",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2133133.png"
-    },
-    {
-      "title": "Sales & Service Engineer/ Kỹ Sư Bán Hàng & Dịch Vụ - Lương Từ 30 Triệu + Hoa Hồng (Lĩnh Vực Điện Tử Viễn Thông)",
+      "title": "Trưởng Phòng Kinh Doanh Chip Bán Dẫn",
       "company": "",
-      "url": "https://www.vietnamworks.com/sales-service-engineer-ky-su-ban-hang-dich-vu-luong-tu-30-trieu-hoa-hong-linh-vuc-dien-tu-vien-thong-1795076586591297200-2133160-jv/",
+      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-chip-ban-dan-1795602910402266286-2134922-jv/",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1796299845.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1796314486.png"
     }
   ],
   "skipped_counts": {
-    "already_applied": 0,
+    "already_applied": 1,
     "expired": 0,
     "cf_blocked": 0,
     "daily_limit": 0,
     "errors": 11
   },
   "skipped_details": [
+    {
+      "url": "https://www.vietnamworks.com/ky-su-dich-vu-hien-truong-may-gay-choang-tom-optimar-2133214-jv",
+      "title": "Kỹ Sư Dịch Vụ Hiện Trường - Máy Gây Choáng Tôm Optimar",
+      "reason": "Đã ứng tuyển trước đó"
+    },
     {
       "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-logistics-2131359-jv/",
       "title": "Trưởng Phòng Kinh Doanh Logistics",
