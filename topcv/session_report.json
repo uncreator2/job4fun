@@ -1,65 +1,20 @@
 {
   "platform": "TopCV",
-  "timestamp": "2026-12-03T16:20:56.085435",
-  "todo_count": 10,
+  "timestamp": "2026-12-04T02:15:30.070706",
+  "todo_count": 1,
   "applied_count": 0,
   "applied_jobs": [],
   "skipped_counts": {
     "already_applied": 0,
-    "expired": 10,
+    "expired": 1,
     "cf_blocked": 0,
     "daily_limit": 0,
     "errors": 0
   },
   "skipped_details": [
     {
-      "url": "https://www.topcv.vn/viec-lam/business-development-manager-partner/2371956.html",
-      "title": "Business Development Manager – Partner",
-      "reason": "Tin tuyển dụng hết hạn hoặc đã đóng"
-    },
-    {
-      "url": "https://www.topcv.vn/viec-lam/giam-sat-kinh-doanh-truong-nhom-kinh-doanh/2371908.html",
-      "title": "Giám Sát Kinh Doanh/Trưởng Nhóm Kinh Doanh",
-      "reason": "Tin tuyển dụng hết hạn hoặc đã đóng"
-    },
-    {
-      "url": "https://www.topcv.vn/viec-lam/quan-ly-trung-tam-anh-ngu-center-manager-thu-nhap-33-den-60-trieu-thang-khu-vuc-ha-noi-thanh-hoa/2371701.html",
-      "title": "Quản Lý Trung Tâm Anh Ngữ (Center Manager - Thu Nhập 33 Đến 60 Triệu/Tháng) - Khu Vực Hà Nội, Thanh Hóa",
-      "reason": "Tin tuyển dụng hết hạn hoặc đã đóng"
-    },
-    {
-      "url": "https://www.topcv.vn/viec-lam/pho-tong-giam-doc-khoi-kinh-doanh/2370089.html",
-      "title": "Phó Tổng Giám Đốc Khối Kinh Doanh",
-      "reason": "Tin tuyển dụng hết hạn hoặc đã đóng"
-    },
-    {
-      "url": "https://www.topcv.vn/viec-lam/business-development-manager-giam-doc-kinh-doanh/2370761.html",
-      "title": "Business Development Manager - Giám Đốc Kinh Doanh",
-      "reason": "Tin tuyển dụng hết hạn hoặc đã đóng"
-    },
-    {
-      "url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh/2371202.html",
-      "title": "Trưởng Phòng Kinh Doanh",
-      "reason": "Tin tuyển dụng hết hạn hoặc đã đóng"
-    },
-    {
-      "url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-ngoai-tinh/2370783.html",
-      "title": "Trưởng Phòng Kinh Doanh Ngoại Tỉnh",
-      "reason": "Tin tuyển dụng hết hạn hoặc đã đóng"
-    },
-    {
-      "url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-tour-du-lich/978745.html",
-      "title": "Trưởng Phòng Kinh Doanh Tour Du Lịch",
-      "reason": "Tin tuyển dụng hết hạn hoặc đã đóng"
-    },
-    {
-      "url": "https://www.topcv.vn/viec-lam/giam-doc-kinh-doanh-otc/2241278.html",
-      "title": "Giám Đốc Kinh Doanh OTC",
-      "reason": "Tin tuyển dụng hết hạn hoặc đã đóng"
-    },
-    {
-      "url": "https://www.topcv.vn/viec-lam/quan-ly-kinh-doanh-nganh-hoa-chat-va-phu-tro-o-to/861247.html",
-      "title": "Quản Lý Kinh Doanh Ngành Hóa Chất Và Phụ Trợ Ô Tô",
+      "url": "https://www.topcv.vn/viec-lam/giam-doc-kinh-doanh-kenh-mt/2371724.html",
+      "title": "Giám Đốc Kinh Doanh Kênh MT",
       "reason": "Tin tuyển dụng hết hạn hoặc đã đóng"
     }
   ]
