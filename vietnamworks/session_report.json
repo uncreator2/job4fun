@@ -1,84 +1,104 @@
 {
   "platform": "VietnamWorks",
-  "timestamp": "2026-12-04T06:38:21.272690",
-  "todo_count": 17,
-  "applied_count": 4,
+  "timestamp": "2026-12-04T15:13:25.997373",
+  "todo_count": 14,
+  "applied_count": 9,
   "applied_jobs": [
     {
-      "title": "Sales Channel Recruiting And Training Manager",
-      "company": "Vietpay Corporation",
-      "url": "https://www.vietnamworks.com/sales-channel-recruiting-and-training-manager-1796272743842907127-2138170-jv",
+      "title": "Mới Chuyên viên Nhân Sự - (Làm Việc Tại Nước Ngoài - Mozambique) - Mức Lương Từ 2.000 2.400 USD Net/tháng",
+      "company": "Viettel Mozambique (Movitel S.A)",
+      "url": "https://www.vietnamworks.com/chuyen-vien-nhan-su-lam-viec-tai-nuoc-ngoai-mozambique-muc-luong-tu-2-000-2-400-usd-net-thang-1796372931045711555-2138220-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2138170.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2138220.png"
     },
     {
-      "title": "Mới Phó Phòng Quản lý kế hoạch kinh doanh phụ trách Hiệu suất bán - Khối Ngân hàng Bán lẻ",
-      "company": "Ngân Hàng TMCP Sài Gòn – Hà Nội (SHB)",
-      "url": "https://www.vietnamworks.com/pho-phong-quan-ly-ke-hoach-kinh-doanh-phu-trach-hieu-suat-ban-khoi-ngan-hang-ban-le-1796366118739754101-2138589-jv",
+      "title": "Mới Trưởng Phòng Đào Tạo & Phát Triển Văn Hóa Doanh Nghiệp",
+      "company": "Hệ thống Kính mắt Anna",
+      "url": "https://www.vietnamworks.com/truong-phong-dao-tao-phat-trien-van-hoa-doanh-nghiep-1796374511024744323-2138774-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2138589.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2138774.png"
     },
     {
-      "title": "Mới Trưởng Phòng Kinh Doanh - Viễn Thông & Cloud/Data Center.",
-      "company": "Công Ty Cổ Phần HTC Viễn Thông Quốc Tế",
-      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-vien-thong-cloud-data-center-1796353877274683719-2138525-jv",
+      "title": "Mới Business Development Manager - Blower And Vacuum",
+      "company": "Ingersoll Rand Vietnam",
+      "url": "https://www.vietnamworks.com/business-development-manager-blower-and-vacuum-1796372032835706856-2138747-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2138525.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2138747.png"
     },
     {
-      "title": "Mới Trưởng Phòng Kinh Doanh (Sales Manager)",
-      "company": "Tập Đoàn Vingroup - Công Ty Cổ Phần Vincom Retail",
-      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-sales-manager-1796182727002131996-2133138-jv",
+      "title": "Mới Airfreight Business Development Manager",
+      "company": "CÔNG TY TNHH GEBRUDER WEISS",
+      "url": "https://www.vietnamworks.com/airfreight-business-development-manager-1796360080899027069-2135494-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2133138.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2135494.png"
+    },
+    {
+      "title": "Giám Đốc Kinh Doanh (Inhouse)",
+      "company": "",
+      "url": "https://www.vietnamworks.com/giam-doc-kinh-doanh-inhouse-1796264254678438783-2138032-jv/",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1796397267.png"
+    },
+    {
+      "title": "Phó Phòng Kinh Doanh Thương Mại",
+      "company": "",
+      "url": "https://www.vietnamworks.com/pho-phong-kinh-doanh-thuong-mai-1796270611661098203-2138127-jv/",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1796397282.png"
+    },
+    {
+      "title": "Mới GIÁM ĐỐC KINH DOANH",
+      "company": "Công Ty Cổ Phần Công Nghệ Tiên Phát - Tpcoms",
+      "url": "https://www.vietnamworks.com/giam-doc-kinh-doanh-1796373331837233448-2138778-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2138778.png"
+    },
+    {
+      "title": "Mới Giám Đốc Trung Tâm Xạ Trị",
+      "company": "Công ty Cổ phần Kinh doanh Hưng Việt",
+      "url": "https://www.vietnamworks.com/giam-doc-trung-tam-xa-tri-1796374516116867620-2133563-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2133563.png"
+    },
+    {
+      "title": "Mới Giám Đốc Kinh Doanh Quốc Tế – Thị Trường Khu Vực Đông Nam Á",
+      "company": "Công ty TNHH thương mại XNK Phan Anh",
+      "url": "https://www.vietnamworks.com/giam-doc-kinh-doanh-quoc-te-thi-truong-khu-vuc-dong-nam-a-1795577113599795553-2133950-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2133950.png"
     }
   ],
   "skipped_counts": {
-    "already_applied": 2,
-    "expired": 4,
+    "already_applied": 0,
+    "expired": 5,
     "cf_blocked": 0,
     "daily_limit": 0,
-    "errors": 2
+    "errors": 0
   },
   "skipped_details": [
     {
-      "url": "https://www.vietnamworks.com/senior-java-developer-team-lead-1796115385304259962-2130985-jv",
-      "title": "Mới Senior Java Developer / Team Lead",
-      "reason": "Đã ứng tuyển trước đó"
-    },
-    {
-      "url": "https://www.vietnamworks.com/senior-java-developer-team-lead-1796112252907929793-2130988-jv",
-      "title": "Mới Senior Java Developer / Team Lead",
-      "reason": "Đã ứng tuyển trước đó"
-    },
-    {
-      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-logistics-2131359-jv/",
-      "title": "Trưởng Phòng Kinh Doanh Logistics",
-      "reason": "Apply button disabled by employer"
-    },
-    {
-      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-logistics-1794625852382991872-2131359-jv/",
-      "title": "Trưởng Phòng Kinh Doanh Logistics",
-      "reason": "Apply button disabled by employer"
-    },
-    {
-      "url": "https://www.vietnamworks.com/koc-booking-operator-tiktok-affiliate-2123620-jv",
-      "title": "KOC Booking Operator (TikTok Affiliate)",
-      "reason": "Page.goto: net::ERR_FAILED at https://www.vietnamworks.com/koc-booking-operator-tiktok-affiliate-2123620-jv\nCall log:\n  - navigating to \"https://www.vietnamworks.com/koc-booking-operator-tiktok-affiliate-2123620-jv\", waiting until \"domcontentloaded\"\n"
-    },
-    {
-      "url": "https://www.vietnamworks.com/giam-djoc-khach-hang-trong-djiem-uu-tien-kinh-nghiem-thuc-chien-kenh-etc-2118186-jv/",
-      "title": "Giám Đốc Khách Hàng Trọng Điểm (Ưu Tiên Kinh Nghiệm Thực Chiến Kênh ETC)",
+      "url": "https://www.vietnamworks.com/destination-expert-taiwan-or-thailand-or-oceania-2097215-jv",
+      "title": "Destination Expert (Taiwan Or Thailand Or Oceania)",
       "reason": "Tin tuyển dụng đã đóng hoặc hết hạn"
     },
     {
-      "url": "https://www.vietnamworks.com/koc-booking-operator-meta-tiktok-shop-2123569-jv",
-      "title": "KOC Booking Operator (META, TikTok Shop)",
-      "reason": "Page.goto: net::ERR_FAILED at https://www.vietnamworks.com/koc-booking-operator-meta-tiktok-shop-2123569-jv\nCall log:\n  - navigating to \"https://www.vietnamworks.com/koc-booking-operator-meta-tiktok-shop-2123569-jv\", waiting until \"domcontentloaded\"\n"
+      "url": "https://www.vietnamworks.com/quan-ly-kinh-doanh-sales-manager-mang-khach-san-nghi-duong-2096276-jv",
+      "title": "Quản Lý Kinh Doanh (Sales Manager) - Mảng Khách sạn, Nghỉ dưỡng",
+      "reason": "Tin tuyển dụng đã đóng hoặc hết hạn"
     },
     {
-      "url": "https://www.vietnamworks.com/truong-phong-quan-tri-rui-ro-tin-dung-ban-le-khoi-quan-tri-rui-ro-2104854-jv",
-      "title": "Trưởng Phòng Quản Trị Rủi Ro Tín Dụng Bán Lẻ - Khối Quản Trị Rủi Ro",
+      "url": "https://www.vietnamworks.com/chuyen-vien-kinh-doanh-tieng-trung-nhat-2096265-jv",
+      "title": "Chuyên Viên Kinh Doanh (Tiếng Trung / Nhật)",
+      "reason": "Tin tuyển dụng đã đóng hoặc hết hạn"
+    },
+    {
+      "url": "https://www.vietnamworks.com/chuyen-vien-thuc-day-kinh-doanh--2101117-jv",
+      "title": "Chuyên Viên Thúc Đẩy Kinh Doanh",
+      "reason": "Tin tuyển dụng đã đóng hoặc hết hạn"
+    },
+    {
+      "url": "https://www.vietnamworks.com/product-marketing-manager-2084750-jv/",
+      "title": "Product Marketing Manager",
       "reason": "Tin tuyển dụng đã đóng hoặc hết hạn"
     }
   ]
