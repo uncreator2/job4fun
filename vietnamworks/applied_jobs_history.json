@@ -11144,5 +11144,125 @@
     "applied_at": "2026-12-04T02:09:25.424430",
     "status": "SUBMITTED",
     "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2118787.png"
+  },
+  {
+    "id": "2130985",
+    "title": "Mới Senior Java Developer / Team Lead",
+    "company": "Viettel Peru S.A",
+    "salary": "Thương lượng",
+    "url": "https://www.vietnamworks.com/senior-java-developer-team-lead-1796115385304259962-2130985-jv",
+    "applied_at": "2026-12-04T06:38:36.242725",
+    "status": "ALREADY_APPLIED",
+    "proof": ""
+  },
+  {
+    "id": "2130988",
+    "title": "Mới Senior Java Developer / Team Lead",
+    "company": "Viettel Peru S.A",
+    "salary": "Thương lượng",
+    "url": "https://www.vietnamworks.com/senior-java-developer-team-lead-1796112252907929793-2130988-jv",
+    "applied_at": "2026-12-04T06:38:52.367385",
+    "status": "ALREADY_APPLIED",
+    "proof": ""
+  },
+  {
+    "id": "2138170",
+    "title": "Sales Channel Recruiting And Training Manager",
+    "company": "Vietpay Corporation",
+    "salary": "Thương lượng",
+    "url": "https://www.vietnamworks.com/sales-channel-recruiting-and-training-manager-1796272743842907127-2138170-jv",
+    "applied_at": "2026-12-04T06:39:11.244955",
+    "status": "SUBMITTED",
+    "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2138170.png"
+  },
+  {
+    "id": "2138589",
+    "title": "Mới Phó Phòng Quản lý kế hoạch kinh doanh phụ trách Hiệu suất bán - Khối Ngân hàng Bán lẻ",
+    "company": "Ngân Hàng TMCP Sài Gòn – Hà Nội (SHB)",
+    "salary": "Thương lượng",
+    "url": "https://www.vietnamworks.com/pho-phong-quan-ly-ke-hoach-kinh-doanh-phu-trach-hieu-suat-ban-khoi-ngan-hang-ban-le-1796366118739754101-2138589-jv",
+    "applied_at": "2026-12-04T06:39:27.706987",
+    "status": "SUBMITTED",
+    "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2138589.png"
+  },
+  {
+    "id": "2138525",
+    "title": "Mới Trưởng Phòng Kinh Doanh - Viễn Thông & Cloud/Data Center.",
+    "company": "Công Ty Cổ Phần HTC Viễn Thông Quốc Tế",
+    "salary": "",
+    "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-vien-thong-cloud-data-center-1796353877274683719-2138525-jv",
+    "applied_at": "2026-12-04T06:39:46.053822",
+    "status": "SUBMITTED",
+    "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2138525.png"
+  },
+  {
+    "id": "2133138",
+    "title": "Mới Trưởng Phòng Kinh Doanh (Sales Manager)",
+    "company": "Tập Đoàn Vingroup - Công Ty Cổ Phần Vincom Retail",
+    "salary": "Thương lượng",
+    "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-sales-manager-1796182727002131996-2133138-jv",
+    "applied_at": "2026-12-04T06:40:04.222015",
+    "status": "SUBMITTED",
+    "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2133138.png"
+  },
+  {
+    "id": "",
+    "title": "Trưởng Phòng Kinh Doanh Logistics",
+    "company": "",
+    "salary": "",
+    "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-logistics-2131359-jv/",
+    "applied_at": "2026-12-04T06:40:11.568170",
+    "status": "EXPIRED_OR_CLOSED",
+    "reason": "Apply button disabled by employer"
+  },
+  {
+    "id": "",
+    "title": "Trưởng Phòng Kinh Doanh Logistics",
+    "company": "",
+    "salary": "",
+    "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-logistics-1794625852382991872-2131359-jv/",
+    "applied_at": "2026-12-04T06:40:20.161785",
+    "status": "EXPIRED_OR_CLOSED",
+    "reason": "Apply button disabled by employer"
+  },
+  {
+    "id": "2123620",
+    "title": "KOC Booking Operator (TikTok Affiliate)",
+    "company": "PICKDI CORP",
+    "salary": "",
+    "url": "https://www.vietnamworks.com/koc-booking-operator-tiktok-affiliate-2123620-jv",
+    "applied_at": "2026-12-04T06:40:34.269043",
+    "status": "URL_UNREACHABLE",
+    "reason": "Page.goto: net::ERR_FAILED at https://www.vietnamworks.com/koc-booking-operator-tiktok-affiliate-2123620-jv\nCall log:\n  - navigating to \"https://www.vietnamworks.com/koc-booking-operator-tiktok-affiliate-2123620-jv\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "id": "",
+    "title": "Giám Đốc Khách Hàng Trọng Điểm (Ưu Tiên Kinh Nghiệm Thực Chiến Kênh ETC)",
+    "company": "",
+    "salary": "",
+    "url": "https://www.vietnamworks.com/giam-djoc-khach-hang-trong-djiem-uu-tien-kinh-nghiem-thuc-chien-kenh-etc-2118186-jv/",
+    "applied_at": "2026-12-04T06:40:52.635960",
+    "status": "EXPIRED_OR_CLOSED",
+    "reason": "Tin tuyển dụng đã đóng hoặc hết hạn"
+  },
+  {
+    "id": "2123569",
+    "title": "KOC Booking Operator (META, TikTok Shop)",
+    "company": "PICKDI CORP",
+    "salary": "",
+    "url": "https://www.vietnamworks.com/koc-booking-operator-meta-tiktok-shop-2123569-jv",
+    "applied_at": "2026-12-04T06:41:06.723959",
+    "status": "URL_UNREACHABLE",
+    "reason": "Page.goto: net::ERR_FAILED at https://www.vietnamworks.com/koc-booking-operator-meta-tiktok-shop-2123569-jv\nCall log:\n  - navigating to \"https://www.vietnamworks.com/koc-booking-operator-meta-tiktok-shop-2123569-jv\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "id": "2104854",
+    "title": "Trưởng Phòng Quản Trị Rủi Ro Tín Dụng Bán Lẻ - Khối Quản Trị Rủi Ro",
+    "company": "Ngân Hàng TMCP Quốc Dân ( NCB )",
+    "salary": "Thương lượng",
+    "url": "https://www.vietnamworks.com/truong-phong-quan-tri-rui-ro-tin-dung-ban-le-khoi-quan-tri-rui-ro-2104854-jv",
+    "applied_at": "2026-12-04T06:41:24.608338",
+    "status": "EXPIRED_OR_CLOSED",
+    "reason": "Tin tuyển dụng đã đóng hoặc hết hạn"
   }
 ]
