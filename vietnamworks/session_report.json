@@ -1,44 +1,32 @@
 {
   "platform": "VietnamWorks",
-  "timestamp": "2026-12-03T16:13:54.492842",
-  "todo_count": 15,
-  "applied_count": 3,
+  "timestamp": "2026-12-04T02:08:54.746460",
+  "todo_count": 13,
+  "applied_count": 2,
   "applied_jobs": [
     {
-      "title": "South Korea Representative",
-      "company": "Source Of Asia",
-      "url": "https://www.vietnamworks.com/south-korea-representative-1796023419152307285-2136641-jv",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2136641.png"
-    },
-    {
-      "title": "Trưởng Phòng Kinh Doanh Xe Nâng Người (Toàn Quốc) – Làm Việc Remote",
-      "company": "CÔNG TY TNHH HORIZON CONSTRUCTION DEVELOPMENT OVERSEAS (VIỆT NAM)",
-      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-xe-nang-nguoi-toan-quoc-lam-viec-remote-2135539-jv",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2135539.png"
-    },
-    {
-      "title": "Trưởng Phòng Kinh Doanh Chip Bán Dẫn",
+      "title": "Trưởng Phòng Kinh Doanh",
       "company": "",
-      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-chip-ban-dan-1795602910402266286-2134922-jv/",
+      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-1794816586991392218-2131747-jv/",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1796314486.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1796350134.png"
+    },
+    {
+      "title": "Mới Phó Giám Đốc Kinh doanh Công Ty (Thu nhập lên đến 80 triệu)",
+      "company": "CÔNG TY CỔ PHẦN ĐẦU TƯ Ô TÔ HẢI ÂU",
+      "url": "https://www.vietnamworks.com/pho-giam-doc-kinh-doanh-cong-ty-thu-nhap-len-den-80-trieu-1796014564394621310-2118787-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2118787.png"
     }
   ],
   "skipped_counts": {
-    "already_applied": 1,
+    "already_applied": 0,
     "expired": 0,
     "cf_blocked": 0,
     "daily_limit": 0,
     "errors": 11
   },
   "skipped_details": [
-    {
-      "url": "https://www.vietnamworks.com/ky-su-dich-vu-hien-truong-may-gay-choang-tom-optimar-2133214-jv",
-      "title": "Kỹ Sư Dịch Vụ Hiện Trường - Máy Gây Choáng Tôm Optimar",
-      "reason": "Đã ứng tuyển trước đó"
-    },
     {
       "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-logistics-2131359-jv/",
       "title": "Trưởng Phòng Kinh Doanh Logistics",
