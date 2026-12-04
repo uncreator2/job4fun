@@ -5383,5 +5383,41 @@
     "title": "Quản Lý Cửa Hàng (Ngành F&b)",
     "applied_at": "portal_sync",
     "status": "APPLIED_PORTAL"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/quan-ly-kinh-doanh-khu-vuc-c13p210000160id201011590.html",
+    "id": "201011590",
+    "title": "Quản Lý Kinh Doanh Khu Vực",
+    "applied_at": "portal_sync",
+    "status": "APPLIED_PORTAL"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/nam-truong-phong-kinh-doanh-thu-nhap-18-30-trieu-da-nang-c13p210000180id201010400.html",
+    "id": "201010400",
+    "title": "Nam Trưởng Phòng Kinh Doanh, Thu Nhập 18 - 30 Triệu (Đà Nẵng)",
+    "applied_at": "portal_sync",
+    "status": "APPLIED_PORTAL"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-si-ban-le-quan-ly-cua-hang/ecommerce-executive-tiktok-shop-shopee-c6p210000160id200959706.html",
+    "id": "200959706",
+    "title": "Ecommerce Executive (Tiktok Shop & Shopee)",
+    "company": "Công Ty TNHH Melody Logistics",
+    "salary": "10 - 20 triệu",
+    "location": "Hà Nội",
+    "status": "URL_UNREACHABLE",
+    "applied_at": "2026-12-04T06:32:54.330893",
+    "reason": "Page.goto: net::ERR_FAILED at https://vieclam24h.vn/ban-si-ban-le-quan-ly-cua-hang/ecommerce-executive-tiktok-shop-shopee-c6p210000160id200959706.html\nCall log:\n  - navigating to \"https://vieclam24h.vn/ban-si-ban-le-quan-ly-cua-hang/ecommerce-executive-tiktok-shop-shopee-c6p210000160id200959706.html\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "url": "https://vieclam24h.vn/luat-phap-ly-tuan-thu/truong-nhom-quan-ly-mang-cham-soc-khach-hang-sau-vay-hanh-chinh-nghi-t7-cn-mrshno-c25p210000160id201011624.html",
+    "id": "201011624",
+    "title": "Trưởng Nhóm Quản Lý Mảng Chăm Sóc Khách Hàng Sau Vay (Hành Chính, Nghỉ T7 Cn) - Mrshno",
+    "company": "Công Ty CP Ngô Han",
+    "salary": "14 - 16 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-04T06:33:51.902197",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201011624.png"
   }
 ]

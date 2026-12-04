@@ -1,9 +1,17 @@
 {
   "platform": "Vieclam24h",
-  "timestamp": "2026-12-04T02:03:28.210544",
-  "todo_count": 1,
-  "applied_count": 0,
-  "applied_jobs": [],
+  "timestamp": "2026-12-04T06:32:42.263679",
+  "todo_count": 2,
+  "applied_count": 1,
+  "applied_jobs": [
+    {
+      "title": "Trưởng Nhóm Quản Lý Mảng Chăm Sóc Khách Hàng Sau Vay (Hành Chính, Nghỉ T7 Cn) - Mrshno",
+      "company": "Công Ty CP Ngô Han",
+      "url": "https://vieclam24h.vn/luat-phap-ly-tuan-thu/truong-nhom-quan-ly-mang-cham-soc-khach-hang-sau-vay-hanh-chinh-nghi-t7-cn-mrshno-c25p210000160id201011624.html",
+      "status": "APPLIED_SUCCESS",
+      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201011624.png"
+    }
+  ],
   "skipped_counts": {
     "already_applied": 0,
     "expired": 0,
@@ -15,7 +23,7 @@
     {
       "url": "https://vieclam24h.vn/ban-si-ban-le-quan-ly-cua-hang/ecommerce-executive-tiktok-shop-shopee-c6p210000160id200959706.html",
       "title": "Ecommerce Executive (Tiktok Shop & Shopee)",
-      "reason": "ERROR"
+      "reason": "Page.goto: net::ERR_FAILED at https://vieclam24h.vn/ban-si-ban-le-quan-ly-cua-hang/ecommerce-executive-tiktok-shop-shopee-c6p210000160id200959706.html\nCall log:\n  - navigating to \"https://vieclam24h.vn/ban-si-ban-le-quan-ly-cua-hang/ecommerce-executive-tiktok-shop-shopee-c6p210000160id200959706.html\", waiting until \"domcontentloaded\"\n"
     }
   ]
 }
