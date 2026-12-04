@@ -1,6 +1,6 @@
 {
   "platform": "TopCV",
-  "timestamp": "2026-12-04T06:44:22.354176",
+  "timestamp": "2026-12-04T07:17:36.782430",
   "todo_count": 5,
   "applied_count": 0,
   "applied_jobs": [],
@@ -14,18 +14,18 @@
   "skipped_details": [
     {
       "url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-telesale/1363337.html",
-      "title": "",
-      "reason": "Page.evaluate: SyntaxError: Invalid regular expression: missing /\n    at eval (<anonymous>)\n    at UtilityScript.evaluate (<anonymous>:370:30)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+      "title": "Trưởng Phòng Kinh Doanh (Telesale)",
+      "reason": "Modal ứng tuyển không mở được"
     },
     {
       "url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-b2b-b2g-giao-duc/2372088.html",
-      "title": "",
-      "reason": "Page.evaluate: SyntaxError: Invalid regular expression: missing /\n    at eval (<anonymous>)\n    at UtilityScript.evaluate (<anonymous>:370:30)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+      "title": "Trưởng Phòng Kinh Doanh (B2B/B2G - Giáo Dục)",
+      "reason": "Modal ứng tuyển không mở được"
     },
     {
       "url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-telesale-mang-duoc-pham/2372179.html",
-      "title": "",
-      "reason": "Page.evaluate: SyntaxError: Invalid regular expression: missing /\n    at eval (<anonymous>)\n    at UtilityScript.evaluate (<anonymous>:370:30)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+      "title": "Trưởng Phòng Kinh Doanh (TeleSale) Mảng Dược Phẩm",
+      "reason": "Modal ứng tuyển không mở được"
     }
   ]
 }
