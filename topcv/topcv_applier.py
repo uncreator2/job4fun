@@ -434,7 +434,10 @@ async def apply_to_single_job(page, job_url: str, dry_run: bool = False) -> dict
         const isBlocked = bodyText.includes('Sorry, you have been blocked') || bodyText.includes('Just a moment...');
         const lowerBody = bodyText.toLowerCase();
         const isQuotaLimited = lowerBody.includes('bạn đã đạt giới hạn ứng tuyển') || lowerBody.includes('việc làm trong 30 ngày gần nhất');
-        const limitMatch = bodyText.match(/Bạn đã đạt giới hạn ứng tuyển[^\n]*(?:\n[^\n]*)?/i);
+        const limitLines = bodyText.split('\\n').filter(l => {
+            const ll = l.toLowerCase();
+            return ll.includes('giới hạn ứng tuyển') || ll.includes('30 ngày gần nhất') || ll.includes('tiếp tục ứng tuyển từ ngày');
+        });
 
         return {
             title: titleEl ? titleEl.innerText.trim() : document.title,
@@ -448,7 +451,7 @@ async def apply_to_single_job(page, job_url: str, dry_run: bool = False) -> dict
             isLoggedOut: !!isLoggedOut,
             isBlocked: isBlocked,
             isQuotaLimited: isQuotaLimited,
-            limitMessage: limitMatch ? limitMatch[0].replace(/\s+/g, ' ').trim() : ''
+            limitMessage: limitLines.map(l => l.trim()).join(' ')
         };
     }""")
 
