@@ -3208,5 +3208,45 @@
     "location": "Hà Nội",
     "source": "vieclam24h",
     "crawled_at": "2026-12-04T06:32:20.266408"
+  },
+  {
+    "id": "201012016",
+    "title": "Quản Lý Kinh Doanh Khu Vực - Hà Nội",
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/quan-ly-kinh-doanh-khu-vuc-ha-noi-c13p210000160id201012016.html",
+    "company": "Công Ty TNHH Hattori Việt Nam",
+    "salary": "6 - 12 triệu",
+    "location": "Hà Nội",
+    "source": "vieclam24h",
+    "crawled_at": "2026-12-04T15:06:21.193883"
+  },
+  {
+    "id": "201012017",
+    "title": "Quản Lý Kinh Doanh Khu Vực - Tp HCM",
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/quan-ly-kinh-doanh-khu-vuc-tp-hcm-c13p210000160id201012017.html",
+    "company": "Công Ty TNHH Hattori Việt Nam",
+    "salary": "6 - 12 triệu",
+    "location": "Hà Nội",
+    "source": "vieclam24h",
+    "crawled_at": "2026-12-04T15:06:21.193893"
+  },
+  {
+    "id": "201012004",
+    "title": "Quản Lý Kinh Doanh Khu Vực (Thu Nhập 35 - 60 Triệu)",
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/quan-ly-kinh-doanh-khu-vuc-thu-nhap-35-60-trieu-c13p210000160id201012004.html",
+    "company": "Công Ty TNHH Thương Mại Ats Việt Nam",
+    "salary": "7 - 20 triệu",
+    "location": "Hà Nội",
+    "source": "vieclam24h",
+    "crawled_at": "2026-12-04T15:07:02.723697"
+  },
+  {
+    "id": "201012014",
+    "title": "Quản Lý Kinh Doanh Khu Vực (Đi Làm Ngay)",
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/quan-ly-kinh-doanh-khu-vuc-di-lam-ngay-c13p210000160id201012014.html",
+    "company": "Công Ty TNHH Thương Mại Ats Việt Nam",
+    "salary": "7 - 20 triệu",
+    "location": "Hà Nội",
+    "source": "vieclam24h",
+    "crawled_at": "2026-12-04T15:07:02.723708"
   }
 ]

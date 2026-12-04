@@ -1,15 +1,36 @@
 {
   "platform": "Vieclam24h",
-  "timestamp": "2026-12-04T06:32:42.263679",
-  "todo_count": 2,
-  "applied_count": 1,
+  "timestamp": "2026-12-04T15:07:37.554157",
+  "todo_count": 4,
+  "applied_count": 4,
   "applied_jobs": [
     {
-      "title": "Trưởng Nhóm Quản Lý Mảng Chăm Sóc Khách Hàng Sau Vay (Hành Chính, Nghỉ T7 Cn) - Mrshno",
-      "company": "Công Ty CP Ngô Han",
-      "url": "https://vieclam24h.vn/luat-phap-ly-tuan-thu/truong-nhom-quan-ly-mang-cham-soc-khach-hang-sau-vay-hanh-chinh-nghi-t7-cn-mrshno-c25p210000160id201011624.html",
+      "title": "Quản Lý Kinh Doanh Khu Vực - Hà Nội",
+      "company": "Công Ty TNHH Hattori Việt Nam",
+      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/quan-ly-kinh-doanh-khu-vuc-ha-noi-c13p210000160id201012016.html",
       "status": "APPLIED_SUCCESS",
-      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201011624.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201012016.png"
+    },
+    {
+      "title": "Quản Lý Kinh Doanh Khu Vực - Tp HCM",
+      "company": "Công Ty TNHH Hattori Việt Nam",
+      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/quan-ly-kinh-doanh-khu-vuc-tp-hcm-c13p210000160id201012017.html",
+      "status": "APPLIED_SUCCESS",
+      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201012017.png"
+    },
+    {
+      "title": "Quản Lý Kinh Doanh Khu Vực (Thu Nhập 35 - 60 Triệu)",
+      "company": "Công Ty TNHH Thương Mại Ats Việt Nam",
+      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/quan-ly-kinh-doanh-khu-vuc-thu-nhap-35-60-trieu-c13p210000160id201012004.html",
+      "status": "APPLIED_SUCCESS",
+      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201012004.png"
+    },
+    {
+      "title": "Quản Lý Kinh Doanh Khu Vực (Đi Làm Ngay)",
+      "company": "Công Ty TNHH Thương Mại Ats Việt Nam",
+      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/quan-ly-kinh-doanh-khu-vuc-di-lam-ngay-c13p210000160id201012014.html",
+      "status": "APPLIED_SUCCESS",
+      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201012014.png"
     }
   ],
   "skipped_counts": {
@@ -17,13 +38,7 @@
     "expired": 0,
     "cf_blocked": 0,
     "daily_limit": 0,
-    "errors": 1
+    "errors": 0
   },
-  "skipped_details": [
-    {
-      "url": "https://vieclam24h.vn/ban-si-ban-le-quan-ly-cua-hang/ecommerce-executive-tiktok-shop-shopee-c6p210000160id200959706.html",
-      "title": "Ecommerce Executive (Tiktok Shop & Shopee)",
-      "reason": "Page.goto: net::ERR_FAILED at https://vieclam24h.vn/ban-si-ban-le-quan-ly-cua-hang/ecommerce-executive-tiktok-shop-shopee-c6p210000160id200959706.html\nCall log:\n  - navigating to \"https://vieclam24h.vn/ban-si-ban-le-quan-ly-cua-hang/ecommerce-executive-tiktok-shop-shopee-c6p210000160id200959706.html\", waiting until \"domcontentloaded\"\n"
-    }
-  ]
+  "skipped_details": []
 }
