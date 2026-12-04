@@ -819,8 +819,22 @@ def run_applier(max_applies=20, dry_run=False):
                 else:
                     if status in ["NO_SUBMIT_BTN", "MODAL_FAILED", "ERROR"]:
                         consecutive_errors += 1
+                        err_reason = str(result.get("reason") or status or "Lỗi form nộp")
                         session_report["skipped_counts"]["errors"] += 1
-                        session_report["skipped_details"].append({"url": u, "title": job.get("title", ""), "reason": status or "Lỗi form nộp"})
+                        session_report["skipped_details"].append({"url": u, "title": job.get("title", ""), "reason": err_reason})
+                        if "net::ERR_FAILED" in err_reason:
+                            applied_dict[u] = {
+                                "url": u,
+                                "id": job.get("id"),
+                                "title": job.get("title"),
+                                "company": job.get("company"),
+                                "salary": job.get("salary"),
+                                "location": job.get("location"),
+                                "status": "URL_UNREACHABLE",
+                                "applied_at": datetime.now().isoformat(),
+                                "reason": err_reason
+                            }
+                            save_applied_history(applied_dict)
 
                 # Sleep between applications to avoid anti-spam
                 sleep_sec = 4 if not dry_run else 1

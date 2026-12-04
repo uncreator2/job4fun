@@ -595,10 +595,11 @@ def run_applier(max_applies=MAX_APPLIES_DEFAULT, dry_run=DRY_RUN_DEFAULT):
                     "proof": res.get("proof", "")
                 }
                 save_applied_history(applied_dict)
-            elif status == "NO_APPLY_BUTTON":
+            elif status in ["NO_APPLY_BUTTON", "NO_BUTTON", "APPLICATION_CLOSED", "EXPIRED"]:
                 consecutive_fails += 1
                 session_report["skipped_counts"]["expired"] += 1
-                session_report["skipped_details"].append({"url": url, "title": job.get("title", ""), "reason": "Tin tuyển dụng đã đóng hoặc hết hạn"})
+                reason_txt = res.get("reason") or "Tin tuyển dụng đã đóng hoặc hết hạn"
+                session_report["skipped_details"].append({"url": url, "title": job.get("title", ""), "reason": reason_txt})
                 applied_dict[url] = {
                     "id": job.get("id"),
                     "title": job.get("title"),
@@ -607,7 +608,7 @@ def run_applier(max_applies=MAX_APPLIES_DEFAULT, dry_run=DRY_RUN_DEFAULT):
                     "url": url,
                     "applied_at": datetime.now().isoformat(),
                     "status": "EXPIRED_OR_CLOSED",
-                    "reason": "Tin tuyển dụng đã đóng hoặc hết hạn trên hệ thống"
+                    "reason": reason_txt
                 }
                 save_applied_history(applied_dict)
                 if consecutive_fails >= 5:
@@ -637,8 +638,21 @@ def run_applier(max_applies=MAX_APPLIES_DEFAULT, dry_run=DRY_RUN_DEFAULT):
                     print("🛑" * 38 + "\n")
                     break
                 else:
+                    err_msg = str(res.get("error", status or "Lỗi nộp đơn"))
                     session_report["skipped_counts"]["errors"] += 1
-                    session_report["skipped_details"].append({"url": url, "title": job.get("title", ""), "reason": res.get("error", status or "Lỗi nộp đơn")})
+                    session_report["skipped_details"].append({"url": url, "title": job.get("title", ""), "reason": err_msg})
+                    if "net::ERR_FAILED" in err_msg:
+                        applied_dict[url] = {
+                            "id": job.get("id"),
+                            "title": job.get("title"),
+                            "company": job.get("company"),
+                            "salary": job.get("salary"),
+                            "url": url,
+                            "applied_at": datetime.now().isoformat(),
+                            "status": "URL_UNREACHABLE",
+                            "reason": err_msg
+                        }
+                        save_applied_history(applied_dict)
 
             time.sleep(2)
 

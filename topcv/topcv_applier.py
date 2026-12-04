@@ -432,6 +432,9 @@ async def apply_to_single_job(page, job_url: str, dry_run: bool = False) -> dict
 
         const isLoggedOut = bodyText.includes('Đăng nhập để ứng tuyển') || applyBtns.some(b => (b.innerText || '').includes('Đăng nhập'));
         const isBlocked = bodyText.includes('Sorry, you have been blocked') || bodyText.includes('Just a moment...');
+        const lowerBody = bodyText.toLowerCase();
+        const isQuotaLimited = lowerBody.includes('bạn đã đạt giới hạn ứng tuyển') || lowerBody.includes('việc làm trong 30 ngày gần nhất');
+        const limitMatch = bodyText.match(/Bạn đã đạt giới hạn ứng tuyển[^\n]*(?:\n[^\n]*)?/i);
 
         return {
             title: titleEl ? titleEl.innerText.trim() : document.title,
@@ -443,7 +446,9 @@ async def apply_to_single_job(page, job_url: str, dry_run: bool = False) -> dict
             isReapply: isReapply,
             matchedReason: matchedReason,
             isLoggedOut: !!isLoggedOut,
-            isBlocked: isBlocked
+            isBlocked: isBlocked,
+            isQuotaLimited: isQuotaLimited,
+            limitMessage: limitMatch ? limitMatch[0].replace(/\s+/g, ' ').trim() : ''
         };
     }""")
 
@@ -496,6 +501,12 @@ async def apply_to_single_job(page, job_url: str, dry_run: bool = False) -> dict
         log(f"ℹ️ [BỎ QUA KHÔNG NỘP LẠI] Việc làm này ĐÃ TỪNG ỨNG TUYỂN trên TopCV ({reason}).")
         log("🛡️  Tuyệt đối KHÔNG click nút 'Ứng tuyển lại' (Re-apply) để tránh bị sàn phát hiện hành vi spam.")
         return {"status": "ALREADY_APPLIED", "title": job_info["title"], "reason": reason}
+
+    if job_info.get("isQuotaLimited"):
+        limit_msg = job_info.get("limitMessage") or "Bạn đã đạt giới hạn ứng tuyển TopCV (200 việc làm / 30 ngày)"
+        log(f"🛑 [GIỚI HẠN TOPCV] {limit_msg}")
+        mark_topcv_daily_limited(limit_msg)
+        return {"status": "DAILY_LIMIT_REACHED", "title": job_info["title"], "reason": limit_msg}
 
     if not job_info.get("hasApplyBtn"):
         log("⚠️ Không tìm thấy nút ứng tuyển hợp lệ (việc làm có thể đã đóng, hết hạn hoặc đã ứng tuyển trước đó).")
