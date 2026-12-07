@@ -11434,5 +11434,75 @@
     "applied_at": "2026-12-04T18:27:00.131471",
     "status": "SUBMITTED",
     "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1796408807.png"
+  },
+  {
+    "id": "2139158",
+    "title": "Mới Phó Phòng Kinh Doanh",
+    "company": "Công Ty Cổ Phần Tập Đoàn Trường Hải (Thaco)",
+    "salary": "Thương lượng",
+    "url": "https://www.vietnamworks.com/pho-phong-kinh-doanh-1796614636811223366-2139158-jv",
+    "applied_at": "2026-12-07T09:59:11.867092",
+    "status": "SUBMITTED",
+    "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2139158.png"
+  },
+  {
+    "id": "2133138",
+    "title": "Mới Trưởng Phòng Kinh Doanh (Sales Manager)",
+    "company": "Tập Đoàn Vingroup - Công Ty Cổ Phần Vincom Retail",
+    "salary": "Thương lượng",
+    "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-sales-manager-2133138-jv",
+    "applied_at": "2026-12-07T09:59:27.212435",
+    "status": "SUBMITTED",
+    "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2133138.png"
+  },
+  {
+    "id": "2139111",
+    "title": "Mới Trưởng phòng Kinh doanh",
+    "company": "CÔNG TY CỔ PHẦN CS GROUP",
+    "salary": "Thương lượng",
+    "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-1796616957290845762-2139111-jv",
+    "applied_at": "2026-12-07T09:59:41.443926",
+    "status": "SUBMITTED",
+    "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2139111.png"
+  },
+  {
+    "id": "",
+    "title": "Trưởng Phòng Kinh Doanh - Viễn Thông & Cloud/Data Center.",
+    "company": "",
+    "salary": "",
+    "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-vien-thong-cloud-data-center-1796353877274683719-2138525-jv/",
+    "applied_at": "2026-12-07T09:59:57.093059",
+    "status": "SUBMITTED",
+    "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1796637583.png"
+  },
+  {
+    "id": "",
+    "title": "Chuyên gia/ CGCC kinh doanh số (cá nhân/doanh nghiệp) - Khối Ngân hàng số và Dữ liệu",
+    "company": "",
+    "salary": "",
+    "url": "https://www.vietnamworks.com/chuyen-gia-cgcc-kinh-doanh-so-ca-nhan-doanh-nghiep-khoi-ngan-hang-so-va-du-lieu-1796012028959837833-2136403-jv/",
+    "applied_at": "2026-12-07T10:00:11.726992",
+    "status": "SUBMITTED",
+    "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1796637599.png"
+  },
+  {
+    "id": "",
+    "title": "Trưởng Phòng Kinh Doanh (Hà Nội)",
+    "company": "",
+    "salary": "",
+    "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-ha-noi-1796197248049847662-2137345-jv/",
+    "applied_at": "2026-12-07T10:00:26.805006",
+    "status": "SUBMITTED",
+    "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1796637613.png"
+  },
+  {
+    "id": "",
+    "title": "E Commerce Team Leader (Shoppee/Tiktokshop)",
+    "company": "",
+    "salary": "",
+    "url": "https://www.vietnamworks.com/e-commerce-team-leader-shoppee-tiktokshop-1796610843888495726-2133890-jv/",
+    "applied_at": "2026-12-07T10:00:40.888463",
+    "status": "URL_UNREACHABLE",
+    "reason": "Page.goto: net::ERR_FAILED at https://www.vietnamworks.com/e-commerce-team-leader-shoppee-tiktokshop-1796610843888495726-2133890-jv/\nCall log:\n  - navigating to \"https://www.vietnamworks.com/e-commerce-team-leader-shoppee-tiktokshop-1796610843888495726-2133890-jv/\", waiting until \"domcontentloaded\"\n"
   }
 ]

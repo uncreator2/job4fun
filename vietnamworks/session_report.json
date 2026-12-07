@@ -1,36 +1,64 @@
 {
   "platform": "VietnamWorks",
-  "timestamp": "2026-12-04T18:26:16.533191",
-  "todo_count": 3,
-  "applied_count": 2,
+  "timestamp": "2026-12-07T09:58:55.259646",
+  "todo_count": 7,
+  "applied_count": 6,
   "applied_jobs": [
     {
-      "title": "[HN/HCM] Giám Đốc Khu Vực Kinh Doanh (Thu Nhập Từ 50 - 200M)",
-      "company": "",
-      "url": "https://www.vietnamworks.com/hn-hcm-giam-doc-khu-vuc-kinh-doanh-thu-nhap-tu-50-200m-1796031265602515870-2136798-jv/",
+      "title": "Mới Phó Phòng Kinh Doanh",
+      "company": "Công Ty Cổ Phần Tập Đoàn Trường Hải (Thaco)",
+      "url": "https://www.vietnamworks.com/pho-phong-kinh-doanh-1796614636811223366-2139158-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1796408793.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2139158.png"
     },
     {
-      "title": "Trưởng Phòng Phát Triển Kinh Doanh Chuỗi",
-      "company": "",
-      "url": "https://www.vietnamworks.com/truong-phong-phat-trien-kinh-doanh-chuoi--2137217-jv/",
+      "title": "Mới Trưởng Phòng Kinh Doanh (Sales Manager)",
+      "company": "Tập Đoàn Vingroup - Công Ty Cổ Phần Vincom Retail",
+      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-sales-manager-2133138-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1796408807.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2133138.png"
+    },
+    {
+      "title": "Mới Trưởng phòng Kinh doanh",
+      "company": "CÔNG TY CỔ PHẦN CS GROUP",
+      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-1796616957290845762-2139111-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2139111.png"
+    },
+    {
+      "title": "Trưởng Phòng Kinh Doanh - Viễn Thông & Cloud/Data Center.",
+      "company": "",
+      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-vien-thong-cloud-data-center-1796353877274683719-2138525-jv/",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1796637583.png"
+    },
+    {
+      "title": "Chuyên gia/ CGCC kinh doanh số (cá nhân/doanh nghiệp) - Khối Ngân hàng số và Dữ liệu",
+      "company": "",
+      "url": "https://www.vietnamworks.com/chuyen-gia-cgcc-kinh-doanh-so-ca-nhan-doanh-nghiep-khoi-ngan-hang-so-va-du-lieu-1796012028959837833-2136403-jv/",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1796637599.png"
+    },
+    {
+      "title": "Trưởng Phòng Kinh Doanh (Hà Nội)",
+      "company": "",
+      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-ha-noi-1796197248049847662-2137345-jv/",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1796637613.png"
     }
   ],
   "skipped_counts": {
-    "already_applied": 1,
+    "already_applied": 0,
     "expired": 0,
     "cf_blocked": 0,
     "daily_limit": 0,
-    "errors": 0
+    "errors": 1
   },
   "skipped_details": [
     {
-      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-b2b-sales-manager-2130382-jv",
-      "title": "Trưởng Phòng Kinh Doanh B2B (Sales Manager)",
-      "reason": "Đã ứng tuyển trước đó"
+      "url": "https://www.vietnamworks.com/e-commerce-team-leader-shoppee-tiktokshop-1796610843888495726-2133890-jv/",
+      "title": "E Commerce Team Leader (Shoppee/Tiktokshop)",
+      "reason": "Page.goto: net::ERR_FAILED at https://www.vietnamworks.com/e-commerce-team-leader-shoppee-tiktokshop-1796610843888495726-2133890-jv/\nCall log:\n  - navigating to \"https://www.vietnamworks.com/e-commerce-team-leader-shoppee-tiktokshop-1796610843888495726-2133890-jv/\", waiting until \"domcontentloaded\"\n"
     }
   ]
 }
