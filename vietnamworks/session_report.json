@@ -1,50 +1,43 @@
 {
   "platform": "VietnamWorks",
-  "timestamp": "2026-12-07T09:58:55.259646",
-  "todo_count": 7,
-  "applied_count": 6,
+  "timestamp": "2026-12-07T20:10:52.451627",
+  "todo_count": 5,
+  "applied_count": 5,
   "applied_jobs": [
     {
-      "title": "Mới Phó Phòng Kinh Doanh",
-      "company": "Công Ty Cổ Phần Tập Đoàn Trường Hải (Thaco)",
-      "url": "https://www.vietnamworks.com/pho-phong-kinh-doanh-1796614636811223366-2139158-jv",
+      "title": "Mới Crane Technician",
+      "company": "Công Ty TNHH Sarens Vietnam",
+      "url": "https://www.vietnamworks.com/crane-technician-1794966111897934979-2127782-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2139158.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2127782.png"
     },
     {
-      "title": "Mới Trưởng Phòng Kinh Doanh (Sales Manager)",
-      "company": "Tập Đoàn Vingroup - Công Ty Cổ Phần Vincom Retail",
-      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-sales-manager-2133138-jv",
+      "title": "Mới Business Development Manager (B2B) - Salary Up to VND 40 Million",
+      "company": "CÔNG TY CỔ PHẦN TỰ ĐỘNG HÓA VÀ ROBOTICS AUBOT",
+      "url": "https://www.vietnamworks.com/business-development-manager-b2b-salary-up-to-vnd-40-million-2127505-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2133138.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2127505.png"
     },
     {
-      "title": "Mới Trưởng phòng Kinh doanh",
-      "company": "CÔNG TY CỔ PHẦN CS GROUP",
-      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-1796616957290845762-2139111-jv",
+      "title": "Mới Corporate Sales Manager",
+      "company": "Navigos Search",
+      "url": "https://www.vietnamworks.com/corporate-sales-manager-38-2139182-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2139111.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2139182.png"
     },
     {
-      "title": "Trưởng Phòng Kinh Doanh - Viễn Thông & Cloud/Data Center.",
+      "title": "Phó Phòng Quản lý kế hoạch kinh doanh phụ trách Hiệu suất bán - Khối Ngân hàng Bán lẻ",
+      "company": "Ngân Hàng TMCP Sài Gòn – Hà Nội (SHB)",
+      "url": "https://www.vietnamworks.com/pho-phong-quan-ly-ke-hoach-kinh-doanh-phu-trach-hieu-suat-ban-khoi-ngan-hang-ban-le-1796366218308122760-2138589-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2138589.png"
+    },
+    {
+      "title": "Trưởng Bộ Phận Phát Triển Kinh Doanh Hộ Kinh Doanh và Doanh Nghiệp Siêu Nhỏ, Phân Khúc Hộ Kinh Doanh và Doanh Nghiệp Siêu Nhỏ, Khối Khách Hàng Cá Nhân",
       "company": "",
-      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-vien-thong-cloud-data-center-1796353877274683719-2138525-jv/",
+      "url": "https://www.vietnamworks.com/truong-bo-phan-phat-trien-kinh-doanh-ho-kinh-doanh-va-doanh-nghiep-sieu-nho-phan-khuc-ho-kinh-doanh-va-doanh-nghiep-sieu-nho-khoi-khach-hang-ca-nhan-1796374018790357069-2138795-jv/",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1796637583.png"
-    },
-    {
-      "title": "Chuyên gia/ CGCC kinh doanh số (cá nhân/doanh nghiệp) - Khối Ngân hàng số và Dữ liệu",
-      "company": "",
-      "url": "https://www.vietnamworks.com/chuyen-gia-cgcc-kinh-doanh-so-ca-nhan-doanh-nghiep-khoi-ngan-hang-so-va-du-lieu-1796012028959837833-2136403-jv/",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1796637599.png"
-    },
-    {
-      "title": "Trưởng Phòng Kinh Doanh (Hà Nội)",
-      "company": "",
-      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-ha-noi-1796197248049847662-2137345-jv/",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1796637613.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1796674339.png"
     }
   ],
   "skipped_counts": {
@@ -52,13 +45,7 @@
     "expired": 0,
     "cf_blocked": 0,
     "daily_limit": 0,
-    "errors": 1
+    "errors": 0
   },
-  "skipped_details": [
-    {
-      "url": "https://www.vietnamworks.com/e-commerce-team-leader-shoppee-tiktokshop-1796610843888495726-2133890-jv/",
-      "title": "E Commerce Team Leader (Shoppee/Tiktokshop)",
-      "reason": "Page.goto: net::ERR_FAILED at https://www.vietnamworks.com/e-commerce-team-leader-shoppee-tiktokshop-1796610843888495726-2133890-jv/\nCall log:\n  - navigating to \"https://www.vietnamworks.com/e-commerce-team-leader-shoppee-tiktokshop-1796610843888495726-2133890-jv/\", waiting until \"domcontentloaded\"\n"
-    }
-  ]
+  "skipped_details": []
 }

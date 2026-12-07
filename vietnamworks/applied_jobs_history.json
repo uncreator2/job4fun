@@ -11504,5 +11504,55 @@
     "applied_at": "2026-12-07T10:00:40.888463",
     "status": "URL_UNREACHABLE",
     "reason": "Page.goto: net::ERR_FAILED at https://www.vietnamworks.com/e-commerce-team-leader-shoppee-tiktokshop-1796610843888495726-2133890-jv/\nCall log:\n  - navigating to \"https://www.vietnamworks.com/e-commerce-team-leader-shoppee-tiktokshop-1796610843888495726-2133890-jv/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "id": "2127782",
+    "title": "Mới Crane Technician",
+    "company": "Công Ty TNHH Sarens Vietnam",
+    "salary": "Thương lượng",
+    "url": "https://www.vietnamworks.com/crane-technician-1794966111897934979-2127782-jv",
+    "applied_at": "2026-12-07T20:11:08.086133",
+    "status": "SUBMITTED",
+    "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2127782.png"
+  },
+  {
+    "id": "2127505",
+    "title": "Mới Business Development Manager (B2B) - Salary Up to VND 40 Million",
+    "company": "CÔNG TY CỔ PHẦN TỰ ĐỘNG HÓA VÀ ROBOTICS AUBOT",
+    "salary": "",
+    "url": "https://www.vietnamworks.com/business-development-manager-b2b-salary-up-to-vnd-40-million-2127505-jv",
+    "applied_at": "2026-12-07T20:11:33.993351",
+    "status": "SUBMITTED",
+    "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2127505.png"
+  },
+  {
+    "id": "2139182",
+    "title": "Mới Corporate Sales Manager",
+    "company": "Navigos Search",
+    "salary": "Thương lượng",
+    "url": "https://www.vietnamworks.com/corporate-sales-manager-38-2139182-jv",
+    "applied_at": "2026-12-07T20:11:54.724434",
+    "status": "SUBMITTED",
+    "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2139182.png"
+  },
+  {
+    "id": "2138589",
+    "title": "Phó Phòng Quản lý kế hoạch kinh doanh phụ trách Hiệu suất bán - Khối Ngân hàng Bán lẻ",
+    "company": "Ngân Hàng TMCP Sài Gòn – Hà Nội (SHB)",
+    "salary": "Thương lượng",
+    "url": "https://www.vietnamworks.com/pho-phong-quan-ly-ke-hoach-kinh-doanh-phu-trach-hieu-suat-ban-khoi-ngan-hang-ban-le-1796366218308122760-2138589-jv",
+    "applied_at": "2026-12-07T20:12:17.308757",
+    "status": "SUBMITTED",
+    "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2138589.png"
+  },
+  {
+    "id": "",
+    "title": "Trưởng Bộ Phận Phát Triển Kinh Doanh Hộ Kinh Doanh và Doanh Nghiệp Siêu Nhỏ, Phân Khúc Hộ Kinh Doanh và Doanh Nghiệp Siêu Nhỏ, Khối Khách Hàng Cá Nhân",
+    "company": "",
+    "salary": "",
+    "url": "https://www.vietnamworks.com/truong-bo-phan-phat-trien-kinh-doanh-ho-kinh-doanh-va-doanh-nghiep-sieu-nho-phan-khuc-ho-kinh-doanh-va-doanh-nghiep-sieu-nho-khoi-khach-hang-ca-nhan-1796374018790357069-2138795-jv/",
+    "applied_at": "2026-12-07T20:12:36.444398",
+    "status": "SUBMITTED",
+    "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1796674339.png"
   }
 ]
