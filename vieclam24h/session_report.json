@@ -1,22 +1,22 @@
 {
   "platform": "Vieclam24h",
-  "timestamp": "2026-12-07T09:54:27.992843",
+  "timestamp": "2026-12-07T20:00:22.124942",
   "todo_count": 2,
   "applied_count": 2,
   "applied_jobs": [
     {
-      "title": "Trưởng Phòng Kinh Doanh Xuất Nhập Khẩu",
+      "title": "Quản Lý Kinh Doanh / Sale Manager (Mảng Du Lịch)",
       "company": "Công Ty TNHH MTV Xe Điện Dk Việt Nhật",
-      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/truong-phong-kinh-doanh-xuat-nhap-khau-c13p210000160id201013875.html",
+      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/quan-ly-kinh-doanh-sale-manager-mang-du-lich-c13p210000160id201004081.html",
       "status": "APPLIED_SUCCESS",
-      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201013875.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201004081.png"
     },
     {
-      "title": "Trưởng Phòng Kinh Doanh Dự Án Thiết Bị & Phụ Kiện HVAC",
-      "company": "Công Ty TNHH MTV Xe Điện Dk Việt Nhật",
-      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/truong-phong-kinh-doanh-du-an-thiet-bi-phu-kien-hvac-c13p210000160id201013161.html",
+      "title": "[Hà Nội] Quản Lý Thị Trường Oppo Ứng Hoà - Mỹ Đức",
+      "company": "Công Ty Cổ Phần Ultd Thịnh Phát",
+      "url": "https://vieclam24h.vn/ban-si-ban-le-quan-ly-cua-hang/ha-noi-quan-ly-thi-truong-oppo-ung-hoa-my-duc-c6p210000160id201012762.html",
       "status": "APPLIED_SUCCESS",
-      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201013161.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201012762.png"
     }
   ],
   "skipped_counts": {

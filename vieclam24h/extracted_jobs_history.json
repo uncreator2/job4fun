@@ -3268,5 +3268,25 @@
     "location": "Hà Nội",
     "source": "vieclam24h",
     "crawled_at": "2026-12-07T09:53:10.038047"
+  },
+  {
+    "id": "201004081",
+    "title": "Quản Lý Kinh Doanh / Sale Manager (Mảng Du Lịch)",
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/quan-ly-kinh-doanh-sale-manager-mang-du-lich-c13p210000160id201004081.html",
+    "company": "Công Ty TNHH MTV Xe Điện Dk Việt Nhật",
+    "salary": "35 - 60 triệu",
+    "location": "Hà Nội",
+    "source": "vieclam24h",
+    "crawled_at": "2026-12-07T19:59:10.683804"
+  },
+  {
+    "id": "201012762",
+    "title": "[Hà Nội] Quản Lý Thị Trường Oppo Ứng Hoà - Mỹ Đức",
+    "url": "https://vieclam24h.vn/ban-si-ban-le-quan-ly-cua-hang/ha-noi-quan-ly-thi-truong-oppo-ung-hoa-my-duc-c6p210000160id201012762.html",
+    "company": "Công Ty Cổ Phần Ultd Thịnh Phát",
+    "salary": "8 - 12 triệu",
+    "location": "Hà Nội",
+    "source": "vieclam24h",
+    "crawled_at": "2026-12-07T20:00:00.495406"
   }
 ]
