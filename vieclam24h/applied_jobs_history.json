@@ -5470,5 +5470,55 @@
     "status": "APPLIED_SUCCESS",
     "applied_at": "2026-12-04T15:09:36.247242",
     "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201012014.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/quan-ly-kinh-doanh-otc-c13p210000160id201013804.html",
+    "id": "201013804",
+    "title": "Quản Lý Kinh Doanh OTC",
+    "applied_at": "portal_sync",
+    "status": "APPLIED_PORTAL"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/quan-ly-kinh-doanh-sales-manager-c13p210000187id201014092.html",
+    "id": "201014092",
+    "title": "Quản Lý Kinh Doanh (Sales Manager)",
+    "applied_at": "portal_sync",
+    "status": "APPLIED_PORTAL"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/area-sales-manager-quan-ly-kinh-doanh-khu-vuc-c13p210000187id201013194.html",
+    "id": "201013194",
+    "title": "Area Sales Manager - Quản Lý Kinh Doanh Khu Vực",
+    "applied_at": "portal_sync",
+    "status": "APPLIED_PORTAL"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/sales-manager-quan-ly-kinh-doanh-cho-thue-can-ho-dich-vu-di-lam-ngay-c13p210000187id201010269.html",
+    "id": "201010269",
+    "title": "Sales Manager - Quản Lý Kinh Doanh Cho Thuê Căn Hộ Dịch Vụ (Đi Làm Ngay)",
+    "applied_at": "portal_sync",
+    "status": "APPLIED_PORTAL"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/truong-phong-kinh-doanh-xuat-nhap-khau-c13p210000160id201013875.html",
+    "id": "201013875",
+    "title": "Trưởng Phòng Kinh Doanh Xuất Nhập Khẩu",
+    "company": "Công Ty TNHH MTV Xe Điện Dk Việt Nhật",
+    "salary": "35 - 60 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-07T09:54:44.125263",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201013875.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/truong-phong-kinh-doanh-du-an-thiet-bi-phu-kien-hvac-c13p210000160id201013161.html",
+    "id": "201013161",
+    "title": "Trưởng Phòng Kinh Doanh Dự Án Thiết Bị & Phụ Kiện HVAC",
+    "company": "Công Ty TNHH MTV Xe Điện Dk Việt Nhật",
+    "salary": "35 - 60 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-07T09:55:04.047479",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201013161.png"
   }
 ]

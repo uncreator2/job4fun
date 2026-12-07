@@ -1,36 +1,22 @@
 {
   "platform": "Vieclam24h",
-  "timestamp": "2026-12-04T15:07:37.554157",
-  "todo_count": 4,
-  "applied_count": 4,
+  "timestamp": "2026-12-07T09:54:27.992843",
+  "todo_count": 2,
+  "applied_count": 2,
   "applied_jobs": [
     {
-      "title": "Quản Lý Kinh Doanh Khu Vực - Hà Nội",
-      "company": "Công Ty TNHH Hattori Việt Nam",
-      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/quan-ly-kinh-doanh-khu-vuc-ha-noi-c13p210000160id201012016.html",
+      "title": "Trưởng Phòng Kinh Doanh Xuất Nhập Khẩu",
+      "company": "Công Ty TNHH MTV Xe Điện Dk Việt Nhật",
+      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/truong-phong-kinh-doanh-xuat-nhap-khau-c13p210000160id201013875.html",
       "status": "APPLIED_SUCCESS",
-      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201012016.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201013875.png"
     },
     {
-      "title": "Quản Lý Kinh Doanh Khu Vực - Tp HCM",
-      "company": "Công Ty TNHH Hattori Việt Nam",
-      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/quan-ly-kinh-doanh-khu-vuc-tp-hcm-c13p210000160id201012017.html",
+      "title": "Trưởng Phòng Kinh Doanh Dự Án Thiết Bị & Phụ Kiện HVAC",
+      "company": "Công Ty TNHH MTV Xe Điện Dk Việt Nhật",
+      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/truong-phong-kinh-doanh-du-an-thiet-bi-phu-kien-hvac-c13p210000160id201013161.html",
       "status": "APPLIED_SUCCESS",
-      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201012017.png"
-    },
-    {
-      "title": "Quản Lý Kinh Doanh Khu Vực (Thu Nhập 35 - 60 Triệu)",
-      "company": "Công Ty TNHH Thương Mại Ats Việt Nam",
-      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/quan-ly-kinh-doanh-khu-vuc-thu-nhap-35-60-trieu-c13p210000160id201012004.html",
-      "status": "APPLIED_SUCCESS",
-      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201012004.png"
-    },
-    {
-      "title": "Quản Lý Kinh Doanh Khu Vực (Đi Làm Ngay)",
-      "company": "Công Ty TNHH Thương Mại Ats Việt Nam",
-      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/quan-ly-kinh-doanh-khu-vuc-di-lam-ngay-c13p210000160id201012014.html",
-      "status": "APPLIED_SUCCESS",
-      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201012014.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201013161.png"
     }
   ],
   "skipped_counts": {
