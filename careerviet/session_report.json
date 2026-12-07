@@ -1,13 +1,25 @@
 {
   "platform": "CareerViet",
-  "timestamp": "2026-12-04T06:29:53.089471",
-  "todo_count": 1,
-  "applied_count": 1,
+  "timestamp": "2026-12-07T09:50:57.209156",
+  "todo_count": 3,
+  "applied_count": 3,
   "applied_jobs": [
     {
-      "title": "Giám đốc Ngân hàng bán lẻ",
-      "company": "Ngân Hàng TMCP Quốc Tế Việt Nam",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-ngan-hang-ban-le.35C8F8CD.html",
+      "title": "Giám đốc Điều hành",
+      "company": "CÔNG TY CỔ PHẦN TẬP ĐOÀN BẮC MIỀN TRUNG",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-dieu-hanh.35C8FF33.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "Chuyên Viên/ CVCC/ Chuyên Gia/ Trưởng Phòng Quản Trị Khách Hàng (AM)",
+      "company": "Tổng công ty Cổ phần Bảo hiểm Bưu điện",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-cvcc-chuyen-gia-truong-phong-quan-tri-khach-hang-am.35C8FF82.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "[Hà Nội] Trưởng phòng Khách hàng doanh nghiệp lớn",
+      "company": "Ngân hàng TMCP Lộc Phát Việt Nam (LPBank)",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/ha-noi-truong-phong-khach-hang-doanh-nghiep-lon.35C8FA4D.html",
       "status": "APPLIED_OK"
     }
   ],
