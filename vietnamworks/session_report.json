@@ -1,22 +1,57 @@
 {
   "platform": "VietnamWorks",
-  "timestamp": "2026-12-08T03:21:22.218639",
-  "todo_count": 2,
-  "applied_count": 2,
+  "timestamp": "2026-12-08T12:03:04.046015",
+  "todo_count": 7,
+  "applied_count": 7,
   "applied_jobs": [
     {
-      "title": "Sales Manager",
-      "company": "Công Ty Cổ Phần Dệt Bảo Minh",
-      "url": "https://www.vietnamworks.com/sales-manager-1796360601388598061-2138621-jv",
+      "title": "Mới [Global Manufacturing] Future Leader - Quality Director",
+      "company": "VINFAST TRADING AND PRODUCTION JSC",
+      "url": "https://www.vietnamworks.com/global-manufacturing-future-leader-quality-director-2131568-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2138621.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2131568.png"
     },
     {
-      "title": "Mới Quản Lý Kinh Doanh Vùng (Bancassurance / Timeshare)",
-      "company": "Công Ty Cổ Phần Vinpearl",
-      "url": "https://www.vietnamworks.com/quan-ly-kinh-doanh-vung-bancassurance-timeshare-1796698722749527799-2139577-jv",
+      "title": "Business Development Manager (B2B) - Salary Up to VND 60 Million",
+      "company": "CÔNG TY CỔ PHẦN TỰ ĐỘNG HÓA VÀ ROBOTICS AUBOT",
+      "url": "https://www.vietnamworks.com/business-development-manager-b2b-salary-up-to-vnd-60-million-2127505-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2139577.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2127505.png"
+    },
+    {
+      "title": "Assistant Manager, Technical Sales (Painting & Coating)",
+      "company": "DKSH Vietnam Co., Ltd.",
+      "url": "https://www.vietnamworks.com/assistant-manager-technical-sales-painting-coating-1796529476456048720-2138997-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2138997.png"
+    },
+    {
+      "title": "Channel Sales And Distribution Manager",
+      "company": "Vietpay Corporation",
+      "url": "https://www.vietnamworks.com/channel-sales-and-distribution-manager-1796272628494599641-2138169-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2138169.png"
+    },
+    {
+      "title": "Mới Nhân Viên Kinh Doanh ( Sales Engineer / Sales Manager ) - HCM - Hà Nội",
+      "company": "Công Ty Cổ Phần Công Nghệ Thành Thiên",
+      "url": "https://www.vietnamworks.com/nhan-vien-kinh-doanh-sales-engineer-sales-manager-hcm-ha-noi-1796726207138878138-2139895-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2139895.png"
+    },
+    {
+      "title": "Enterprise Business Manager",
+      "company": "",
+      "url": "https://www.vietnamworks.com/enterprise-business-manager-1795772347516038598-2136100-jv/",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1796731471.png"
+    },
+    {
+      "title": "Mới Giám Đốc Kinh Doanh (Chuỗi: Vinwonders - Lĩnh Vực: Khu Vui Chơi Giải Trí/ Công Viên Chủ Đề)",
+      "company": "Công Ty Cổ Phần Vinpearl",
+      "url": "https://www.vietnamworks.com/giam-doc-kinh-doanh-chuoi-vinwonders-linh-vuc-khu-vui-choi-giai-tri-cong-vien-chu-de-1796714875568593286-2139748-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2139748.png"
     }
   ],
   "skipped_counts": {
