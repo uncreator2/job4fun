@@ -1,55 +1,13 @@
 {
   "platform": "CareerViet",
-  "timestamp": "2026-12-08T11:53:01.168537",
-  "todo_count": 8,
-  "applied_count": 8,
+  "timestamp": "2026-12-08T18:50:02.483169",
+  "todo_count": 1,
+  "applied_count": 1,
   "applied_jobs": [
     {
-      "title": "Senior Sales Manager",
-      "company": "CareerViet",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/senior-sales-manager.35C90103.html",
-      "status": "APPLIED_OK"
-    },
-    {
-      "title": "Trưởng Phòng Pháp Chế",
-      "company": "Công ty TNHH Thiên Thủy Mộc",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-phap-che.35C8F947.html",
-      "status": "APPLIED_OK"
-    },
-    {
-      "title": "TRƯỞNG PHÒNG PHÁT TRIỂN THỊ TRƯỜNG - MIỀN BẮC",
-      "company": "Công ty TNHH SX-TM Thép Tây Nam",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-phat-trien-thi-truong-mien-bac.35C90180.html",
-      "status": "APPLIED_OK"
-    },
-    {
-      "title": "Giám đốc Phát triển kinh doanh Vùng - Lending (KV Phía Bắc)",
-      "company": "Ngân Hàng TMCP Quốc Tế Việt Nam",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-phat-trien-kinh-doanh-vung-lending-kv-phia-bac.35C90122.html",
-      "status": "APPLIED_OK"
-    },
-    {
-      "title": "Giám Đốc Phát Triển Kinh Doanh Vùng - Wealth",
-      "company": "Ngân Hàng TMCP Quốc Tế Việt Nam",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-phat-trien-kinh-doanh-vung-wealth.35C90111.html",
-      "status": "APPLIED_OK"
-    },
-    {
-      "title": "Giám Đốc Tài Chính ( CFO)",
-      "company": "SANAKY MIỀN BẮC",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-tai-chinh-cfo.35C8F799.html",
-      "status": "APPLIED_OK"
-    },
-    {
-      "title": "Giám đốc Tài chính (Bất động sản)",
-      "company": "Tập Đoàn Tân Á Đại Thành",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-tai-chinh-bat-dong-san.35C8C634.html",
-      "status": "APPLIED_OK"
-    },
-    {
-      "title": "GIÁM ĐỐC TÀI CHÍNH",
-      "company": "CÔNG TY TNHH PHỒN THỊNH - TAE GWANG",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-tai-chinh.35C8E12B.html",
+      "title": "Assistant Sales Manager (based in Hanoi)",
+      "company": "TÜV SÜD Vietnam",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/assistant-sales-manager-based-in-hanoi.35C901B4.html",
       "status": "APPLIED_OK"
     }
   ],
