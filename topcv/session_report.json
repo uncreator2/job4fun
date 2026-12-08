@@ -1,6 +1,6 @@
 {
   "platform": "TopCV",
-  "timestamp": "2026-12-08T19:00:23.862669",
+  "timestamp": "2026-12-08T21:42:56.324734",
   "todo_count": 37,
   "applied_count": 0,
   "applied_jobs": [],
@@ -13,11 +13,6 @@
   },
   "skipped_details": [
     {
-      "url": "https://www.topcv.vn/viec-lam/cong-tac-vien-seeding-khoa-hoc-cong-nghe/2034211.html",
-      "title": "Cộng Tác Viên Seeding Khóa Học Công Nghệ",
-      "reason": "Modal ứng tuyển không mở được"
-    },
-    {
       "url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-telesale/1363337.html",
       "title": "Trưởng Phòng Kinh Doanh (Telesale)",
       "reason": "Modal ứng tuyển không mở được"
@@ -25,6 +20,11 @@
     {
       "url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-b2b-b2g-giao-duc/2372088.html",
       "title": "Trưởng Phòng Kinh Doanh (B2B/B2G - Giáo Dục)",
+      "reason": "Modal ứng tuyển không mở được"
+    },
+    {
+      "url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-telesale-mang-duoc-pham/2372179.html",
+      "title": "Trưởng Phòng Kinh Doanh (TeleSale) Mảng Dược Phẩm",
       "reason": "Modal ứng tuyển không mở được"
     }
   ]
