@@ -1,7 +1,7 @@
 {
   "platform": "TopCV",
-  "timestamp": "2026-12-08T03:25:15.697923",
-  "todo_count": 27,
+  "timestamp": "2026-12-08T12:08:29.496937",
+  "todo_count": 36,
   "applied_count": 0,
   "applied_jobs": [],
   "skipped_counts": {
@@ -13,18 +13,18 @@
   },
   "skipped_details": [
     {
-      "url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-telesale/1363337.html",
-      "title": "Trưởng Phòng Kinh Doanh (Telesale)",
+      "url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-tai-ha-noi/2375158.html",
+      "title": "Trưởng Phòng Kinh Doanh Tại Hà Nội",
       "reason": "Modal ứng tuyển không mở được"
     },
     {
-      "url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-b2b-b2g-giao-duc/2372088.html",
-      "title": "Trưởng Phòng Kinh Doanh (B2B/B2G - Giáo Dục)",
+      "url": "https://www.topcv.vn/viec-lam/tro-ly-pho-giam-doc-kinh-doanh-nam-ha-dong-ha-noi/2374694.html",
+      "title": "Trợ Lý Phó Giám Đốc Kinh Doanh - Nam - Hà Đông, Hà Nội",
       "reason": "Modal ứng tuyển không mở được"
     },
     {
-      "url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-telesale-mang-duoc-pham/2372179.html",
-      "title": "Trưởng Phòng Kinh Doanh (TeleSale) Mảng Dược Phẩm",
+      "url": "https://www.topcv.vn/viec-lam/tro-ly-giam-doc-kinh-doanh/2374900.html",
+      "title": "Trợ Lý Giám Đốc Kinh Doanh",
       "reason": "Modal ứng tuyển không mở được"
     }
   ]
