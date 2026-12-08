@@ -1,22 +1,15 @@
 {
   "platform": "Vieclam24h",
-  "timestamp": "2026-12-07T20:00:22.124942",
-  "todo_count": 2,
-  "applied_count": 2,
+  "timestamp": "2026-12-08T03:15:27.330367",
+  "todo_count": 1,
+  "applied_count": 1,
   "applied_jobs": [
     {
-      "title": "Quản Lý Kinh Doanh / Sale Manager (Mảng Du Lịch)",
+      "title": "Sales Manager (Hà Nội)",
       "company": "Công Ty TNHH MTV Xe Điện Dk Việt Nhật",
-      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/quan-ly-kinh-doanh-sale-manager-mang-du-lich-c13p210000160id201004081.html",
+      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/sales-manager-ha-noi-c13p210000160id200870666.html",
       "status": "APPLIED_SUCCESS",
-      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201004081.png"
-    },
-    {
-      "title": "[Hà Nội] Quản Lý Thị Trường Oppo Ứng Hoà - Mỹ Đức",
-      "company": "Công Ty Cổ Phần Ultd Thịnh Phát",
-      "url": "https://vieclam24h.vn/ban-si-ban-le-quan-ly-cua-hang/ha-noi-quan-ly-thi-truong-oppo-ung-hoa-my-duc-c6p210000160id201012762.html",
-      "status": "APPLIED_SUCCESS",
-      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201012762.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_200870666.png"
     }
   ],
   "skipped_counts": {
