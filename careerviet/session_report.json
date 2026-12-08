@@ -1,25 +1,19 @@
 {
   "platform": "CareerViet",
-  "timestamp": "2026-12-07T09:50:57.209156",
-  "todo_count": 3,
-  "applied_count": 3,
+  "timestamp": "2026-12-08T03:11:56.158864",
+  "todo_count": 2,
+  "applied_count": 2,
   "applied_jobs": [
     {
-      "title": "Giám đốc Điều hành",
-      "company": "CÔNG TY CỔ PHẦN TẬP ĐOÀN BẮC MIỀN TRUNG",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-dieu-hanh.35C8FF33.html",
+      "title": "Key Account Manager",
+      "company": "Công ty Cổ Phần Gourmet Partner Việt Nam",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/key-account-manager.35C8E632.html",
       "status": "APPLIED_OK"
     },
     {
-      "title": "Chuyên Viên/ CVCC/ Chuyên Gia/ Trưởng Phòng Quản Trị Khách Hàng (AM)",
-      "company": "Tổng công ty Cổ phần Bảo hiểm Bưu điện",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-cvcc-chuyen-gia-truong-phong-quan-tri-khach-hang-am.35C8FF82.html",
-      "status": "APPLIED_OK"
-    },
-    {
-      "title": "[Hà Nội] Trưởng phòng Khách hàng doanh nghiệp lớn",
-      "company": "Ngân hàng TMCP Lộc Phát Việt Nam (LPBank)",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/ha-noi-truong-phong-khach-hang-doanh-nghiep-lon.35C8FA4D.html",
+      "title": "Overseas Sales Director (Thailand / South America Market)",
+      "company": "Tập Đoàn Karofi Holding",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/overseas-sales-director-thailand-south-america-market.35C9000E.html",
       "status": "APPLIED_OK"
     }
   ],
