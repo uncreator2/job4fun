@@ -1,29 +1,15 @@
 {
   "platform": "VietnamWorks",
-  "timestamp": "2026-12-08T18:56:30.103689",
-  "todo_count": 3,
-  "applied_count": 3,
+  "timestamp": "2026-12-09T00:26:28.024855",
+  "todo_count": 1,
+  "applied_count": 1,
   "applied_jobs": [
     {
-      "title": "Enterprise Sales & Strategic Partnerships Manager",
-      "company": "Vietpay Corporation",
-      "url": "https://www.vietnamworks.com/enterprise-sales-strategic-partnerships-manager-1796617857670026115-2139144-jv",
+      "title": "Senior Sales Executive (Polymer)",
+      "company": "",
+      "url": "https://www.vietnamworks.com/senior-sales-executive-polymer-1796718326810173445-2139760-jv/",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2139144.png"
-    },
-    {
-      "title": "Business Development Manager (Enterprise)",
-      "company": "Công Ty Cổ Phần Công Nghệ Sapo",
-      "url": "https://www.vietnamworks.com/business-development-manager-enterprise-1796183058856120666-2137584-jv",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2137584.png"
-    },
-    {
-      "title": "Trưởng Phòng Phát Triển Kinh Doanh Và Marketing",
-      "company": "Công Ty TNHH Thực Phẩm Sạch Thương Mại T&P",
-      "url": "https://www.vietnamworks.com/truong-phong-phat-trien-kinh-doanh-va-marketing-2130730-jv",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2130730.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1796775988.png"
     }
   ],
   "skipped_counts": {
