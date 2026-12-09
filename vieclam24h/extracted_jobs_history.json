@@ -3298,5 +3298,25 @@
     "location": "Hà Nội",
     "source": "vieclam24h",
     "crawled_at": "2026-12-08T03:13:56.039655"
+  },
+  {
+    "id": "201015179",
+    "title": "Trưởng Phòng Kinh Doanh",
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/truong-phong-kinh-doanh-c13p210000187id201015179.html",
+    "company": "",
+    "salary": "Thoả thuận",
+    "location": "TP.HCM",
+    "source": "vieclam24h",
+    "crawled_at": "2026-12-09T00:21:13.103049"
+  },
+  {
+    "id": "201015104",
+    "title": "Trưởng Phòng Logistic",
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/truong-phong-logistic-c13p210000187id201015104.html",
+    "company": "",
+    "salary": "Thoả thuận",
+    "location": "TP.HCM",
+    "source": "vieclam24h",
+    "crawled_at": "2026-12-09T00:21:13.103059"
   }
 ]
