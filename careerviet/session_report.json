@@ -1,13 +1,37 @@
 {
   "platform": "CareerViet",
-  "timestamp": "2026-12-08T18:50:02.483169",
-  "todo_count": 1,
-  "applied_count": 1,
+  "timestamp": "2026-12-09T12:47:11.836946",
+  "todo_count": 5,
+  "applied_count": 5,
   "applied_jobs": [
     {
-      "title": "Assistant Sales Manager (based in Hanoi)",
-      "company": "TÜV SÜD Vietnam",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/assistant-sales-manager-based-in-hanoi.35C901B4.html",
+      "title": "Giám Đốc Trung Tâm Marketing Và Truyền Thông",
+      "company": "Công ty Cổ phần Tập đoàn Meey Land",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-trung-tam-marketing-va-truyen-thong.35C9018D.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "Trợ lý Tổng Giám Đốc (Mảng Kinh Doanh)",
+      "company": "Công ty TNHH Thiên Thủy Mộc",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/tro-ly-tong-giam-doc-mang-kinh-doanh.35C90280.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "Trợ lí Tổng giám đốc tài chính",
+      "company": "Hoàng Cương Group - Hệ Thống Bếp Hoàng Cương",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/tro-li-tong-giam-doc-tai-chinh.35C8F5DB.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "Trưởng phòng kinh doanh",
+      "company": "CÔNG TY CỔ PHẦN HỌC VIỆN MINH TRÍ THÀNH",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh.35C902B2.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "Trưởng Phòng Kinh Doanh",
+      "company": "CÔNG TY CỔ PHẦN THÔNG GIÓ CÔNG NGHIỆP BREEZE",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh.35C8F941.html",
       "status": "APPLIED_OK"
     }
   ],
