@@ -1,44 +1,64 @@
 {
   "platform": "VietnamWorks",
-  "timestamp": "2026-12-09T21:35:13.603141",
-  "todo_count": 4,
-  "applied_count": 4,
+  "timestamp": "2026-12-10T04:43:59.577465",
+  "todo_count": 7,
+  "applied_count": 6,
   "applied_jobs": [
     {
-      "title": "[Hot] Quản Lý Kiểm Soát Tài Chính",
-      "company": "Công ty Cổ phần Sản xuất và Kinh doanh VinMetal",
-      "url": "https://www.vietnamworks.com/hot-quan-ly-kiem-soat-tai-chinh-2121479-jv",
+      "title": "Mechanical Design Engineer - Tooling/fixture (Global Team)",
+      "company": "Molex Vietnam Co., Ltd.",
+      "url": "https://www.vietnamworks.com/mechanical-design-engineer-tooling-fixture-global-team-1795676659772603703-2135304-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2121479.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2135304.png"
     },
     {
-      "title": "Sale - Vận Đơn",
-      "company": "",
-      "url": "https://www.vietnamworks.com/sale-van-don-1795752747630379726-2133439-jv/",
+      "title": "Executive Assistant MB Representative Office in Taiwan - Chuyên viên Văn phòng đại diện MB tại Đài Loan (2026TD456734)",
+      "company": "NGÂN HÀNG TMCP QUÂN ĐỘI – MBBANK",
+      "url": "https://www.vietnamworks.com/executive-assistant-mb-representative-office-in-taiwan-chuyen-vien-van-phong-dai-dien-mb-tai-dai-loan-2026td456734-1795748802681715361-2135727-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1796852131.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2135727.png"
     },
     {
-      "title": "Giám Đốc Phát Triển Mạng Lưới Đại Lý Xe Tải | Network Development Manager",
-      "company": "",
-      "url": "https://www.vietnamworks.com/giam-doc-phat-trien-mang-luoi-dai-ly-xe-tai-network-development-manager-1796784294746246307-2140014-jv/",
+      "title": "Mới Trưởng Ban Tư Vấn Giám Sát Xây Dựng Công Trình Hồ Đập",
+      "company": "Công Ty CP Tập Đoàn Đầu Tư Việt Phương",
+      "url": "https://www.vietnamworks.com/truong-ban-tu-van-giam-sat-xay-dung-cong-trinh-ho-dap-1796869283863327317-2140549-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1796852145.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2140549.png"
     },
     {
-      "title": "Trưởng Ban Thương Mại - Có thể đi làm sau tết",
-      "company": "",
-      "url": "https://www.vietnamworks.com/truong-ban-thuong-mai-co-the-di-lam-sau-tet-1796804324052822420-2138341-jv/",
+      "title": "Mới Quản Lý Kinh Doanh Khu Vực (ASM) - Lương upto 40tr",
+      "company": "CÔNG TY TNHH DAICHI VIỆT NAM",
+      "url": "https://www.vietnamworks.com/quan-ly-kinh-doanh-khu-vuc-asm-luong-upto-40tr-1796876721322352168-2140532-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1796852160.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2140532.png"
+    },
+    {
+      "title": "Mới Trưởng Phòng Kinh Doanh Công Nghiệp",
+      "company": "CÔNG TY CỔ PHẦN TẬP ĐOÀN BMK",
+      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-cong-nghiep-1796876002163427818-2140656-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2140656.png"
+    },
+    {
+      "title": "Sales Director | Giám Đốc Kinh Doanh",
+      "company": "CÔNG TY TNHH UNIVERSAL ENGINEERING CORPORATION",
+      "url": "https://www.vietnamworks.com/sales-director-giam-doc-kinh-doanh-1796718289681947815-2137457-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2137457.png"
     }
   ],
   "skipped_counts": {
-    "already_applied": 0,
+    "already_applied": 1,
     "expired": 0,
     "cf_blocked": 0,
     "daily_limit": 0,
     "errors": 0
   },
-  "skipped_details": []
+  "skipped_details": [
+    {
+      "url": "https://www.vietnamworks.com/chuyen-vien-giam-sat-son-chong-an-mon-vo-tau-lam-viec-tai-trung-quoc-1796614179319731339-2128708-jv",
+      "title": "Chuyên Viên Giám Sát Sơn, Chống Ăn Mòn Vỏ Tàu (làm việc tại Trung Quốc)",
+      "reason": "Đã ứng tuyển trước đó"
+    }
+  ]
 }
