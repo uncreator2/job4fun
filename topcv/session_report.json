@@ -1,7 +1,7 @@
 {
   "platform": "TopCV",
-  "timestamp": "2026-12-11T07:01:45.427740",
-  "todo_count": 66,
+  "timestamp": "2026-12-11T16:35:20.633982",
+  "todo_count": 78,
   "applied_count": 0,
   "applied_jobs": [],
   "skipped_counts": {
@@ -13,18 +13,18 @@
   },
   "skipped_details": [
     {
-      "url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-nganh-my-pham-tai-ha-noi/2234007.html",
-      "title": "Trưởng Phòng Kinh Doanh Ngành Mỹ Phẩm - Tại Hà Nội",
+      "url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-chuoi-cua-hang/2377932.html",
+      "title": "Trưởng Phòng Kinh Doanh Chuỗi Cửa Hàng",
       "reason": "Modal ứng tuyển không mở được"
     },
     {
-      "url": "https://www.topcv.vn/viec-lam/nhan-vien-du-an-thoi-trang/2377209.html",
-      "title": "Nhân Viên Dự Án Thời Trang",
+      "url": "https://www.topcv.vn/viec-lam/quan-ly-kinh-doanh-van-phong-hoa-hong-cao/2126875.html",
+      "title": "Quản Lý Kinh Doanh Văn Phòng (Hoa Hồng Cao)",
       "reason": "Modal ứng tuyển không mở được"
     },
     {
-      "url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-telesale/1363337.html",
-      "title": "Trưởng Phòng Kinh Doanh (Telesale)",
+      "url": "https://www.topcv.vn/viec-lam/area-sales-manager/2352214.html",
+      "title": "Area Sales Manager",
       "reason": "Modal ứng tuyển không mở được"
     }
   ]
