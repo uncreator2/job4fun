@@ -1,7 +1,7 @@
 {
   "platform": "TopCV",
-  "timestamp": "2026-12-10T23:20:44.773968",
-  "todo_count": 61,
+  "timestamp": "2026-12-11T03:03:42.968129",
+  "todo_count": 64,
   "applied_count": 0,
   "applied_jobs": [],
   "skipped_counts": {
@@ -13,18 +13,18 @@
   },
   "skipped_details": [
     {
-      "url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-telesale/1363337.html",
-      "title": "Trưởng Phòng Kinh Doanh (Telesale)",
+      "url": "https://www.topcv.vn/viec-lam/quan-ly-kinh-doanh-sales-manager-truong-phong-kd/2315861.html",
+      "title": "Quản Lý Kinh Doanh/ Sales Manager/ Trưởng Phòng KD",
       "reason": "Modal ứng tuyển không mở được"
     },
     {
-      "url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-b2b-b2g-giao-duc/2372088.html",
-      "title": "Trưởng Phòng Kinh Doanh (B2B/B2G - Giáo Dục)",
+      "url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh/2376758.html",
+      "title": "Trưởng Phòng Kinh Doanh",
       "reason": "Modal ứng tuyển không mở được"
     },
     {
-      "url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-telesale-mang-duoc-pham/2372179.html",
-      "title": "Trưởng Phòng Kinh Doanh (TeleSale) Mảng Dược Phẩm",
+      "url": "https://www.topcv.vn/viec-lam/investment-consultant-telesales/2377310.html",
+      "title": "Investment Consultant (Telesales)",
       "reason": "Modal ứng tuyển không mở được"
     }
   ]
