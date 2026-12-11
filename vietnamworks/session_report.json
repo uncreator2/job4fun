@@ -1,36 +1,15 @@
 {
   "platform": "VietnamWorks",
-  "timestamp": "2026-12-10T23:16:23.911972",
-  "todo_count": 4,
-  "applied_count": 4,
+  "timestamp": "2026-12-11T03:00:09.119661",
+  "todo_count": 1,
+  "applied_count": 1,
   "applied_jobs": [
     {
-      "title": "Mới Chuyên Viên Kiểm Soát Rủi Ro, Tuân Thủ Và Kiểm Soát Nội Bộ - (Làm Việc Tại Nước Ngoài - Mozambique) - Mức Lương Từ 2.000 - 2.400 USD Net/tháng",
-      "company": "Viettel Mozambique (Movitel S.A)",
-      "url": "https://www.vietnamworks.com/chuyen-vien-kiem-soat-rui-ro-tuan-thu-va-kiem-soat-noi-bo-lam-viec-tai-nuoc-ngoai-mozambique-muc-luong-tu-2-000-2-400-usd-net-thang-1796926636799192034-2138206-jv",
+      "title": "Software Engineer",
+      "company": "Tn Solution",
+      "url": "https://www.vietnamworks.com/software-engineer-1796904339166991182-2141123-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2138206.png"
-    },
-    {
-      "title": "Sales Manager (Salary upto $2000)",
-      "company": "",
-      "url": "https://www.vietnamworks.com/sales-manager-salary-upto-2000-1796867433531107688-2140324-jv/",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1796944598.png"
-    },
-    {
-      "title": "Quản lý Phát triển Kênh Đối tác Offline",
-      "company": "",
-      "url": "https://www.vietnamworks.com/quan-ly-phat-trien-kenh-doi-tac-offline-1796876589717106007-2140611-jv/",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1796944616.png"
-    },
-    {
-      "title": "Trưởng Phòng Kinh Doanh Công Nghiệp",
-      "company": "",
-      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-cong-nghiep-1796876002163427818-2140656-jv/",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1796944631.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2141123.png"
     }
   ],
   "skipped_counts": {
