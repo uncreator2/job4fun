@@ -1,13 +1,19 @@
 {
   "platform": "CareerViet",
-  "timestamp": "2026-12-10T15:23:36.704146",
-  "todo_count": 1,
-  "applied_count": 1,
+  "timestamp": "2026-12-11T06:50:13.201029",
+  "todo_count": 2,
+  "applied_count": 2,
   "applied_jobs": [
     {
-      "title": "SALE MANAGER",
-      "company": "THỜI TRANG LINING_CÔNG TY TNHH QUỐC TẾ HẢI LONG",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/sale-manager.35C904C4.html",
+      "title": "Trưởng Phòng Kinh Doanh Bán Buôn",
+      "company": "Công ty cổ phần Nu Việt Nam",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-ban-buon.35C9066D.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "Giám sát Bán lẻ (Retail Supervisor - Philippines Market)",
+      "company": "Tập Đoàn Karofi Holding",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-sat-ban-le-retail-supervisor-philippines-market.35C8FD32.html",
       "status": "APPLIED_OK"
     }
   ],
