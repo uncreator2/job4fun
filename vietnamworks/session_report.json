@@ -1,15 +1,71 @@
 {
   "platform": "VietnamWorks",
-  "timestamp": "2026-12-11T06:58:04.758246",
-  "todo_count": 1,
-  "applied_count": 1,
+  "timestamp": "2026-12-11T16:29:52.768850",
+  "todo_count": 9,
+  "applied_count": 9,
   "applied_jobs": [
     {
-      "title": "Influencer Marketing: Tiếng Tây Ban Nha/ Tiếng Ý/ Đức/ Pháp/ Đan Mạch/ Ba Lan/ Thổ Nhĩ Kỳ/ Romania (Fresher - Làm Remote)",
-      "company": "Công Ty TNHH PICKDI Việt Nam",
-      "url": "https://www.vietnamworks.com/influencer-marketing-tieng-tay-ban-nha-tieng-y-djuc-phap-djan-mach-ba-lan-tho-nhi-ky-romania-fresher-lam-remote-2140873-jv",
+      "title": "Trưởng Phòng Kinh Doanh & Phát Triển Đại Lý Miền Bắc (Sales & Dealer Development Manager)",
+      "company": "Hino Motors Vietnam, LTD.",
+      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-phat-trien-dai-ly-mien-bac-sales-dealer-development-manager-1796897271667977609-2141046-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2140873.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2141046.png"
+    },
+    {
+      "title": "Quản Lý Kinh Doanh (Chuyên Viên - Phó Phòng) - Đi làm sau Tết",
+      "company": "Navigos Search's Client",
+      "url": "https://www.vietnamworks.com/quan-ly-kinh-doanh-chuyen-vien-pho-phong-dji-lam-sau-tet-2133967-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2133967.png"
+    },
+    {
+      "title": "Business Development Manager (Tender & Proposal)",
+      "company": "Navigos Search's Client",
+      "url": "https://www.vietnamworks.com/business-development-manager-tender-and-proposal-2135255-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2135255.png"
+    },
+    {
+      "title": "Mới Quản Lý Kinh Doanh TBYT Phẫu Thuật ENT Hà Nội & HCM - Thu nhập không giới hạn",
+      "company": "CÔNG TY CỔ PHẦN CÔNG NGHỆ VÀ THIẾT BỊ Y TẾ TÂM VIỆT",
+      "url": "https://www.vietnamworks.com/quan-ly-kinh-doanh-tbyt-phau-thuat-ent-ha-noi-hcm-thu-nhap-khong-gioi-han-1795772473912282791-2136105-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2136105.png"
+    },
+    {
+      "title": "ICT Brand & Marketing Manager / Specialist (Huawei Enterprise Business)",
+      "company": "Công Ty TNHH Công Nghệ Huawei Việt Nam",
+      "url": "https://www.vietnamworks.com/ict-brand-and-marketing-manager-specialist-huawei-enterprise-business-2132868-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2132868.png"
+    },
+    {
+      "title": "Giám Đốc Cao Cấp Đánh Giá Và Quản Lý TSBĐ",
+      "company": "Ngân Hàng TMCP Xuất Nhập Khẩu Việt Nam (Eximbank)",
+      "url": "https://www.vietnamworks.com/giam-doc-cao-cap-danh-gia-va-quan-ly-tsbd-1796035003216509063-2136871-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2136871.png"
+    },
+    {
+      "title": "Giám Đốc Kinh Doanh Kênh MT Miền Bắc",
+      "company": "",
+      "url": "https://www.vietnamworks.com/giam-doc-kinh-doanh-kenh-mt-mien-bac-1796808609296795238-2140366-jv/",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1797006686.png"
+    },
+    {
+      "title": "Quản Lý Kinh Doanh Vùng (Bancassurance / Timeshare)",
+      "company": "",
+      "url": "https://www.vietnamworks.com/quan-ly-kinh-doanh-vung-bancassurance-timeshare-1796698722749527799-2139577-jv/",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1797006703.png"
+    },
+    {
+      "title": "Trưởng nhóm kinh doanh xuất khẩu | Sales Leader (Thu nhập up to 40-50 triệu/tháng, Nghỉ T7,CN)",
+      "company": "",
+      "url": "https://www.vietnamworks.com/truong-nhom-kinh-doanh-xuat-khau-or-sales-leader-thu-nhap-up-to-40-50-trieuthang-nghi-t7cn-2139761-jv/",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1797006718.png"
     }
   ],
   "skipped_counts": {
