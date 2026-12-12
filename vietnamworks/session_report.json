@@ -1,57 +1,23 @@
 {
   "platform": "VietnamWorks",
-  "timestamp": "2026-12-11T23:50:41.131400",
-  "todo_count": 6,
-  "applied_count": 5,
+  "timestamp": "2026-12-12T02:54:34.202569",
+  "todo_count": 1,
+  "applied_count": 1,
   "applied_jobs": [
     {
-      "title": "Mới Quản Lý Kinh Doanh",
-      "company": "GELEXIMCO GROUP",
-      "url": "https://www.vietnamworks.com/quan-ly-kinh-doanh-1796699595154334290-2138564-jv",
+      "title": "Phó Tổng Giám Đốc Khối Kinh Doanh",
+      "company": "",
+      "url": "https://www.vietnamworks.com/pho-tong-giam-doc-khoi-kinh-doanh-1796899500445307120-2140866-jv/",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2138564.png"
-    },
-    {
-      "title": "[Urgent] Trưởng Phòng Kinh Doanh Online (Gia Dụng) - Hà Nội",
-      "company": "Navigos Search",
-      "url": "https://www.vietnamworks.com/urgent-truong-phong-kinh-doanh-online-gia-dung-ha-noi-2131808-jv",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2131808.png"
-    },
-    {
-      "title": "Mới Trưởng Phòng Vận Hành Kinh Doanh",
-      "company": "Công Ty Cổ Phần Thép Việt Xô Hà Nội",
-      "url": "https://www.vietnamworks.com/truong-phong-van-hanh-kinh-doanh-1796981867445194170-2141508-jv",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2141508.png"
-    },
-    {
-      "title": "Quản Lý Kinh Doanh (Trình dược viên) ETC",
-      "company": "CÔNG TY CỔ PHẦN CS GROUP",
-      "url": "https://www.vietnamworks.com/quan-ly-kinh-doanh-trinh-duoc-vien-etc-1796640032984336596-2139111-jv",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2139111.png"
-    },
-    {
-      "title": "Mới Trưởng Phòng Điều Phối Dịch Vụ Kinh Doanh (Sales Operation Manager)",
-      "company": "Công Ty Cổ Phần Diligo Việt Nam",
-      "url": "https://www.vietnamworks.com/truong-phong-dieu-phoi-dich-vu-kinh-doanh-sales-operation-manager-1796979814204085992-2141456-jv",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2141456.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1797044074.png"
     }
   ],
   "skipped_counts": {
     "already_applied": 0,
-    "expired": 1,
+    "expired": 0,
     "cf_blocked": 0,
     "daily_limit": 0,
     "errors": 0
   },
-  "skipped_details": [
-    {
-      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-logistics-2131359-jv",
-      "title": "Trưởng Phòng Kinh Doanh Logistics",
-      "reason": "Apply button disabled by employer"
-    }
-  ]
+  "skipped_details": []
 }
