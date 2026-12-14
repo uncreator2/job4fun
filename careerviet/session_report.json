@@ -1,13 +1,31 @@
 {
   "platform": "CareerViet",
-  "timestamp": "2026-12-12T06:46:50.759475",
-  "todo_count": 1,
-  "applied_count": 1,
+  "timestamp": "2026-12-14T15:39:32.607167",
+  "todo_count": 4,
+  "applied_count": 4,
   "applied_jobs": [
     {
-      "title": "Quản Lý / Giám Sát Kinh Doanh Kênh Siêu Thị",
-      "company": "CÔNG TY TNHH MỘT THÀNH VIÊN XUẤT NHẬP KHẨU THƯƠNG MẠI DỊCH VỤ HÙNG THỦY",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/quan-ly-giam-sat-kinh-doanh-kenh-sieu-thi.35C90781.html",
+      "title": "International Sales Director - Giám đốc Kinh doanh Quốc tế",
+      "company": "Tập Đoàn Karofi Holding",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/international-sales-director-giam-doc-kinh-doanh-quoc-te.35C90823.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "HEAD OF E-COMMERCE",
+      "company": "Công Ty Cổ Phần Thời Trang Kowil Việt Nam S",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/head-of-e-commerce.35C90964.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "Trưởng Ban Sales OTA",
+      "company": "Công Ty Cổ Phần A25 Hotel",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-ban-sales-ota.35C9081B.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "Giám đốc Phòng giao dịch",
+      "company": "Ngân Hàng TMCP Sài Gòn - Hà Nội ( SHB )",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-phong-giao-dich.35C90842.html",
       "status": "APPLIED_OK"
     }
   ],
