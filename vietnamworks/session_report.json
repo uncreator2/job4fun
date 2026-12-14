@@ -1,15 +1,106 @@
 {
   "platform": "VietnamWorks",
-  "timestamp": "2026-12-12T06:52:27.058919",
-  "todo_count": 1,
-  "applied_count": 1,
+  "timestamp": "2026-12-14T15:58:28.053595",
+  "todo_count": 14,
+  "applied_count": 14,
   "applied_jobs": [
     {
-      "title": "Mới Chuyên Viên Phát Triển Kinh Doanh - Thành thạo tiếng Trung",
-      "company": "Công ty cổ phần Trang (TrangCorp)",
-      "url": "https://www.vietnamworks.com/chuyen-vien-phat-trien-kinh-doanh-thanh-thao-tieng-trung-1795167460158372517-2121362-jv",
+      "title": "Thiết Kế Banner, Video Ads [Làm remote]",
+      "company": "Công Ty TNHH PICKDI Việt Nam",
+      "url": "https://www.vietnamworks.com/thiet-ke-banner-video-ads-lam-remote-2141507-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2121362.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2141507.png"
+    },
+    {
+      "title": "Thiết Kế Banner, Video Ads [Làm remote]",
+      "company": "Công Ty TNHH PICKDI Việt Nam",
+      "url": "https://www.vietnamworks.com/thiet-ke-banner-video-ads-lam-remote-2141684-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2141684.png"
+    },
+    {
+      "title": "Mới Trưởng Phòng Kinh Doanh (CĐT Bất Động Sản)",
+      "company": "Công Ty CP Tập Đoàn Đầu Tư Thái Nam",
+      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-cdt-bat-dong-san-1797223170068321000-2141951-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2141951.png"
+    },
+    {
+      "title": "Mới Sales Manager (Quản Lý Đại Lý)",
+      "company": "Công Ty Cổ Phần Tập Đoàn BRG",
+      "url": "https://www.vietnamworks.com/sales-manager-quan-ly-dai-ly-1797216369496626292-2141814-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2141814.png"
+    },
+    {
+      "title": "Assistant Sales Manager",
+      "company": "Navigos Search's Client",
+      "url": "https://www.vietnamworks.com/assistant-sales-manager-2140243-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2140243.png"
+    },
+    {
+      "title": "Assistant Manager, Sales (B2B service sales, business consulting & training)",
+      "company": "Navigos Search's Client",
+      "url": "https://www.vietnamworks.com/assistant-manager-sales-b2b-service-sales-business-consulting-training-1797078993702656589-2141719-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2141719.png"
+    },
+    {
+      "title": "Mới Quản Lý Bán Hàng Khu Vực - Area Sale Manager (B2B)",
+      "company": "Công Ty Cổ Phần Vatech Việt",
+      "url": "https://www.vietnamworks.com/quan-ly-ban-hang-khu-vuc-area-sale-manager-b2b-2142063-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2142063.png"
+    },
+    {
+      "title": "Mới B2B Sales Manager",
+      "company": "Hisense Viet Nam Co., Ltd",
+      "url": "https://www.vietnamworks.com/b2b-sales-manager-1797243695801782185-2142198-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2142198.png"
+    },
+    {
+      "title": "Mới Quản Lý Mua Hàng (Cung Ứng Thiết Bị)",
+      "company": "Công Ty Cổ Phần Sản Xuất Và Kinh Doanh VinMetal",
+      "url": "https://www.vietnamworks.com/quan-ly-mua-hang-cung-ung-thiet-bi-1797215532056932437-2141802-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2141802.png"
+    },
+    {
+      "title": "Mới Trưởng Phòng Kinh Doanh & Maketing (Thu nhập hấp dẫn | Đi làm ngay)",
+      "company": "Công Ty TNHH Elite Tour",
+      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-maketing-thu-nhap-hap-dan-di-lam-ngay-1797245326563420449-2141272-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2141272.png"
+    },
+    {
+      "title": "Trưởng Phòng Kinh Doanh Xe Nâng Người (Toàn Quốc) – Làm Việc Remote",
+      "company": "",
+      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-xe-nang-nguoi-toan-quoc-lam-viec-remote-2135539-jv/",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1797264054.png"
+    },
+    {
+      "title": "Trưởng Phòng Kinh Doanh",
+      "company": "",
+      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-1795667301723845854-2135197-jv/",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1797264068.png"
+    },
+    {
+      "title": "Quản lý Phát triển Đối tác (Merchant Acquisition Manager)",
+      "company": "",
+      "url": "https://www.vietnamworks.com/quan-ly-phat-trien-doi-tac-merchant-acquisition-manager-1796978391518009527-2141201-jv/",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1797264083.png"
+    },
+    {
+      "title": "Trưởng Phòng Kinh Doanh BĐS",
+      "company": "",
+      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-bdjs-2140718-jv/",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1797264098.png"
     }
   ],
   "skipped_counts": {
