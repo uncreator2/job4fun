@@ -15382,5 +15382,53 @@
     "exp": "3 năm",
     "first_extracted_at": "2026-12-15 02:21:07",
     "source_search_url": "https://www.topcv.vn/tim-viec-lam-truong-phong-kinh-doanh-tai-ha-noi-kl1?type_keyword=1&sba=1&locations=l1"
+  },
+  "https://www.topcv.vn/viec-lam/tro-ly-giam-doc-kinh-doanh-ha-noi-khong-yeu-cau-kinh-nghiem/2379408.html": {
+    "job_id": "2379408",
+    "title": "",
+    "raw_url": "https://www.topcv.vn/viec-lam/tro-ly-giam-doc-kinh-doanh-ha-noi-khong-yeu-cau-kinh-nghiem/2379408.html?ta_source=JobSearchList_LinkDetail&u_sr_id=BvEavbAiO3A5Mj9geyLfFDHsSULAMVt6rFFQ7Yns_1797318451",
+    "clean_url": "https://www.topcv.vn/viec-lam/tro-ly-giam-doc-kinh-doanh-ha-noi-khong-yeu-cau-kinh-nghiem/2379408.html",
+    "company": "CÔNG TY CP TƯ VẤN ĐẦU TƯ VÀ QUẢN LÝ TÀI SẢN FIDT",
+    "salary": "10 - 12 triệu",
+    "location": "Hà Nội",
+    "exp": "Không yêu cầu",
+    "first_extracted_at": "2026-12-15 07:07:47",
+    "source_search_url": "https://www.topcv.vn/tim-viec-lam-giam-doc-kinh-doanh-tai-ha-noi-kl1?type_keyword=1&sba=1&locations=l1"
+  },
+  "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-dich-vu-cang/2379055.html": {
+    "job_id": "2379055",
+    "title": "",
+    "raw_url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-dich-vu-cang/2379055.html?ta_source=JobSearchList_LinkDetail&u_sr_id=BvEavbAiO3A5Mj9geyLfFDHsSULAMVt6rFFQ7Yns_1797318451",
+    "clean_url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-dich-vu-cang/2379055.html",
+    "company": "CÔNG TY CỔ PHẦN DỊCH VỤ CẢNG QUỐC TẾ LONG RIVER",
+    "salary": "Thoả thuận",
+    "location": "Hà Nội",
+    "exp": "3 năm",
+    "first_extracted_at": "2026-12-15 07:07:47",
+    "source_search_url": "https://www.topcv.vn/tim-viec-lam-giam-doc-kinh-doanh-tai-ha-noi-kl1?type_keyword=1&sba=1&locations=l1"
+  },
+  "https://www.topcv.vn/viec-lam/truong-nhom-kinh-doanh-my-pham/2379602.html": {
+    "job_id": "2379602",
+    "title": "",
+    "raw_url": "https://www.topcv.vn/viec-lam/truong-nhom-kinh-doanh-my-pham/2379602.html?ta_source=JobSearchList_LinkDetail&u_sr_id=BvEavbAiO3A5Mj9geyLfFDHsSULAMVt6rFFQ7Yns_1797318451",
+    "clean_url": "https://www.topcv.vn/viec-lam/truong-nhom-kinh-doanh-my-pham/2379602.html",
+    "company": "CÔNG TY TNHH VISTA MEDIA VIỆT NAM",
+    "salary": "25 - 30 triệu",
+    "location": "Hà Nội",
+    "exp": "2 năm",
+    "first_extracted_at": "2026-12-15 07:07:47",
+    "source_search_url": "https://www.topcv.vn/tim-viec-lam-giam-doc-kinh-doanh-tai-ha-noi-kl1?type_keyword=1&sba=1&locations=l1"
+  },
+  "https://www.topcv.vn/viec-lam/investment-consultant-telesales-remote-hybrid/2377310.html": {
+    "job_id": "2377310",
+    "title": "",
+    "raw_url": "https://www.topcv.vn/viec-lam/investment-consultant-telesales-remote-hybrid/2377310.html?ta_source=JobSearchList_LinkDetail&u_sr_id=BvEavbAiO3A5Mj9geyLfFDHsSULAMVt6rFFQ7Yns_1797318526",
+    "clean_url": "https://www.topcv.vn/viec-lam/investment-consultant-telesales-remote-hybrid/2377310.html",
+    "company": "CÔNG TY TNHH C&F OUTSOURCING",
+    "salary": "Thoả thuận",
+    "location": "Nước Ngoài & 6 nơi khác",
+    "exp": "1 năm",
+    "first_extracted_at": "2026-12-15 07:08:59",
+    "source_search_url": "https://www.topcv.vn/tim-viec-lam-kinh-doanh-tai-nuoc-ngoai-kl100?type_keyword=1&sba=1&locations=l100_l10001_l10002&saturday_status=0"
   }
 }
