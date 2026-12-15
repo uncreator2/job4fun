@@ -1,6 +1,6 @@
 {
   "platform": "TopCV",
-  "timestamp": "2026-12-15T07:09:55.871735",
+  "timestamp": "2026-12-15T07:30:15.677989",
   "todo_count": 96,
   "applied_count": 0,
   "applied_jobs": [],
@@ -8,24 +8,14 @@
     "already_applied": 0,
     "expired": 0,
     "cf_blocked": 0,
-    "daily_limit": 0,
-    "errors": 3
+    "daily_limit": 1,
+    "errors": 0
   },
   "skipped_details": [
     {
-      "url": "https://www.topcv.vn/viec-lam/tro-ly-giam-doc-kinh-doanh-ha-noi-khong-yeu-cau-kinh-nghiem/2379408.html",
-      "title": "Trợ Lý Giám Đốc Kinh Doanh (Hà Nội) - Không Yêu Cầu Kinh Nghiệm",
-      "reason": "Modal ứng tuyển không mở được"
-    },
-    {
-      "url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-dich-vu-cang/2379055.html",
-      "title": "Trưởng Phòng Kinh Doanh Dịch Vụ Cảng",
-      "reason": "Modal ứng tuyển không mở được"
-    },
-    {
-      "url": "https://www.topcv.vn/viec-lam/truong-nhom-kinh-doanh-my-pham/2379602.html",
-      "title": "Trưởng Nhóm Kinh Doanh Mỹ Phẩm",
-      "reason": "Modal ứng tuyển không mở được"
+      "url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-telesale/1363337.html",
+      "title": "Trưởng Phòng Kinh Doanh (Telesale)",
+      "reason": "Chạm giới hạn tài khoản trong ngày"
     }
   ]
 }
