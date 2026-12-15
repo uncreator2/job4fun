@@ -1,15 +1,36 @@
 {
   "platform": "VietnamWorks",
-  "timestamp": "2026-12-15T02:18:54.670302",
-  "todo_count": 1,
-  "applied_count": 1,
+  "timestamp": "2026-12-15T07:05:32.496469",
+  "todo_count": 4,
+  "applied_count": 4,
   "applied_jobs": [
     {
-      "title": "Sales Manager – Seeds Business (Hybrid Corn, Rice & Vegetable Seeds)",
-      "company": "",
-      "url": "https://www.vietnamworks.com/sales-manager-seeds-business-hybrid-corn-rice-vegetable-seeds-1796980667589899247-2141395-jv/",
+      "title": "Mới Phó Phòng Phát Triển Phần Mềm",
+      "company": "Viettel Peru S.A",
+      "url": "https://www.vietnamworks.com/pho-phong-phat-trien-phan-mem-1797308423236338276-2142376-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1797301134.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2142376.png"
+    },
+    {
+      "title": "Mới Phó Giám Đốc Ví BiPay (CNTT & Sản Phẩm)",
+      "company": "Viettel Peru S.A",
+      "url": "https://www.vietnamworks.com/pho-giam-doc-vi-bipay-cntt-san-pham-1797308413729633408-2142379-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2142379.png"
+    },
+    {
+      "title": "Mới Trưởng Phòng Phát Triển Kinh Doanh Chuỗi",
+      "company": "Công Ty TNHH TCG Land",
+      "url": "https://www.vietnamworks.com/truong-phong-phat-trien-kinh-doanh-chuoi-2137217-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2137217.png"
+    },
+    {
+      "title": "Trưởng Ban Thương Mại - Có thể đi làm sau tết",
+      "company": "",
+      "url": "https://www.vietnamworks.com/truong-ban-thuong-mai-co-the-dji-lam-sau-tet-2138341-jv/",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1797318389.png"
     }
   ],
   "skipped_counts": {
