@@ -5553,5 +5553,300 @@
     "status": "APPLIED_SUCCESS",
     "applied_at": "2026-12-08T03:15:44.601394",
     "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_200870666.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/y-te-cham-soc-suc-khoe/truong-phong-quan-ly-khach-hang-trong-yeu-c21p210000160id201016801.html",
+    "id": "201016801",
+    "title": "Trưởng Phòng Quản Lý Khách Hàng Trọng Yếu",
+    "applied_at": "portal_sync",
+    "status": "APPLIED_PORTAL"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/quan-ly-kinh-doanh-vung-khu-vuc-toan-quoc-c13p210000180id201019778.html",
+    "id": "201019778",
+    "title": "Quản Lý Kinh Doanh Vùng / Khu Vực (Toàn Quốc)",
+    "applied_at": "portal_sync",
+    "status": "APPLIED_PORTAL"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/truong-phong-kinh-doanh-c13p210000160id201017131.html",
+    "id": "201017131",
+    "title": "Trưởng Phòng Kinh Doanh",
+    "applied_at": "portal_sync",
+    "status": "APPLIED_PORTAL"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/giam-doc-kinh-doanh-linh-vuc-nong-nghiep-chan-nuoi-c13p210000182id201019489.html",
+    "id": "201019489",
+    "title": "Giám Đốc Kinh Doanh Lĩnh Vực Nông Nghiệp / Chăn Nuôi",
+    "applied_at": "portal_sync",
+    "status": "APPLIED_PORTAL"
+  },
+  {
+    "url": "https://vieclam24h.vn/bao-hiem/ha-noi-nhan-vien-phat-trien-kinh-doanh-c23p210000160id201020668.html",
+    "id": "201020668",
+    "title": "[Hà Nội] Nhân Viên Phát Triển Kinh Doanh",
+    "applied_at": "portal_sync",
+    "status": "APPLIED_PORTAL"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/quan-ly-kinh-doanh-khu-vuc-mien-trung-c13p210000187id201019361.html",
+    "id": "201019361",
+    "title": "Quản Lý Kinh Doanh (Khu Vực Miền Trung)",
+    "applied_at": "portal_sync",
+    "status": "APPLIED_PORTAL"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/truong-phong-kinh-doanh-c13p210000187id201015179.html",
+    "id": "201015179",
+    "title": "Trưởng Phòng Kinh Doanh",
+    "company": "",
+    "salary": "Thoả thuận",
+    "location": "TP.HCM",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-15T07:18:34.931813",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201015179.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/truong-phong-logistic-c13p210000187id201015104.html",
+    "id": "201015104",
+    "title": "Trưởng Phòng Logistic",
+    "company": "",
+    "salary": "Thoả thuận",
+    "location": "TP.HCM",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-15T07:18:51.947444",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201015104.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/bat-dong-san/giam-sat-chat-luong-cong-trinh-qa-qc-c29p210000187id201016175.html",
+    "id": "201016175",
+    "title": "Giám Sát Chất Lượng Công Trình (QA / QC)",
+    "company": "",
+    "salary": "Thoả thuận",
+    "location": "TP.HCM",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-15T07:19:09.207409",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201016175.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/hcm-giam-sat-ban-hang-kenh-mt-co-op-satra-c13p210000187id201018316.html",
+    "id": "201018316",
+    "title": "HCM - Giám Sát Bán Hàng - Kênh Mt (Co.Op, Satra)",
+    "company": "",
+    "salary": "Thoả thuận",
+    "location": "TP.HCM",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-15T07:19:26.552751",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201018316.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/quan-ly-du-an/ky-su-qs-cong-trinh-an-giang-c27p210000191id201019889.html",
+    "id": "201019889",
+    "title": "Kỹ Sư QS Công Trình [An Giang]",
+    "company": "",
+    "salary": "Thoả thuận",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-15T07:19:44.417266",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201019889.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/quan-ly-du-an/can-bo-giam-sat-hien-truong-ha-noi-hai-phong-hung-yen-c27p210000160id201019898.html",
+    "id": "201019898",
+    "title": "Cán Bộ Giám Sát Hiện Trường [Hà Nội, Hải Phòng, Hưng Yên]",
+    "company": "",
+    "salary": "Thoả thuận",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-15T07:20:02.250440",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201019898.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/truong-phong-kinh-doanh-thu-nhap-25-40tr-c13p210000160id201018244.html",
+    "id": "201018244",
+    "title": "Trưởng Phòng Kinh Doanh - Thu Nhập 25-40Tr",
+    "company": "Công Ty TNHH Sản Xuất Keo Dán Thuận Nguyên",
+    "salary": "12 - 15 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-15T07:20:19.433479",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201018244.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/truong-phong-kinh-doanh-c13p210000160id201014639.html",
+    "id": "201014639",
+    "title": "Trưởng Phòng Kinh Doanh",
+    "company": "Công Ty TNHH Sản Xuất Keo Dán Thuận Nguyên",
+    "salary": "12 - 15 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-15T07:20:36.290838",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201014639.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/xuat-nhap-khau/sales-manager-logistics-luong-den-50-trieu-c15p210000160id200990995.html",
+    "id": "200990995",
+    "title": "Sales Manager Logistics – Lương Đến 50 Triệu",
+    "company": "Công Ty TNHH Sản Xuất Keo Dán Thuận Nguyên",
+    "salary": "12 - 15 triệu",
+    "location": "Hà Nội",
+    "status": "ALREADY_APPLIED",
+    "applied_at": "2026-12-15T07:20:43.678492",
+    "proof": null
+  },
+  {
+    "url": "https://vieclam24h.vn/bao-hiem/quan-ly-kinh-doanh-di-lam-ngay-c23p210000160id201014989.html",
+    "id": "201014989",
+    "title": "Quản Lý Kinh Doanh - Đi Làm Ngay",
+    "company": "Công Ty TNHH Sản Xuất Keo Dán Thuận Nguyên",
+    "salary": "12 - 15 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-15T07:21:00.487769",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201014989.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/truong-phong-kinh-doanh-thuong-mai-dien-tu-tai-bat-trang-c13p210000160id201017506.html",
+    "id": "201017506",
+    "title": "Trưởng Phòng Kinh Doanh Thương Mại Điện Tử Tại Bát Tràng",
+    "company": "Công Ty TNHH Sản Xuất Keo Dán Thuận Nguyên",
+    "salary": "12 - 15 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-15T07:21:17.588769",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201017506.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/quan-ly-kinh-doanh-toan-quoc-nsm-tai-ha-noi-hcm-kenh-etc-c13p210000160id201015317.html",
+    "id": "201015317",
+    "title": "Quản Lý Kinh Doanh Toàn Quốc Nsm Tại Hà Nội / HCM - Kênh ETC",
+    "company": "Công Ty TNHH Sản Xuất Keo Dán Thuận Nguyên",
+    "salary": "12 - 15 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-15T07:21:35.740427",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201015317.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/giam-doc-dieu-hanh-tai-chinh-c13p210000160id201016381.html",
+    "id": "201016381",
+    "title": "Giám Đốc Điều Hành - Tài Chính",
+    "company": "Công Ty TNHH Sản Xuất Keo Dán Thuận Nguyên",
+    "salary": "12 - 15 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-15T07:21:55.750503",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201016381.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/truong-phong-kinh-doanh-thuong-mai-dien-tu-c13p210000160id201017502.html",
+    "id": "201017502",
+    "title": "Trưởng Phòng Kinh Doanh Thương Mại Điện Tử",
+    "company": "Công Ty Cổ Phần Kỹ Thuật Cơ Điện Mepco",
+    "salary": "20 - 25 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-15T07:22:13.740824",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201017502.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/quan-ly-kinh-doanh-va-truong-phong-ban-kinh-doanh-bao-hiem-fca-c13p210000160id200997921.html",
+    "id": "200997921",
+    "title": "Quản Lý Kinh Doanh Và Trưởng Phòng Ban Kinh Doanh Bảo Hiểm Fca",
+    "company": "Công Ty Cổ Phần Kỹ Thuật Cơ Điện Mepco",
+    "salary": "20 - 25 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-15T07:22:32.286906",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_200997921.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-si-ban-le-quan-ly-cua-hang/giam-sat-kinh-doanh-kenh-mt-c6p210000160id201016970.html",
+    "id": "201016970",
+    "title": "Giám Sát Kinh Doanh Kênh Mt",
+    "company": "Công Ty Cổ Phần Kỹ Thuật Cơ Điện Mepco",
+    "salary": "20 - 25 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-15T07:22:49.434421",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201016970.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-si-ban-le-quan-ly-cua-hang/truong-nhom-kinh-doanh-c6p210000160id201018005.html",
+    "id": "201018005",
+    "title": "Trưởng Nhóm Kinh Doanh",
+    "company": "Công Ty Tnhh Thương Mại Dịch Vụ Và Xuất Khẩu Huy Hoàng",
+    "salary": "8 - 20 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-15T07:23:09.606395",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201018005.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/truong-phong-van-hanh-kinh-doanh-c13p210000160id201018446.html",
+    "id": "201018446",
+    "title": "Trưởng Phòng Vận Hành Kinh Doanh",
+    "company": "Công Ty Tnhh Thương Mại Dịch Vụ Và Xuất Khẩu Huy Hoàng",
+    "salary": "8 - 20 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-15T07:23:28.057831",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201018446.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/truong-nhom-kinh-doanh-c13p210000160id201016134.html",
+    "id": "201016134",
+    "title": "Trưởng Nhóm Kinh Doanh",
+    "company": "Hệ Thống Anh Ngữ Quốc Tế Ocean Edu",
+    "salary": "15 - 30 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-15T07:23:45.236080",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201016134.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/khach-san-nha-hang-du-lich/truong-phong-dieu-hanh-kinh-doanh-du-lich-outbound-c5p210000160id201018253.html",
+    "id": "201018253",
+    "title": "Trưởng Phòng Điều Hành Kinh Doanh Du Lịch Outbound",
+    "company": "Hệ Thống Anh Ngữ Quốc Tế Ocean Edu",
+    "salary": "15 - 30 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-15T07:24:03.694096",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201018253.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-si-ban-le-quan-ly-cua-hang/quan-ly-cua-hang-c6p210000160id201020381.html",
+    "id": "201020381",
+    "title": "Quản Lý Cửa Hàng",
+    "company": "Công Ty TNHH Xe Foton Việt Nam",
+    "salary": "20 - 60 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-15T07:24:21.198752",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201020381.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-si-ban-le-quan-ly-cua-hang/quan-ly-cua-hang-c6p210000160id200924299.html",
+    "id": "200924299",
+    "title": "Quản Lý Cửa Hàng",
+    "company": "Công Ty TNHH Xe Foton Việt Nam",
+    "salary": "20 - 60 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-15T07:24:38.733617",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_200924299.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/quan-ly-tieu-chuan-va-chat-luong/pho-giam-doc-chi-nhanh-c28p210000160id201007874.html",
+    "id": "201007874",
+    "title": "Phó Giám Đốc Chi Nhánh",
+    "company": "Công Ty Cổ Phần Sản Xuất Kinh Doanh & Xnk Bách Vượng",
+    "salary": "10 - 30 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-15T07:24:56.036960",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201007874.png"
   }
 ]
