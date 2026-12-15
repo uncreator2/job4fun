@@ -3338,5 +3338,25 @@
     "location": "TP.HCM",
     "source": "vieclam24h",
     "crawled_at": "2026-12-11T23:47:13.590397"
+  },
+  {
+    "id": "201019889",
+    "title": "Kỹ Sư QS Công Trình [An Giang]",
+    "url": "https://vieclam24h.vn/quan-ly-du-an/ky-su-qs-cong-trinh-an-giang-c27p210000191id201019889.html",
+    "company": "",
+    "salary": "Thoả thuận",
+    "location": "Hà Nội",
+    "source": "vieclam24h",
+    "crawled_at": "2026-12-15T07:01:24.039573"
+  },
+  {
+    "id": "201019898",
+    "title": "Cán Bộ Giám Sát Hiện Trường [Hà Nội, Hải Phòng, Hưng Yên]",
+    "url": "https://vieclam24h.vn/quan-ly-du-an/can-bo-giam-sat-hien-truong-ha-noi-hai-phong-hung-yen-c27p210000160id201019898.html",
+    "company": "",
+    "salary": "Thoả thuận",
+    "location": "Hà Nội",
+    "source": "vieclam24h",
+    "crawled_at": "2026-12-15T07:01:24.039597"
   }
 ]
