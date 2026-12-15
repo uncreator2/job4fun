@@ -1,44 +1,83 @@
 {
   "platform": "VietnamWorks",
-  "timestamp": "2026-12-15T07:05:32.496469",
-  "todo_count": 4,
-  "applied_count": 4,
+  "timestamp": "2026-12-15T11:04:46.390426",
+  "todo_count": 10,
+  "applied_count": 8,
   "applied_jobs": [
     {
-      "title": "Mới Phó Phòng Phát Triển Phần Mềm",
-      "company": "Viettel Peru S.A",
-      "url": "https://www.vietnamworks.com/pho-phong-phat-trien-phan-mem-1797308423236338276-2142376-jv",
+      "title": "Mới Chuyên viên Nhân Sự - (Làm Việc Tại Nước Ngoài - Mozambique) - Mức Lương Từ 2.000 2.400 USD Net/tháng",
+      "company": "Viettel Mozambique (Movitel S.A)",
+      "url": "https://www.vietnamworks.com/chuyen-vien-nhan-su-lam-viec-tai-nuoc-ngoai-mozambique-muc-luong-tu-2-000-2-400-usd-net-thang-1796972875843209634-2138220-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2142376.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2138220.png"
     },
     {
-      "title": "Mới Phó Giám Đốc Ví BiPay (CNTT & Sản Phẩm)",
-      "company": "Viettel Peru S.A",
-      "url": "https://www.vietnamworks.com/pho-giam-doc-vi-bipay-cntt-san-pham-1797308413729633408-2142379-jv",
+      "title": "Area Sales Manager, North Vietnam (Engineering Plastics)",
+      "company": "Navigos Search",
+      "url": "https://www.vietnamworks.com/area-sales-manager-north-vietnam-engineering-plastics-2141727-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2142379.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2141727.png"
     },
     {
-      "title": "Mới Trưởng Phòng Phát Triển Kinh Doanh Chuỗi",
-      "company": "Công Ty TNHH TCG Land",
-      "url": "https://www.vietnamworks.com/truong-phong-phat-trien-kinh-doanh-chuoi-2137217-jv",
+      "title": "Mới Sales Account Manager",
+      "company": "Hitachi Energy Vietnam",
+      "url": "https://www.vietnamworks.com/sales-account-manager-1797327874426297578-2142638-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2137217.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2142638.png"
     },
     {
-      "title": "Trưởng Ban Thương Mại - Có thể đi làm sau tết",
-      "company": "",
-      "url": "https://www.vietnamworks.com/truong-ban-thuong-mai-co-the-dji-lam-sau-tet-2138341-jv/",
+      "title": "Mới [Hà Nội] Chuyên gia Quản trị mạng lưới",
+      "company": "Ngân hàng Lộc Phát Việt Nam LPBank",
+      "url": "https://www.vietnamworks.com/ha-noi-chuyen-gia-quan-tri-mang-luoi-1797324613371317263-2142603-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1797318389.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2142603.png"
+    },
+    {
+      "title": "Mới Trưởng Phòng Kinh Doanh – Thị Trường",
+      "company": "T&T Group",
+      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-thi-truong-1797328052185752087-2142628-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2142628.png"
+    },
+    {
+      "title": "Mới Project Sales Manager / Director - Ngành Sơn",
+      "company": "Navigos Search's Client",
+      "url": "https://www.vietnamworks.com/project-sales-manager-director-nganh-son-2142718-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2142718.png"
+    },
+    {
+      "title": "Mới Phó Giám đốc (chuyên trách Kinh doanh)",
+      "company": "CÔNG TY TNHH MỘT THÀNH VIÊN DỊCH VỤ KHO VẬN VIETTEL",
+      "url": "https://www.vietnamworks.com/pho-giam-doc-chuyen-trach-kinh-doanh-1797320674797226135-2142521-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2142521.png"
+    },
+    {
+      "title": "Mới Giám đốc Kinh doanh Khu vực – Tài chính & Cho vay ( Hà Nội - Hải Dương - Hải Phòng)",
+      "company": "Công Ty Cổ Phần Finy",
+      "url": "https://www.vietnamworks.com/giam-doc-kinh-doanh-khu-vuc-tai-chinh-cho-vay-ha-noi-hai-duong-hai-phong-1797324015554968254-2136634-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2136634.png"
     }
   ],
   "skipped_counts": {
-    "already_applied": 0,
+    "already_applied": 2,
     "expired": 0,
     "cf_blocked": 0,
     "daily_limit": 0,
     "errors": 0
   },
-  "skipped_details": []
+  "skipped_details": [
+    {
+      "url": "https://www.vietnamworks.com/business-development-manager-1797322146774699254-2140349-jv",
+      "title": "Business Development Manager",
+      "reason": "Đã ứng tuyển trước đó"
+    },
+    {
+      "url": "https://www.vietnamworks.com/nhan-vien-kinh-doanh-phat-trien-dai-ly-sam-lop-o-to-1797319081051478736-2130682-jv",
+      "title": "Mới Nhân viên Kinh doanh Phát triển Đại lý – Săm lốp ô tô",
+      "reason": "Đã ứng tuyển trước đó"
+    }
+  ]
 }
