@@ -250,14 +250,17 @@ def crawl_vieclam24h(max_pages_limit=MAX_PAGES_PER_URL):
             loaded = False
             for attempt in range(1, 3):
                 try:
-                    page.goto(paged_url_1, wait_until="domcontentloaded", timeout=25000)
+                    resp = page.goto(paged_url_1, wait_until="domcontentloaded", timeout=25000)
                     page.wait_for_timeout(3000)
+                    status_code = resp.status if resp else 0
+                    if status_code >= 400 or "vieclam24h.vn" not in page.url:
+                        raise RuntimeError(f"Blocked or redirected (HTTP {status_code} -> {page.url})")
                     loaded = True
                     break
                 except Exception as e:
                     print(f"⚠️ Không tải được trang 1 (lần {attempt}): {e}")
                     if proxy_cfg and attempt == 1:
-                        print("🔄 Thử chuyển sang Direct IP do proxy timeout trên Vieclam24h...")
+                        print("🔄 Thử chuyển sang Direct IP do proxy bị chặn/timeout trên Vieclam24h...")
                         try:
                             context.close()
                             browser.close()

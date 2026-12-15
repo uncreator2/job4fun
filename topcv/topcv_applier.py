@@ -293,10 +293,30 @@ async def verify_and_ensure_login(page, context, force_relogin=False):
     try:
         await page.goto("https://www.topcv.vn/login", wait_until="domcontentloaded", timeout=35000)
         await asyncio.sleep(2.0)
+
+        # Dismiss cookie banner if present
+        try:
+            cookie_btn = page.locator("button:has-text('Chấp nhận tất cả')").first
+            if await cookie_btn.count() > 0 and await cookie_btn.is_visible():
+                await cookie_btn.click()
+                await asyncio.sleep(0.5)
+        except Exception:
+            pass
+
+        # TopCV now hides email/password inputs behind "Đăng nhập bằng Email" button
+        try:
+            email_mode_btn = page.locator("button:has-text('Đăng nhập bằng Email'), a:has-text('Đăng nhập bằng Email')").first
+            if await email_mode_btn.count() > 0 and await email_mode_btn.is_visible():
+                await email_mode_btn.click()
+                await asyncio.sleep(1.5)
+        except Exception:
+            pass
+
+        await page.wait_for_selector("input[name=email]", state="visible", timeout=10000)
         await page.fill("input[name=email]", email)
         await page.fill("input[name=password]", password)
         await asyncio.sleep(1.0)
-        await page.click("button.btn-sign, button.g-recaptcha")
+        await page.click("button.btn-sign, button[type='submit']")
         await asyncio.sleep(5.0)
 
         # Kiểm tra xem đã thực sự thoát khỏi trang /login chưa
@@ -308,9 +328,11 @@ async def verify_and_ensure_login(page, context, force_relogin=False):
             return True
         else:
             log(f"⚠️ Vẫn đang ở trang đăng nhập ({page.url}) — có thể bị chặn bởi reCAPTCHA trên runner.")
+            await save_error(page, page.url, "LOGIN_FAILED", "Vẫn ở trang /login sau khi submit")
             return False
     except Exception as e:
         log(f"❌ Lỗi tự động đăng nhập lại: {e}")
+        await save_error(page, page.url, "LOGIN_EXCEPTION", str(e))
         return False
 
 async def sync_topcv_applied_history(page, applied_set, applied_dict):
@@ -828,7 +850,26 @@ async def run(target_url=None, dry_run=None, max_applies=None):
 
         # 1. Nạp Cookies & Xác nhận trạng thái đăng nhập
         await inject_cookies(context)
-        await verify_and_ensure_login(page, context)
+        is_logged_in = await verify_and_ensure_login(page, context)
+        if not is_logged_in:
+            log("❌ Không thể xác thực tài khoản TopCV. Dừng applier để tránh lỗi giả khi chưa đăng nhập.")
+            try:
+                auth_fail_report = {
+                    "platform": "TopCV",
+                    "timestamp": datetime.now().isoformat(),
+                    "todo_count": 0,
+                    "applied_count": 0,
+                    "applied_jobs": [],
+                    "auth_failed": True,
+                    "skipped_counts": {"already_applied": 0, "expired": 0, "cf_blocked": 0, "daily_limit": 0, "errors": 1},
+                    "skipped_details": [{"url": page.url, "title": "Auth Failed", "reason": "Không thể xác thực tài khoản TopCV"}]
+                }
+                with open(os.path.join(BASE_DIR, "session_report.json"), "w", encoding="utf-8") as f:
+                    json.dump(auth_fail_report, f, indent=2, ensure_ascii=False)
+            except Exception:
+                pass
+            await browser.close()
+            return
 
         # 2. Đồng bộ toàn bộ lịch sử các việc đã từng nộp trên TopCV vào Sổ cái
         await sync_topcv_applied_history(page, applied_set, applied_dict)

@@ -678,13 +678,15 @@ def run_applier(max_applies=20, dry_run=False):
             print("🌐 Kiểm tra trạng thái đăng nhập trên Vieclam24h...")
             is_logged_in = False
             try:
-                safe_goto(page, "https://vieclam24h.vn/", wait_until="domcontentloaded", timeout=25000)
+                resp = safe_goto(page, "https://vieclam24h.vn/", wait_until="domcontentloaded", timeout=25000)
                 page.wait_for_timeout(2500)
+                if (resp and resp.status >= 400) or "vieclam24h.vn" not in page.url:
+                    raise RuntimeError(f"Proxy bị chặn/chuyển hướng (HTTP {resp.status if resp else 'N/A'} -> {page.url})")
                 is_logged_in = check_login_status(page)
             except Exception as e:
                 print(f"⚠️ Kiểm tra đăng nhập với proxy thất bại: {e}")
                 if proxy_cfg:
-                    print("🔄 Chuyển sang Direct IP do proxy phản hồi chậm trên Vieclam24h...")
+                    print("🔄 Chuyển sang Direct IP do proxy bị chặn/phản hồi chậm trên Vieclam24h...")
                     try:
                         context.close()
                         browser.close()
@@ -723,6 +725,25 @@ def run_applier(max_applies=20, dry_run=False):
 
             if not is_logged_in:
                 print("❌ Không thể xác thực tài khoản Vieclam24h. Dừng applier.")
+                try:
+                    page.screenshot(path=os.path.join(ERRORS_DIR, "login_failed.png"))
+                except Exception:
+                    pass
+                try:
+                    auth_fail_report = {
+                        "platform": "Vieclam24h",
+                        "timestamp": datetime.now().isoformat(),
+                        "todo_count": len(candidate_jobs),
+                        "applied_count": 0,
+                        "applied_jobs": [],
+                        "auth_failed": True,
+                        "skipped_counts": {"already_applied": 0, "expired": 0, "cf_blocked": 0, "daily_limit": 0, "errors": 1},
+                        "skipped_details": [{"url": page.url, "title": "Auth Failed", "reason": "Không thể xác thực tài khoản Vieclam24h"}]
+                    }
+                    with open(os.path.join(SCRIPT_DIR, "session_report.json"), "w", encoding="utf-8") as f:
+                        json.dump(auth_fail_report, f, indent=2, ensure_ascii=False)
+                except Exception:
+                    pass
                 browser.close()
                 return 0
 
