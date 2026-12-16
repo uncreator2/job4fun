@@ -5848,5 +5848,77 @@
     "status": "APPLIED_SUCCESS",
     "applied_at": "2026-12-15T07:24:56.036960",
     "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201007874.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/kien-truc-thiet-ke-noi-ngoai-that/pho-giam-doc-phu-trach-mang-thiet-ke-boc-shop-drawing-c4p210000160id201016646.html",
+    "id": "201016646",
+    "title": "Phó Giám Đốc Phụ Trách Mảng Thiết Kế / Bóc Shop Drawing",
+    "applied_at": "portal_sync",
+    "status": "APPLIED_PORTAL"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/truong-phong-kinh-doanh-mfc-c13p210000187id201018436.html",
+    "id": "201018436",
+    "title": "Trưởng Phòng Kinh Doanh (MFC)",
+    "applied_at": "portal_sync",
+    "status": "APPLIED_PORTAL"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/truong-phong-kinh-doanh-mien-bac-c13p210000160id201020928.html",
+    "id": "201020928",
+    "title": "Trưởng Phòng Kinh Doanh - Miền Bắc",
+    "applied_at": "portal_sync",
+    "status": "APPLIED_PORTAL"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/giam-sat-ban-hang-ka-horeca-ha-noi-c13p210000160id201022189.html",
+    "id": "201022189",
+    "title": "Giám Sát Bán Hàng Ka / Horeca Hà Nội",
+    "applied_at": "portal_sync",
+    "status": "APPLIED_PORTAL"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/hcm-va-hn-giam-doc-kinh-doanh-c13p210000160id201019850.html",
+    "id": "201019850",
+    "title": "(HCM Và HN) Giám Đốc Kinh Doanh",
+    "company": "Công Ty Cổ Phần Tương Lai Nextx",
+    "salary": "25 - 40 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-16T12:27:19.912922",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201019850.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/giam-doc-kinh-doanh-c13p210000160id201021787.html",
+    "id": "201021787",
+    "title": "Giám Đốc Kinh Doanh",
+    "company": "Công Ty Cổ Phần Tương Lai Nextx",
+    "salary": "25 - 40 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-16T12:27:37.908150",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201021787.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-si-ban-le-quan-ly-cua-hang/pho-giam-doc-van-hanh-sieu-thi-bach-hoa-tp-hcm-ha-noi-c6p210000187id201020979.html",
+    "id": "201020979",
+    "title": "Phó Giám Đốc Vận Hành Siêu Thị Bách Hóa (Tp. HCM, Hà Nội)",
+    "company": "Công Ty Cổ Phần Tương Lai Nextx",
+    "salary": "25 - 40 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-16T12:27:54.630444",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201020979.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/it-phan-cung-mang/giam-doc-kinh-doanh-phan-phoi-cong-nghe-thong-tin-c7p210000160id201022142.html",
+    "id": "201022142",
+    "title": "Giám Đốc Kinh Doanh Phân Phối Công Nghệ Thông Tin",
+    "company": "Công Ty Cổ Phần Tương Lai Nextx",
+    "salary": "25 - 40 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-16T12:28:12.320010",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201022142.png"
   }
 ]
