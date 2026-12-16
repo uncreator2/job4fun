@@ -1,57 +1,22 @@
 {
   "platform": "VietnamWorks",
-  "timestamp": "2026-12-16T12:31:50.829348",
-  "todo_count": 7,
-  "applied_count": 7,
+  "timestamp": "2026-12-16T17:30:30.301260",
+  "todo_count": 2,
+  "applied_count": 2,
   "applied_jobs": [
     {
-      "title": "Mới Business Development Executive - Relocation To Hong Kong",
-      "company": "Odoo HK Limited",
-      "url": "https://www.vietnamworks.com/business-development-executive-relocation-to-hong-kong-2143150-jv",
+      "title": "Mới Quản Lý Kinh Doanh Khu Vực Kênh GT Mảng Mỹ Phẩm",
+      "company": "Vietnamworks' Client",
+      "url": "https://www.vietnamworks.com/quan-ly-kinh-doanh-khu-vuc-kenh-gt-mang-my-pham-1797411766349284067-2143117-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2143150.png"
-    },
-    {
-      "title": "Mới Senior .NET/React Full Stack Developer Remote",
-      "company": "Teknowledge Co., Ltd",
-      "url": "https://www.vietnamworks.com/senior-net-react-full-stack-developer-remote-1797412584430332555-2143012-jv",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2143012.png"
-    },
-    {
-      "title": "BUSINESS DEVELOPMENT MANAGER",
-      "company": "Công Ty Cổ Phần TM&XNK Vật Tư Giao Thông",
-      "url": "https://www.vietnamworks.com/business-development-manager-1797406112488116432-2138341-jv",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2138341.png"
-    },
-    {
-      "title": "Mới Senior Leasing Executive - Lương Upto 50 Triệu/Tháng",
-      "company": "Tập Đoàn Vingroup - Công Ty Cổ Phần Vincom Retail",
-      "url": "https://www.vietnamworks.com/senior-leasing-executive-luong-upto-50-trieu-thang-2133133-jv",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2133133.png"
-    },
-    {
-      "title": "Mới Inbound Sales Manager (English Market)/ Trưởng Phòng Kinh Doanh Tour Du Lịch",
-      "company": "Công ty TNHH Du Lịch Sang Trọng Việt Nam",
-      "url": "https://www.vietnamworks.com/inbound-sales-manager-english-market-truong-phong-kinh-doanh-tour-du-lich-1797409426239123489-2129278-jv",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2129278.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2143117.png"
     },
     {
       "title": "Phó Giám đốc (chuyên trách Kinh doanh) - Lĩnh vực Vận hành kho",
-      "company": "",
-      "url": "https://www.vietnamworks.com/pho-giam-djoc-chuyen-trach-kinh-doanh-linh-vuc-van-hanh-kho-2142521-jv/",
+      "company": "CÔNG TY TNHH MỘT THÀNH VIÊN DỊCH VỤ KHO VẬN VIETTEL",
+      "url": "https://www.vietnamworks.com/pho-giam-djoc-chuyen-trach-kinh-doanh-linh-vuc-van-hanh-kho-2142521-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1797424394.png"
-    },
-    {
-      "title": "BUSINESS DEVELOPMENT MANAGER",
-      "company": "",
-      "url": "https://www.vietnamworks.com/business-development-manager-1797406112488116432-2138341-jv/",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1797424410.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2142521.png"
     }
   ],
   "skipped_counts": {
