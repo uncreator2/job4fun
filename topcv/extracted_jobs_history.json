@@ -15538,5 +15538,89 @@
     "exp": "Trên 5 năm",
     "first_extracted_at": "2026-12-15 20:27:48",
     "source_search_url": "https://www.topcv.vn/tim-viec-lam-truong-phong-kinh-doanh-tai-ha-noi-kl1?type_keyword=1&sba=1&locations=l1"
+  },
+  "https://www.topcv.vn/viec-lam/channel-sales-manager/2380872.html": {
+    "job_id": "2380872",
+    "title": "",
+    "raw_url": "https://www.topcv.vn/viec-lam/channel-sales-manager/2380872.html?ta_source=JobSearchList_LinkDetail&u_sr_id=0KTXJ4e3nyjm56JcrPIG4N6bWxL1VzLUUIcNggxa_1797442309",
+    "clean_url": "https://www.topcv.vn/viec-lam/channel-sales-manager/2380872.html",
+    "company": "CÔNG TY TNHH TP-LINK TECHNOLOGIES VIỆT NAM",
+    "salary": "Thoả thuận",
+    "location": "Hà Nội",
+    "exp": "5 năm",
+    "first_extracted_at": "2026-12-16 17:32:06",
+    "source_search_url": "https://www.topcv.vn/tim-viec-lam-giam-doc-kinh-doanh-tai-ha-noi-kl1?type_keyword=1&sba=1&locations=l1"
+  },
+  "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-online/2377203.html": {
+    "job_id": "2377203",
+    "title": "",
+    "raw_url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-online/2377203.html?ta_source=JobSearchList_LinkDetail&u_sr_id=0KTXJ4e3nyjm56JcrPIG4N6bWxL1VzLUUIcNggxa_1797442309",
+    "clean_url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-online/2377203.html",
+    "company": "CÔNG TY TNHH THƯƠNG MẠI OMMO",
+    "salary": "15 - 20 triệu",
+    "location": "Hà Nội",
+    "exp": "2 năm",
+    "first_extracted_at": "2026-12-16 17:32:06",
+    "source_search_url": "https://www.topcv.vn/tim-viec-lam-giam-doc-kinh-doanh-tai-ha-noi-kl1?type_keyword=1&sba=1&locations=l1"
+  },
+  "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-ban-le/2380810.html": {
+    "job_id": "2380810",
+    "title": "",
+    "raw_url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-ban-le/2380810.html?ta_source=JobSearchList_LinkDetail&u_sr_id=0KTXJ4e3nyjm56JcrPIG4N6bWxL1VzLUUIcNggxa_1797442309",
+    "clean_url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-ban-le/2380810.html",
+    "company": "CÔNG TY CỔ PHẦN KIẾN TRÚC VÀ ĐẦU TƯ THƯƠNG MẠI TTT",
+    "salary": "30 - 65 triệu",
+    "location": "Hà Nội",
+    "exp": "3 năm",
+    "first_extracted_at": "2026-12-16 17:32:06",
+    "source_search_url": "https://www.topcv.vn/tim-viec-lam-giam-doc-kinh-doanh-tai-ha-noi-kl1?type_keyword=1&sba=1&locations=l1"
+  },
+  "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-ban-le/2380561.html": {
+    "job_id": "2380561",
+    "title": "",
+    "raw_url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-ban-le/2380561.html?ta_source=JobSearchList_LinkDetail&u_sr_id=0KTXJ4e3nyjm56JcrPIG4N6bWxL1VzLUUIcNggxa_1797442309",
+    "clean_url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-ban-le/2380561.html",
+    "company": "CÔNG TY TNHH TM&ĐT LA.MA.SON",
+    "salary": "40 - 60 triệu",
+    "location": "Hà Nội",
+    "exp": "3 năm",
+    "first_extracted_at": "2026-12-16 17:32:06",
+    "source_search_url": "https://www.topcv.vn/tim-viec-lam-giam-doc-kinh-doanh-tai-ha-noi-kl1?type_keyword=1&sba=1&locations=l1"
+  },
+  "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh/2380533.html": {
+    "job_id": "2380533",
+    "title": "",
+    "raw_url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh/2380533.html?ta_source=JobSearchList_LinkDetail&u_sr_id=0KTXJ4e3nyjm56JcrPIG4N6bWxL1VzLUUIcNggxa_1797442309",
+    "clean_url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh/2380533.html",
+    "company": "CÔNG TY CỔ PHẦN GIẢI PHÁP XÂY DỰNG XANH TRƯỜNG GIANG",
+    "salary": "15 - 20 triệu",
+    "location": "Hà Nội",
+    "exp": "2 năm",
+    "first_extracted_at": "2026-12-16 17:32:06",
+    "source_search_url": "https://www.topcv.vn/tim-viec-lam-giam-doc-kinh-doanh-tai-ha-noi-kl1?type_keyword=1&sba=1&locations=l1"
+  },
+  "https://www.topcv.vn/viec-lam/quan-ly-kinh-doanh-vung-rsm-asm/2381019.html": {
+    "job_id": "2381019",
+    "title": "",
+    "raw_url": "https://www.topcv.vn/viec-lam/quan-ly-kinh-doanh-vung-rsm-asm/2381019.html?ta_source=JobSearchList_LinkDetail&u_sr_id=0KTXJ4e3nyjm56JcrPIG4N6bWxL1VzLUUIcNggxa_1797442368",
+    "clean_url": "https://www.topcv.vn/viec-lam/quan-ly-kinh-doanh-vung-rsm-asm/2381019.html",
+    "company": "CÔNG TY CỔ PHẦN AR",
+    "salary": "25 - 30 triệu",
+    "location": "Hà Nội, Hồ Chí Minh",
+    "exp": "2 năm",
+    "first_extracted_at": "2026-12-16 17:33:02",
+    "source_search_url": "https://www.topcv.vn/tim-viec-lam-truong-phong-kinh-doanh-tai-ha-noi-kl1?type_keyword=1&sba=1&locations=l1"
+  },
+  "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh/2380890.html": {
+    "job_id": "2380890",
+    "title": "",
+    "raw_url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh/2380890.html?ta_source=JobSearchList_LinkDetail&u_sr_id=0KTXJ4e3nyjm56JcrPIG4N6bWxL1VzLUUIcNggxa_1797442368",
+    "clean_url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh/2380890.html",
+    "company": "CÔNG TY CỔ PHẦN THỰC PHẨM TCI VIỆT NAM",
+    "salary": "35 - 50 triệu",
+    "location": "Hà Nội",
+    "exp": "3 năm",
+    "first_extracted_at": "2026-12-16 17:33:02",
+    "source_search_url": "https://www.topcv.vn/tim-viec-lam-truong-phong-kinh-doanh-tai-ha-noi-kl1?type_keyword=1&sba=1&locations=l1"
   }
 }
