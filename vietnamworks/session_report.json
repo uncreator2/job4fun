@@ -1,37 +1,50 @@
 {
   "platform": "VietnamWorks",
-  "timestamp": "2026-12-16T02:34:25.749604",
-  "todo_count": 3,
-  "applied_count": 3,
+  "timestamp": "2026-12-16T04:36:34.716702",
+  "todo_count": 5,
+  "applied_count": 4,
   "applied_jobs": [
     {
-      "title": "Trưởng Phòng Kinh Doanh Khu Vực Kênh GT (ASM Khu Vực Tây Bắc)",
-      "company": "Công Ty Cổ Phần Tập đoàn Mutosi",
-      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-khu-vuc-kenh-gt-asm-khu-vuc-tay-bac-1797328809865632062-2142742-jv",
+      "title": "Trưởng Phòng Kinh Doanh Ngành Dược (Thu nhập 40-60tr/tháng)",
+      "company": "Công Ty Cổ Phần Dược Phẩm Tín Phong",
+      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-nganh-duoc-thu-nhap-40-60tr-thang-1797392033469296070-2142557-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2142742.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2142557.png"
     },
     {
-      "title": "Senior Manager, Business Development",
-      "company": "DHL Supply Chain",
-      "url": "https://www.vietnamworks.com/senior-manager-business-development--2141996-jv",
+      "title": "Sales & Marketing Manager in the Long An Region (Yêu Cầu Hồ Sơ Tiếng Anh)",
+      "company": "Public Bank Vietnam Ltd",
+      "url": "https://www.vietnamworks.com/sales-marketing-manager-in-the-long-an-region-yeu-cau-ho-so-tieng-anh-1796889850158858077-2140829-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2141996.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2140829.png"
     },
     {
-      "title": "Mới Giám Đốc Kinh Doanh",
-      "company": "CÔNG TY CỔ PHẦN HÀ THÀNH AUTO",
-      "url": "https://www.vietnamworks.com/giam-doc-kinh-doanh-1797387724475091436-2142866-jv",
+      "title": "Trưởng Phòng Kinh Doanh – Thị Trường",
+      "company": "T&T Group",
+      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-thi-truong-2142628-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2142866.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2142628.png"
+    },
+    {
+      "title": "Mới Senior Sales Manager - B2B Digital Ads",
+      "company": "Công Ty Cổ Phần Dịch Vụ Trực Tuyến FPT (FPT Online)",
+      "url": "https://www.vietnamworks.com/senior-sales-manager-b2b-digital-ads-2142942-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2142942.png"
     }
   ],
   "skipped_counts": {
-    "already_applied": 0,
+    "already_applied": 1,
     "expired": 0,
     "cf_blocked": 0,
     "daily_limit": 0,
     "errors": 0
   },
-  "skipped_details": []
+  "skipped_details": [
+    {
+      "url": "https://www.vietnamworks.com/ky-su-dieu-hoa-khong-khi-1796781189579419350-2127173-jv",
+      "title": "Mới Kỹ Sư Điều Hoà Không Khí",
+      "reason": "Đã ứng tuyển trước đó"
+    }
+  ]
 }
