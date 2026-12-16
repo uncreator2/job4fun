@@ -1,30 +1,36 @@
 {
   "platform": "VietnamWorks",
-  "timestamp": "2026-12-16T17:30:30.301260",
-  "todo_count": 2,
+  "timestamp": "2026-12-16T19:47:26.730587",
+  "todo_count": 3,
   "applied_count": 2,
   "applied_jobs": [
     {
-      "title": "Mới Quản Lý Kinh Doanh Khu Vực Kênh GT Mảng Mỹ Phẩm",
-      "company": "Vietnamworks' Client",
-      "url": "https://www.vietnamworks.com/quan-ly-kinh-doanh-khu-vuc-kenh-gt-mang-my-pham-1797411766349284067-2143117-jv",
+      "title": "Giám Đốc Kinh Doanh Toàn Quốc",
+      "company": "",
+      "url": "https://www.vietnamworks.com/giam-doc-kinh-doanh-toan-quoc-1797406364412903754-2143051-jv/",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2143117.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1797450446.png"
     },
     {
-      "title": "Phó Giám đốc (chuyên trách Kinh doanh) - Lĩnh vực Vận hành kho",
-      "company": "CÔNG TY TNHH MỘT THÀNH VIÊN DỊCH VỤ KHO VẬN VIETTEL",
-      "url": "https://www.vietnamworks.com/pho-giam-djoc-chuyen-trach-kinh-doanh-linh-vuc-van-hanh-kho-2142521-jv",
+      "title": "Giám Đốc Kinh Doanh",
+      "company": "",
+      "url": "https://www.vietnamworks.com/giam-doc-kinh-doanh-1797387724475091436-2142866-jv/",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2142521.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1797450470.png"
     }
   ],
   "skipped_counts": {
     "already_applied": 0,
-    "expired": 0,
+    "expired": 1,
     "cf_blocked": 0,
     "daily_limit": 0,
     "errors": 0
   },
-  "skipped_details": []
+  "skipped_details": [
+    {
+      "url": "https://www.vietnamworks.com/ssiam-chuyen-vien-cao-cap-phat-trien-kinh-doanh-1796813781602621102-2140506-jv/",
+      "title": "[SSIAM] Chuyên Viên Cao Cấp Phát Triển Kinh Doanh",
+      "reason": "Apply button disabled by employer"
+    }
+  ]
 }

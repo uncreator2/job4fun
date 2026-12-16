@@ -12684,5 +12684,35 @@
     "applied_at": "2026-12-16T17:31:00.878023",
     "status": "SUBMITTED",
     "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2142521.png"
+  },
+  {
+    "id": "",
+    "title": "Giám Đốc Kinh Doanh Toàn Quốc",
+    "company": "",
+    "salary": "",
+    "url": "https://www.vietnamworks.com/giam-doc-kinh-doanh-toan-quoc-1797406364412903754-2143051-jv/",
+    "applied_at": "2026-12-16T19:47:42.473077",
+    "status": "SUBMITTED",
+    "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1797450446.png"
+  },
+  {
+    "id": "",
+    "title": "[SSIAM] Chuyên Viên Cao Cấp Phát Triển Kinh Doanh",
+    "company": "",
+    "salary": "",
+    "url": "https://www.vietnamworks.com/ssiam-chuyen-vien-cao-cap-phat-trien-kinh-doanh-1796813781602621102-2140506-jv/",
+    "applied_at": "2026-12-16T19:47:48.370266",
+    "status": "EXPIRED_OR_CLOSED",
+    "reason": "Apply button disabled by employer"
+  },
+  {
+    "id": "",
+    "title": "Giám Đốc Kinh Doanh",
+    "company": "",
+    "salary": "",
+    "url": "https://www.vietnamworks.com/giam-doc-kinh-doanh-1797387724475091436-2142866-jv/",
+    "applied_at": "2026-12-16T19:48:02.919487",
+    "status": "SUBMITTED",
+    "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1797450470.png"
   }
 ]
