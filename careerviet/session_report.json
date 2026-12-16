@@ -1,13 +1,19 @@
 {
   "platform": "CareerViet",
-  "timestamp": "2026-12-15T11:00:10.380059",
-  "todo_count": 1,
-  "applied_count": 1,
+  "timestamp": "2026-12-16T12:23:58.566357",
+  "todo_count": 2,
+  "applied_count": 2,
   "applied_jobs": [
     {
-      "title": "GIÁM ĐỐC KINH DOANH BẤT ĐỘNG SẢN",
-      "company": "CÔNG TY CỔ PHẦN TM & DV FUTURE HOMES",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-kinh-doanh-bat-dong-san.35C90AF4.html",
+      "title": "Quản lý vùng hệ thống siêu thị",
+      "company": "Bảo mật",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/quan-ly-vung-he-thong-sieu-thi.35C90C72.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "Trưởng phòng kinh doanh & mua hàng",
+      "company": "Công Ty Cổ Phần T - Martstores",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-mua-hang.35C90C6D.html",
       "status": "APPLIED_OK"
     }
   ],
