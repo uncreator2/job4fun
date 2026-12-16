@@ -1,22 +1,29 @@
 {
   "platform": "VietnamWorks",
-  "timestamp": "2026-12-15T20:24:59.401593",
-  "todo_count": 2,
-  "applied_count": 2,
+  "timestamp": "2026-12-16T02:34:25.749604",
+  "todo_count": 3,
+  "applied_count": 3,
   "applied_jobs": [
     {
-      "title": "(Chemical/ Plastic) Senior Executive Sales / Assistant Manager Sales",
-      "company": "Texchem Materials (Vietnam) Co Ltd",
-      "url": "https://www.vietnamworks.com/chemical-plastic-senior-executive-sales-assistant-manager-sales-1797228833924510145-2141989-jv",
+      "title": "Trưởng Phòng Kinh Doanh Khu Vực Kênh GT (ASM Khu Vực Tây Bắc)",
+      "company": "Công Ty Cổ Phần Tập đoàn Mutosi",
+      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-khu-vuc-kenh-gt-asm-khu-vuc-tay-bac-1797328809865632062-2142742-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2141989.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2142742.png"
     },
     {
-      "title": "Trưởng Phòng Điều Phối Dịch Vụ Kinh Doanh (Sales Operation Manager)",
-      "company": "",
-      "url": "https://www.vietnamworks.com/truong-phong-dieu-phoi-dich-vu-kinh-doanh-sales-operation-manager-1796979814204085992-2141456-jv/",
+      "title": "Senior Manager, Business Development",
+      "company": "DHL Supply Chain",
+      "url": "https://www.vietnamworks.com/senior-manager-business-development--2141996-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1797366314.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2141996.png"
+    },
+    {
+      "title": "Mới Giám Đốc Kinh Doanh",
+      "company": "CÔNG TY CỔ PHẦN HÀ THÀNH AUTO",
+      "url": "https://www.vietnamworks.com/giam-doc-kinh-doanh-1797387724475091436-2142866-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2142866.png"
     }
   ],
   "skipped_counts": {
