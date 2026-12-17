@@ -1,36 +1,64 @@
 {
   "platform": "VietnamWorks",
-  "timestamp": "2026-12-16T19:47:26.730587",
-  "todo_count": 3,
-  "applied_count": 2,
+  "timestamp": "2026-12-17T07:24:33.126163",
+  "todo_count": 7,
+  "applied_count": 6,
   "applied_jobs": [
     {
-      "title": "Giám Đốc Kinh Doanh Toàn Quốc",
-      "company": "",
-      "url": "https://www.vietnamworks.com/giam-doc-kinh-doanh-toan-quoc-1797406364412903754-2143051-jv/",
+      "title": "Partnerships Consultant - Relocation To Hong Kong",
+      "company": "Odoo HK Limited",
+      "url": "https://www.vietnamworks.com/partnerships-consultant-relocation-to-hong-kong-1797417823554111481-2143284-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1797450446.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2143284.png"
     },
     {
-      "title": "Giám Đốc Kinh Doanh",
-      "company": "",
-      "url": "https://www.vietnamworks.com/giam-doc-kinh-doanh-1797387724475091436-2142866-jv/",
+      "title": "Kỹ Sư Hóa Phân Tích",
+      "company": "CÔNG TY CỔ PHẦN AMYA HOLDINGS",
+      "url": "https://www.vietnamworks.com/ky-su-hoa-phan-tich-2142983-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1797450470.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2142983.png"
+    },
+    {
+      "title": "Mechanical Engineer",
+      "company": "Circa Domini International Inc.",
+      "url": "https://www.vietnamworks.com/mechanical-engineer-1796056335687037177-2135003-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2135003.png"
+    },
+    {
+      "title": "Mới [Global Manufacturing] Future Leader - Quality Director",
+      "company": "VINFAST TRADING AND PRODUCTION JSC",
+      "url": "https://www.vietnamworks.com/global-manufacturing-future-leader-quality-director-1797491829659826213-2143532-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2143532.png"
+    },
+    {
+      "title": "Quản Lý Kinh Doanh (Trình dược viên) ETC",
+      "company": "CÔNG TY CỔ PHẦN CS GROUP",
+      "url": "https://www.vietnamworks.com/quan-ly-kinh-doanh-trinh-duoc-vien-etc-1797491982611618403-2139111-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2139111.png"
+    },
+    {
+      "title": "HN _ Sale Manager (Trưởng Phòng Kinh Doanh Upto 4000S)",
+      "company": "Thời Trang Adidas - Công Ty Cổ Phần Đầu Tư Thương Mại Phượng Hoàng",
+      "url": "https://www.vietnamworks.com/hn-sale-manager-truong-phong-kinh-doanh-upto-4000s-2142919-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2142919.png"
     }
   ],
   "skipped_counts": {
-    "already_applied": 0,
-    "expired": 1,
+    "already_applied": 1,
+    "expired": 0,
     "cf_blocked": 0,
     "daily_limit": 0,
     "errors": 0
   },
   "skipped_details": [
     {
-      "url": "https://www.vietnamworks.com/ssiam-chuyen-vien-cao-cap-phat-trien-kinh-doanh-1796813781602621102-2140506-jv/",
-      "title": "[SSIAM] Chuyên Viên Cao Cấp Phát Triển Kinh Doanh",
-      "reason": "Apply button disabled by employer"
+      "url": "https://www.vietnamworks.com/ky-su-dieu-hoa-khong-khi-1797476241548408444-2127173-jv",
+      "title": "Mới Kỹ Sư Điều Hoà Không Khí",
+      "reason": "Đã ứng tuyển trước đó"
     }
   ]
 }
