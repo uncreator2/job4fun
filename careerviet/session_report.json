@@ -1,31 +1,25 @@
 {
   "platform": "CareerViet",
-  "timestamp": "2026-12-17T07:18:46.580325",
-  "todo_count": 4,
-  "applied_count": 4,
+  "timestamp": "2026-12-17T13:29:55.548866",
+  "todo_count": 3,
+  "applied_count": 3,
   "applied_jobs": [
     {
-      "title": "GIÁM ĐỐC KINH DOANH TOÀN QUỐC",
-      "company": "CÔNG TY TNHH PHỒN THỊNH - TAE GWANG",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-kinh-doanh-toan-quoc.35C90D3D.html",
+      "title": "Trưởng Phòng Kinh Doanh",
+      "company": "CÔNG TY TNHH HARICO GLOBAL",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh.35C90DF7.html",
       "status": "APPLIED_OK"
     },
     {
-      "title": "Trưởng phòng Kinh doanh bán lẻ",
-      "company": "Công ty TNHH PHD",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-ban-le.35C90E09.html",
+      "title": "Sales Manager, Wood Finishes",
+      "company": "AkzoNobel Vietnam",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/sales-manager-wood-finishes.35C90E33.html",
       "status": "APPLIED_OK"
     },
     {
-      "title": "Trưởng Phòng Kinh Doanh – Thị Trường",
-      "company": "CÔNG TY CỔ PHẦN TẬP ĐOÀN T&T",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-thi-truong.35C90D42.html",
-      "status": "APPLIED_OK"
-    },
-    {
-      "title": "Quản lý Kinh doanh và Phát triển thị trường (Sales Business Development Manager)",
-      "company": "Công ty Cổ phần Vietsol",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/quan-ly-kinh-doanh-va-phat-trien-thi-truong-sales-business-development-manager.35C90DD6.html",
+      "title": "ĐỘI TRƯỞNG KAM - KEY ACCOUNT MANAGER",
+      "company": "CÔNG TY TNHH DAESANG VIỆT NAM",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/doi-truong-kam-key-account-manager.35C90EAD.html",
       "status": "APPLIED_OK"
     }
   ],
