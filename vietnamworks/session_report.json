@@ -1,36 +1,15 @@
 {
   "platform": "VietnamWorks",
-  "timestamp": "2026-12-17T13:35:25.707745",
-  "todo_count": 4,
-  "applied_count": 4,
+  "timestamp": "2026-12-17T16:06:35.767045",
+  "todo_count": 1,
+  "applied_count": 1,
   "applied_jobs": [
     {
-      "title": "Mới Senior Accountant",
-      "company": "Counto Pte Ltd",
-      "url": "https://www.vietnamworks.com/senior-accountant-1797487459834933466-2143243-jv",
+      "title": "Trưởng Phòng Kinh Doanh",
+      "company": "Công Ty Bảo Việt Tràng An",
+      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-1797413456027989978-2143197-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2143243.png"
-    },
-    {
-      "title": "Mới Influencer Marketing Thị Trường EU (Fresher - Làm Remote)",
-      "company": "Công Ty TNHH PICKDI Việt Nam",
-      "url": "https://www.vietnamworks.com/influencer-marketing-thi-truong-eu-fresher-lam-remote-2140873-jv",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2140873.png"
-    },
-    {
-      "title": "Mới Sales Admin (Temporary 6 Months)",
-      "company": "Công Ty TNHH Wipro Consumer Care Việt Nam",
-      "url": "https://www.vietnamworks.com/sales-admin-temporary-6-months-1797499292906826525-2143595-jv",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2143595.png"
-    },
-    {
-      "title": "Trưởng Phòng Nghiên Cứu Chiến Lược Kinh Doanh (Ngành Bán Lẻ)",
-      "company": "Công Ty Cổ Phần Tập Đoàn BRG",
-      "url": "https://www.vietnamworks.com/truong-phong-nghien-cuu-chien-luoc-kinh-doanh-nganh-ban-le--2141954-jv",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2141954.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2143197.png"
     }
   ],
   "skipped_counts": {
