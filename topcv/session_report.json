@@ -1,21 +1,31 @@
 {
   "platform": "TopCV",
-  "timestamp": "2026-12-17T18:47:36.896723",
-  "todo_count": 120,
+  "timestamp": "2026-12-18T18:35:36.866275",
+  "todo_count": 108,
   "applied_count": 0,
   "applied_jobs": [],
   "skipped_counts": {
     "already_applied": 0,
     "expired": 0,
-    "cf_blocked": 0,
-    "daily_limit": 1,
+    "cf_blocked": 3,
+    "daily_limit": 0,
     "errors": 0
   },
   "skipped_details": [
     {
-      "url": "https://www.topcv.vn/viec-lam/sales-manager-kenh-bakery-quan-ly-kinh-doanh/2361916.html",
-      "title": "Sales Manager Kênh Bakery (Quản Lý Kinh Doanh)",
-      "reason": "Chạm giới hạn tài khoản trong ngày"
+      "url": "https://www.topcv.vn/viec-lam/chuyen-vien-tuyen-dung-tu-van-nghe-nghiep-nganh-tai-chinh-bao-hiem-du-an-fincareer-by-topcv-3-nam-kinh-nghiem-bhnt/2382240.html",
+      "title": "Sorry, you have been blocked",
+      "reason": "Bị Cloudflare WAF chặn"
+    },
+    {
+      "url": "https://www.topcv.vn/viec-lam/sales-manager-freight-forwarding/2382676.html",
+      "title": "Sorry, you have been blocked",
+      "reason": "Bị Cloudflare WAF chặn"
+    },
+    {
+      "url": "https://www.topcv.vn/viec-lam/giam-doc-kinh-doanh/2382270.html",
+      "title": "Sorry, you have been blocked",
+      "reason": "Bị Cloudflare WAF chặn"
     }
   ]
 }
