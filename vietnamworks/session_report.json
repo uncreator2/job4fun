@@ -1,15 +1,22 @@
 {
   "platform": "VietnamWorks",
-  "timestamp": "2026-12-17T18:44:36.857953",
-  "todo_count": 1,
-  "applied_count": 1,
+  "timestamp": "2026-12-18T06:39:30.565134",
+  "todo_count": 2,
+  "applied_count": 2,
   "applied_jobs": [
     {
-      "title": "HN _ Sale Manager (Trưởng Phòng Kinh Doanh Upto 4000S)",
-      "company": "",
-      "url": "https://www.vietnamworks.com/hn-sale-manager-truong-phong-kinh-doanh-upto-4000s-2142919-jv/",
+      "title": "Trưởng Phòng Kinh Doanh (Nội Địa & Xuất Khẩu) Thu Nhập Từ 30 - 40 Triệu",
+      "company": "Công Ty Cổ Phần D&A Việt Nam",
+      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-noi-dia-xuat-khau-thu-nhap-tu-30-40-trieu-1797564109973901782-2133570-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1797533076.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2133570.png"
+    },
+    {
+      "title": "Trưởng Phòng Kinh Doanh (Nội Địa & Xuất Khẩu) Thu Nhập Từ 30 - 40 Triệu",
+      "company": "",
+      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-noi-dia-xuat-khau-thu-nhap-tu-30-40-trieu-1797564109973901782-2133570-jv/",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1797575987.png"
     }
   ],
   "skipped_counts": {
