@@ -5920,5 +5920,89 @@
     "status": "APPLIED_SUCCESS",
     "applied_at": "2026-12-16T12:28:12.320010",
     "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201022142.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/khach-san-nha-hang-du-lich/giam-doc-kinh-doanh-chi-nhanh-event-tour-mice-c5p210000160id201022413.html",
+    "id": "201022413",
+    "title": "Giám Đốc Kinh Doanh Chi Nhánh (Event - Tour - MICE)",
+    "applied_at": "portal_sync",
+    "status": "APPLIED_PORTAL"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/giam-doc-kinh-doanh-b2b-c13p210000160id201017913.html",
+    "id": "201017913",
+    "title": "Giám Đốc Kinh Doanh B2B",
+    "company": "Công Ty TNHH MTV Xe Điện Dk Việt Nhật",
+    "salary": "35 - 60 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-18T18:27:11.842720",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201017913.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/y-te-cham-soc-suc-khoe/pho-giam-doc-c21p210000160id201023499.html",
+    "id": "201023499",
+    "title": "Phó Giám Đốc",
+    "company": "Công Ty TNHH MTV Xe Điện Dk Việt Nhật",
+    "salary": "35 - 60 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-18T18:27:28.602897",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201023499.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/giam-doc-kinh-doanh-otc-nghe-an-ha-noi-c13p210000160id201006829.html",
+    "id": "201006829",
+    "title": "Giám Đốc Kinh Doanh OTC (Nghệ An, Hà Nội)",
+    "company": "Công Ty TNHH MTV Xe Điện Dk Việt Nhật",
+    "salary": "35 - 60 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-18T18:27:45.235715",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201006829.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/pho-phong-kinh-doanh-uu-tien-nam-c13p210000160id201023968.html",
+    "id": "201023968",
+    "title": "Phó Phòng Kinh Doanh (Ưu Tiên Nam)",
+    "company": "Công Ty Cổ Phần Tập Đoàn Everland",
+    "salary": "20 - 25 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-18T18:28:02.734558",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201023968.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/sales-manager-c13p210000160id201022795.html",
+    "id": "201022795",
+    "title": "Sales Manager",
+    "company": "Công Ty Cổ Phần Tập Đoàn Everland",
+    "salary": "20 - 25 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-18T18:28:19.401047",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201022795.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/giam-sat-kinh-doanh-sales-supervisor-mt-c13p210000160id201023015.html",
+    "id": "201023015",
+    "title": "Giám Sát Kinh Doanh / Sales Supervisor (Mt)",
+    "company": "Công Ty TNHH Thương Mại Godo",
+    "salary": "15 - 30 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-18T18:28:36.268871",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201023015.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-si-ban-le-quan-ly-cua-hang/quan-ly-khu-vuc-f-b-tai-ha-noi-c6p210000160id201024054.html",
+    "id": "201024054",
+    "title": "Quản Lý Khu Vực (F&b) Tại Hà Nội",
+    "company": "Công Ty TNHH TTT Việt Nam",
+    "salary": "15 - 30 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-18T18:28:53.167471",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201024054.png"
   }
 ]

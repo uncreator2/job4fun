@@ -1,36 +1,57 @@
 {
   "platform": "Vieclam24h",
-  "timestamp": "2026-12-16T12:27:06.844788",
-  "todo_count": 4,
-  "applied_count": 4,
+  "timestamp": "2026-12-18T18:26:58.557129",
+  "todo_count": 7,
+  "applied_count": 7,
   "applied_jobs": [
     {
-      "title": "(HCM Và HN) Giám Đốc Kinh Doanh",
-      "company": "Công Ty Cổ Phần Tương Lai Nextx",
-      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/hcm-va-hn-giam-doc-kinh-doanh-c13p210000160id201019850.html",
+      "title": "Giám Đốc Kinh Doanh B2B",
+      "company": "Công Ty TNHH MTV Xe Điện Dk Việt Nhật",
+      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/giam-doc-kinh-doanh-b2b-c13p210000160id201017913.html",
       "status": "APPLIED_SUCCESS",
-      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201019850.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201017913.png"
     },
     {
-      "title": "Giám Đốc Kinh Doanh",
-      "company": "Công Ty Cổ Phần Tương Lai Nextx",
-      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/giam-doc-kinh-doanh-c13p210000160id201021787.html",
+      "title": "Phó Giám Đốc",
+      "company": "Công Ty TNHH MTV Xe Điện Dk Việt Nhật",
+      "url": "https://vieclam24h.vn/y-te-cham-soc-suc-khoe/pho-giam-doc-c21p210000160id201023499.html",
       "status": "APPLIED_SUCCESS",
-      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201021787.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201023499.png"
     },
     {
-      "title": "Phó Giám Đốc Vận Hành Siêu Thị Bách Hóa (Tp. HCM, Hà Nội)",
-      "company": "Công Ty Cổ Phần Tương Lai Nextx",
-      "url": "https://vieclam24h.vn/ban-si-ban-le-quan-ly-cua-hang/pho-giam-doc-van-hanh-sieu-thi-bach-hoa-tp-hcm-ha-noi-c6p210000187id201020979.html",
+      "title": "Giám Đốc Kinh Doanh OTC (Nghệ An, Hà Nội)",
+      "company": "Công Ty TNHH MTV Xe Điện Dk Việt Nhật",
+      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/giam-doc-kinh-doanh-otc-nghe-an-ha-noi-c13p210000160id201006829.html",
       "status": "APPLIED_SUCCESS",
-      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201020979.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201006829.png"
     },
     {
-      "title": "Giám Đốc Kinh Doanh Phân Phối Công Nghệ Thông Tin",
-      "company": "Công Ty Cổ Phần Tương Lai Nextx",
-      "url": "https://vieclam24h.vn/it-phan-cung-mang/giam-doc-kinh-doanh-phan-phoi-cong-nghe-thong-tin-c7p210000160id201022142.html",
+      "title": "Phó Phòng Kinh Doanh (Ưu Tiên Nam)",
+      "company": "Công Ty Cổ Phần Tập Đoàn Everland",
+      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/pho-phong-kinh-doanh-uu-tien-nam-c13p210000160id201023968.html",
       "status": "APPLIED_SUCCESS",
-      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201022142.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201023968.png"
+    },
+    {
+      "title": "Sales Manager",
+      "company": "Công Ty Cổ Phần Tập Đoàn Everland",
+      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/sales-manager-c13p210000160id201022795.html",
+      "status": "APPLIED_SUCCESS",
+      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201022795.png"
+    },
+    {
+      "title": "Giám Sát Kinh Doanh / Sales Supervisor (Mt)",
+      "company": "Công Ty TNHH Thương Mại Godo",
+      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/giam-sat-kinh-doanh-sales-supervisor-mt-c13p210000160id201023015.html",
+      "status": "APPLIED_SUCCESS",
+      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201023015.png"
+    },
+    {
+      "title": "Quản Lý Khu Vực (F&b) Tại Hà Nội",
+      "company": "Công Ty TNHH TTT Việt Nam",
+      "url": "https://vieclam24h.vn/ban-si-ban-le-quan-ly-cua-hang/quan-ly-khu-vuc-f-b-tai-ha-noi-c6p210000160id201024054.html",
+      "status": "APPLIED_SUCCESS",
+      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201024054.png"
     }
   ],
   "skipped_counts": {
