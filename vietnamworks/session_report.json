@@ -1,30 +1,36 @@
 {
   "platform": "VietnamWorks",
-  "timestamp": "2026-12-18T16:01:04.025646",
-  "todo_count": 2,
+  "timestamp": "2026-12-18T18:32:45.061303",
+  "todo_count": 3,
   "applied_count": 2,
   "applied_jobs": [
     {
-      "title": "Assistant Sales Manager",
-      "company": "Công Ty TNHH ZIM Integrated Shipping Services Ltd. Việt Nam",
-      "url": "https://www.vietnamworks.com/assistant-sales-manager-2142513-jv",
+      "title": "Cybersecurity Sales Manager (Chinese Speaking)",
+      "company": "Navigos Search's Client",
+      "url": "https://www.vietnamworks.com/cybersecurity-sales-manager-chinese-speaking-2140579-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2142513.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2140579.png"
     },
     {
-      "title": "Mới Sales Manager – Seeds Business (Hybrid Corn, Rice & Vegetable Seeds)",
-      "company": "Bioseed Vietnam Limited",
-      "url": "https://www.vietnamworks.com/sales-manager-seeds-business-hybrid-corn-rice-vegetable-seeds-1796980667589899247-2141395-jv",
+      "title": "Trưởng Phòng Kinh Doanh / Sales Manager - Ván Ép Plywood - Upto 80 Triệu",
+      "company": "Công Ty Trách Nhiệm Hữu Hạn Hạnh Đạt",
+      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-sales-manager-van-ep-plywood-upto-80-trieu-2142125-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2141395.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2142125.png"
     }
   ],
   "skipped_counts": {
-    "already_applied": 0,
+    "already_applied": 1,
     "expired": 0,
     "cf_blocked": 0,
     "daily_limit": 0,
     "errors": 0
   },
-  "skipped_details": []
+  "skipped_details": [
+    {
+      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-sales-manager-van-ep-plywood-upto-80-trieu-2142125-jv/",
+      "title": "Trưởng Phòng Kinh Doanh / Sales Manager - Ván Ép Plywood - Upto 80 Triệu",
+      "reason": "Đã ứng tuyển trước đó"
+    }
+  ]
 }
