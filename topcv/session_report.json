@@ -1,31 +1,21 @@
 {
   "platform": "TopCV",
-  "timestamp": "2026-12-18T18:35:36.866275",
-  "todo_count": 108,
+  "timestamp": "2026-12-21T07:26:45.842304",
+  "todo_count": 113,
   "applied_count": 0,
   "applied_jobs": [],
   "skipped_counts": {
     "already_applied": 0,
     "expired": 0,
-    "cf_blocked": 3,
-    "daily_limit": 0,
+    "cf_blocked": 0,
+    "daily_limit": 1,
     "errors": 0
   },
   "skipped_details": [
     {
-      "url": "https://www.topcv.vn/viec-lam/chuyen-vien-tuyen-dung-tu-van-nghe-nghiep-nganh-tai-chinh-bao-hiem-du-an-fincareer-by-topcv-3-nam-kinh-nghiem-bhnt/2382240.html",
-      "title": "Sorry, you have been blocked",
-      "reason": "Bị Cloudflare WAF chặn"
-    },
-    {
-      "url": "https://www.topcv.vn/viec-lam/sales-manager-freight-forwarding/2382676.html",
-      "title": "Sorry, you have been blocked",
-      "reason": "Bị Cloudflare WAF chặn"
-    },
-    {
-      "url": "https://www.topcv.vn/viec-lam/giam-doc-kinh-doanh/2382270.html",
-      "title": "Sorry, you have been blocked",
-      "reason": "Bị Cloudflare WAF chặn"
+      "url": "https://www.topcv.vn/viec-lam/giam-doc-kinh-doanh-bat-dong-san-thu-nhap-tu-30-trieu-hoa-hong-hap-dan/1531540.html",
+      "title": "Giám Đốc Kinh Doanh Bất Động Sản ( Thu Nhập Từ 30 Triệu + Hoa Hồng Hấp Dẫn )",
+      "reason": "Chạm giới hạn tài khoản trong ngày"
     }
   ]
 }
