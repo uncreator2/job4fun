@@ -1,36 +1,86 @@
 {
   "platform": "VietnamWorks",
-  "timestamp": "2026-12-18T18:32:45.061303",
-  "todo_count": 3,
-  "applied_count": 2,
+  "timestamp": "2026-12-21T07:22:06.138538",
+  "todo_count": 10,
+  "applied_count": 10,
   "applied_jobs": [
     {
-      "title": "Cybersecurity Sales Manager (Chinese Speaking)",
-      "company": "Navigos Search's Client",
-      "url": "https://www.vietnamworks.com/cybersecurity-sales-manager-chinese-speaking-2140579-jv",
+      "title": "Trưởng Bộ Phận Kinh Doanh B2B",
+      "company": "Hệ Thống Phòng Khám Đa Khoa Mirai",
+      "url": "https://www.vietnamworks.com/truong-bo-phan-kinh-doanh-b2b-1797570063241523483-2143943-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2140579.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2143943.png"
     },
     {
-      "title": "Trưởng Phòng Kinh Doanh / Sales Manager - Ván Ép Plywood - Upto 80 Triệu",
-      "company": "Công Ty Trách Nhiệm Hữu Hạn Hạnh Đạt",
-      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-sales-manager-van-ep-plywood-upto-80-trieu-2142125-jv",
+      "title": "Mới Trưởng Phòng Kinh Doanh (Nội Địa & Xuất Khẩu) Thu Nhập Từ 30 - 40 Triệu",
+      "company": "Công Ty Cổ Phần D&A Việt Nam",
+      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-noi-dia-xuat-khau-thu-nhap-tu-30-40-trieu-1797820581893971609-2133570-jv",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2142125.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2133570.png"
+    },
+    {
+      "title": "Business Development Manager – Field Sales",
+      "company": "SEKO LOGISTICS GLOBAL FORWARDING (VIETNAM)",
+      "url": "https://www.vietnamworks.com/business-development-manager-field-sales-1797303330445007278-2137372-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2137372.png"
+    },
+    {
+      "title": "Internal Audit Manager (Garment)",
+      "company": "TP INC - Hanoi Business Center",
+      "url": "https://www.vietnamworks.com/internal-audit-manager-garment-1797820827160315930-2129746-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2129746.png"
+    },
+    {
+      "title": "Mới NHÂN VIÊN KINH DOANH",
+      "company": "Công Ty TNHH Chungho VINA Health Solution",
+      "url": "https://www.vietnamworks.com/nhan-vien-kinh-doanh-1797305958552632070-2136401-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2136401.png"
+    },
+    {
+      "title": "Phó Phòng Kinh Doanh F&B (Hội Nghị Tiệc Cưới)",
+      "company": "",
+      "url": "https://www.vietnamworks.com/pho-phong-kinh-doanh-f-b-hoi-nghi-tiec-cuoi-1796798973319037575-2140192-jv/",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1797837801.png"
+    },
+    {
+      "title": "Phó Phòng Kinh Doanh Dự Án",
+      "company": "",
+      "url": "https://www.vietnamworks.com/pho-phong-kinh-doanh-du-an-1796374992391444830-2138808-jv/",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1797837818.png"
+    },
+    {
+      "title": "Business Development Manager (B2B) - Salary Up to VND 60 Million",
+      "company": "",
+      "url": "https://www.vietnamworks.com/business-development-manager-b2b-salary-up-to-vnd-60-million-2127505-jv/",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1797837836.png"
+    },
+    {
+      "title": "Trưởng Phòng Kinh Doanh (Nội Địa & Xuất Khẩu) Thu Nhập Từ 30 - 40 Triệu",
+      "company": "",
+      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-noi-dia-xuat-khau-thu-nhap-tu-30-40-trieu-1797820581893971609-2133570-jv/",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1797837851.png"
+    },
+    {
+      "title": "Mới Giám Đốc Kinh Doanh (GT/MT & Thương Mại Điện Tử)",
+      "company": "Công Ty TNHH Một Thành Viên Thương Mại Và Dịch Vụ Bách Linh",
+      "url": "https://www.vietnamworks.com/giam-doc-kinh-doanh-gt-mt-thuong-mai-dien-tu-1797826367552809819-2144324-jv",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_2144324.png"
     }
   ],
   "skipped_counts": {
-    "already_applied": 1,
+    "already_applied": 0,
     "expired": 0,
     "cf_blocked": 0,
     "daily_limit": 0,
     "errors": 0
   },
-  "skipped_details": [
-    {
-      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-sales-manager-van-ep-plywood-upto-80-trieu-2142125-jv/",
-      "title": "Trưởng Phòng Kinh Doanh / Sales Manager - Ván Ép Plywood - Upto 80 Triệu",
-      "reason": "Đã ứng tuyển trước đó"
-    }
-  ]
+  "skipped_details": []
 }
