@@ -1,25 +1,13 @@
 {
   "platform": "CareerViet",
-  "timestamp": "2026-12-18T13:02:36.241813",
-  "todo_count": 3,
-  "applied_count": 3,
+  "timestamp": "2026-12-21T07:16:37.151765",
+  "todo_count": 1,
+  "applied_count": 1,
   "applied_jobs": [
     {
-      "title": "Trưởng Phòng Kinh Doanh (Ưu tiên Nữ)",
-      "company": "CÔNG TY TNHH HARICO GLOBAL",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-uu-tien-nu.35C90DF7.html",
-      "status": "APPLIED_OK"
-    },
-    {
-      "title": "Trưởng Phòng Phát Triển Kinh Doanh Offline",
-      "company": "CÔNG TY TNHH ĐỒ DÙNG THỂ THAO DO-WIN VIETNAM",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-phat-trien-kinh-doanh-offline.35C90F6D.html",
-      "status": "APPLIED_OK"
-    },
-    {
-      "title": "Trưởng Nhóm Kinh Doanh - Ngành Hàng Smarthome",
-      "company": "CÔNG TY CỔ PHẦN KỸ THUẬT VÀ XÂY DỰNG MECO VIỆT NAM",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-nhom-kinh-doanh-nganh-hang-smarthome.35C90F5E.html",
+      "title": "Territory Sales Assistant Manager",
+      "company": "CÔNG TY TNHH JOB HOUSE",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/territory-sales-assistant-manager.35C9110D.html",
       "status": "APPLIED_OK"
     }
   ],
