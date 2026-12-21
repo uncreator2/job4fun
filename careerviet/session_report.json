@@ -1,13 +1,19 @@
 {
   "platform": "CareerViet",
-  "timestamp": "2026-12-21T15:49:35.286187",
-  "todo_count": 1,
-  "applied_count": 1,
+  "timestamp": "2026-12-21T21:52:18.473155",
+  "todo_count": 2,
+  "applied_count": 2,
   "applied_jobs": [
     {
-      "title": "Giám đốc Kinh doanh số (cá nhân/doanh nghiệp) - Khối Ngân hàng số và Dữ liệu",
-      "company": "ABBank- Ngân Hàng TMCP An Bình",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-kinh-doanh-so-ca-nhan-doanh-nghiep-khoi-ngan-hang-so-va-du-lieu.35C91183.html",
+      "title": "Giám Đốc Tài Chính Kế Toán (Nghệ An)",
+      "company": "CÔNG TY CỔ PHẦN NGUYÊN LIỆU Á CHÂU AIG",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-tai-chinh-ke-toan-nghe-an.35C90E90.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "Trưởng Phòng Cung Ứng - Phát triển đối tác vận tải",
+      "company": "Công ty TNHH A Sóc",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-cung-ung-phat-trien-doi-tac-van-tai.35C8CB79.html",
       "status": "APPLIED_OK"
     }
   ],
