@@ -1,31 +1,26 @@
 {
   "platform": "TopCV",
-  "timestamp": "2026-12-21T19:31:44.492609",
-  "todo_count": 119,
+  "timestamp": "2026-12-21T21:58:50.212192",
+  "todo_count": 120,
   "applied_count": 0,
   "applied_jobs": [],
   "skipped_counts": {
     "already_applied": 0,
-    "expired": 0,
-    "cf_blocked": 3,
-    "daily_limit": 0,
+    "expired": 1,
+    "cf_blocked": 0,
+    "daily_limit": 1,
     "errors": 0
   },
   "skipped_details": [
     {
-      "url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh/2383844.html",
-      "title": "Sorry, you have been blocked",
-      "reason": "Bị Cloudflare WAF chặn"
+      "url": "https://www.topcv.vn/viec-lam/nhan-vien-kinh-doanh/2382762.html",
+      "title": "www.topcv.vn",
+      "reason": "Tin tuyển dụng hết hạn hoặc đã đóng"
     },
     {
-      "url": "https://www.topcv.vn/viec-lam/giam-doc-kinh-doanh/2383841.html",
-      "title": "Sorry, you have been blocked",
-      "reason": "Bị Cloudflare WAF chặn"
-    },
-    {
-      "url": "https://www.topcv.vn/viec-lam/truong-nhom-kinh-doanh-online/2383850.html",
-      "title": "Sorry, you have been blocked",
-      "reason": "Bị Cloudflare WAF chặn"
+      "url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-telesale-mang-duoc-pham/2372179.html",
+      "title": "Trưởng Phòng Chăm Sóc Khách Hàng Mảng Dược - Thu Nhập Từ 20-30 Triệu - Đi Làm Ngay Tại Hoàng Mai, Từ Liêm Hà Nội - Môi Trường Ổn Định - Thưởng Hoa Hồng Cao - Phúc Lợi Thêm Hỗ Trợ Nhân Viên Có Con Nhỏ 1-2tr/Th",
+      "reason": "Chạm giới hạn tài khoản trong ngày"
     }
   ]
 }
