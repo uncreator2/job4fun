@@ -1,25 +1,20 @@
 {
   "platform": "TopCV",
-  "timestamp": "2026-12-21T21:58:50.212192",
+  "timestamp": "2026-12-22T17:31:40.694648",
   "todo_count": 120,
   "applied_count": 0,
   "applied_jobs": [],
   "skipped_counts": {
     "already_applied": 0,
-    "expired": 1,
+    "expired": 0,
     "cf_blocked": 0,
     "daily_limit": 1,
     "errors": 0
   },
   "skipped_details": [
     {
-      "url": "https://www.topcv.vn/viec-lam/nhan-vien-kinh-doanh/2382762.html",
-      "title": "www.topcv.vn",
-      "reason": "Tin tuyển dụng hết hạn hoặc đã đóng"
-    },
-    {
-      "url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-telesale-mang-duoc-pham/2372179.html",
-      "title": "Trưởng Phòng Chăm Sóc Khách Hàng Mảng Dược - Thu Nhập Từ 20-30 Triệu - Đi Làm Ngay Tại Hoàng Mai, Từ Liêm Hà Nội - Môi Trường Ổn Định - Thưởng Hoa Hồng Cao - Phúc Lợi Thêm Hỗ Trợ Nhân Viên Có Con Nhỏ 1-2tr/Th",
+      "url": "https://www.topcv.vn/viec-lam/giam-doc-kinh-doanh-mien-showroom/2384584.html",
+      "title": "Giám Đốc Kinh Doanh Miền (Showroom)",
       "reason": "Chạm giới hạn tài khoản trong ngày"
     }
   ]
