@@ -1,21 +1,31 @@
 {
   "platform": "TopCV",
-  "timestamp": "2026-12-22T17:31:40.694648",
+  "timestamp": "2026-12-23T17:09:00.275524",
   "todo_count": 120,
   "applied_count": 0,
   "applied_jobs": [],
   "skipped_counts": {
     "already_applied": 0,
     "expired": 0,
-    "cf_blocked": 0,
-    "daily_limit": 1,
+    "cf_blocked": 3,
+    "daily_limit": 0,
     "errors": 0
   },
   "skipped_details": [
     {
-      "url": "https://www.topcv.vn/viec-lam/giam-doc-kinh-doanh-mien-showroom/2384584.html",
-      "title": "Giám Đốc Kinh Doanh Miền (Showroom)",
-      "reason": "Chạm giới hạn tài khoản trong ngày"
+      "url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-sales-manager-linh-vuc-phan-mem-doanh-nghiep/2216741.html",
+      "title": "Sorry, you have been blocked",
+      "reason": "Bị Cloudflare WAF chặn"
+    },
+    {
+      "url": "https://www.topcv.vn/viec-lam/project-manager-quan-ly-du-an-giao-duc/2384703.html",
+      "title": "Sorry, you have been blocked",
+      "reason": "Bị Cloudflare WAF chặn"
+    },
+    {
+      "url": "https://www.topcv.vn/viec-lam/truong-nhom-kinh-doanh-thu-nhap-18-22-trieu-di-lam-ngay-tai-long-bien/2384883.html",
+      "title": "Sorry, you have been blocked",
+      "reason": "Bị Cloudflare WAF chặn"
     }
   ]
 }
