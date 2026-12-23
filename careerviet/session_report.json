@@ -1,25 +1,19 @@
 {
   "platform": "CareerViet",
-  "timestamp": "2026-12-22T07:33:17.723396",
-  "todo_count": 3,
-  "applied_count": 3,
+  "timestamp": "2026-12-23T07:15:13.715867",
+  "todo_count": 2,
+  "applied_count": 2,
   "applied_jobs": [
     {
-      "title": "Quản lý kinh doanh vùng kênh GT",
-      "company": "Công ty cổ phần Nu Việt Nam",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/quan-ly-kinh-doanh-vung-kenh-gt.35C912D0.html",
+      "title": "Giám Đốc Tài Chính (CFO)",
+      "company": "CÔNG TY CỔ PHẦN TẬP ĐOÀN GDC",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-tai-chinh-cfo.35C904E1.html",
       "status": "APPLIED_OK"
     },
     {
-      "title": "Giám đốc quản trị am hiểu và CVP phân khúc Affluent - RB - MSB - 1O352",
-      "company": "Ngân hàng Thương mại Cổ phần Hàng Hải Việt Nam (MSB)",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-quan-tri-am-hieu-va-cvp-phan-khuc-affluent-rb-msb-1o352.35C912AB.html",
-      "status": "APPLIED_OK"
-    },
-    {
-      "title": "Trợ lý Giám đốc khối Kinh doanh",
-      "company": "Công ty Cổ phần thực phẩm và đồ uống Barett",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/tro-ly-giam-doc-khoi-kinh-doanh.35C91258.html",
+      "title": "Giám đốc khách sạn 2-3 sao",
+      "company": "Công Ty Cổ Phần A25 Hotel",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-khach-san-2-3-sao.35C8FA4C.html",
       "status": "APPLIED_OK"
     }
   ],
