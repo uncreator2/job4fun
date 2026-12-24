@@ -1,22 +1,36 @@
 {
   "platform": "VietnamWorks",
-  "timestamp": "2026-12-24T07:31:46.507760",
+  "timestamp": "2026-12-24T14:15:35.501598",
   "todo_count": 90,
-  "applied_count": 2,
+  "applied_count": 4,
   "applied_jobs": [
     {
-      "title": "Mới Onsite Sales Manager (Hanoi)",
-      "company": "Air Liquide Viet Nam",
-      "url": "https://www.vietnamworks.com/onsite-sales-manager-hanoi-1798096076656598305-2145571-jv#",
+      "title": "Mới Chuyên viên Chính sách Sản phẩm - (Làm Việc Tại Nước Ngoài - Mozambique) - Mức Lương Từ 2.000 USD/tháng",
+      "company": "Viettel Mozambique (Movitel S.A)",
+      "url": "https://www.vietnamworks.com/chuyen-vien-chinh-sach-san-pham-lam-viec-tai-nuoc-ngoai-mozambique-muc-luong-tu-2-000-usd-thang-1798117552738920397-2145764-jv#",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798097573.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798121735.png"
     },
     {
-      "title": "Phó Phòng Kinh Doanh - Hà Nội",
-      "company": "Ngân Hàng TNHH Indovina – Hội Sở",
-      "url": "https://www.vietnamworks.com/pho-phong-kinh-doanh-ha-noi-1794458490699222154-2130588-jv#",
+      "title": "Mới Business Development & Operations Manager",
+      "company": "CÔNG TY TNHH HEALTH LAND VIỆT NAM",
+      "url": "https://www.vietnamworks.com/business-development-operations-manager-1798107991210394009-2145722-jv#",
       "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798097731.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798121758.png"
+    },
+    {
+      "title": "Area Sales Manager (FMCG)",
+      "company": "DKSH Vietnam Co., Ltd.",
+      "url": "https://www.vietnamworks.com/area-sales-manager-fmcg-1797924383556508787-2144810-jv#",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798121924.png"
+    },
+    {
+      "title": "Mới Giám Đốc Trung Tâm Phát Triển Kinh Doanh và Giải Pháp Kinh Doanh Số",
+      "company": "Ngân Hàng TNHH MTV Kỷ Nguyên Thịnh Vượng - GPBank",
+      "url": "https://www.vietnamworks.com/giam-doc-trung-tam-phat-trien-kinh-doanh-va-giai-phap-kinh-doanh-so-1798027232194379638-2145417-jv#",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798122052.png"
     }
   ],
   "skipped_counts": {
@@ -24,9 +38,29 @@
     "expired": 0,
     "cf_blocked": 0,
     "daily_limit": 0,
-    "errors": 88
+    "errors": 86
   },
   "skipped_details": [
+    {
+      "url": "https://www.vietnamworks.com/data-center-facility-sales-manager-1798098868605300032-2145594-jv#",
+      "title": "Mới Data Center Facility Sales Manager",
+      "reason": "MODAL_ERROR"
+    },
+    {
+      "url": "https://www.vietnamworks.com/giam-doc-kinh-doanh-chuoi-vinwonders-linh-vuc-khu-vui-choi-giai-tri-cong-vien-chu-de-1796714875568593286-2139748-jv#",
+      "title": "Giám Đốc Kinh Doanh (Chuỗi: Vinwonders - Lĩnh Vực: Khu Vui Chơi Giải Trí/ Công Viên Chủ Đề)",
+      "reason": "MODAL_ERROR"
+    },
+    {
+      "url": "https://www.vietnamworks.com/giam-djoc-kinh-doanh-2144561-jv#",
+      "title": "Giám Đốc Kinh Doanh",
+      "reason": "MODAL_ERROR"
+    },
+    {
+      "url": "https://www.vietnamworks.com/giam-doc-kenh-kinh-doanh-so-1-2145746-jv#",
+      "title": "Mới Giám Đốc Kênh Kinh Doanh Số",
+      "reason": "MODAL_ERROR"
+    },
     {
       "url": "https://www.vietnamworks.com/executive-assistant-mb-representative-office-in-china-chuyen-vien-van-phong-dai-dien-mb-tai-quang-chau-trung-quoc-2026td456736-1795748914783370553-2135728-jv#",
       "title": "Executive Assistant MB Representative Office in China - Chuyên viên Văn phòng đại diện MB tại Quảng Châu (Trung Quốc) (2026TD456736)",
@@ -93,11 +127,6 @@
       "reason": "MODAL_ERROR"
     },
     {
-      "url": "https://www.vietnamworks.com/area-sales-manager-fmcg-1797924383556508787-2144810-jv#",
-      "title": "Area Sales Manager (FMCG)",
-      "reason": "MODAL_ERROR"
-    },
-    {
       "url": "https://www.vietnamworks.com/sales-manager-1797491547521343799-2143533-jv#",
       "title": "Sales Manager",
       "reason": "MODAL_ERROR"
@@ -155,11 +184,6 @@
     {
       "url": "https://www.vietnamworks.com/giam-doc-kinh-doanh-1798018794569352159-2144561-jv#",
       "title": "Mới Giám Đốc Kinh Doanh",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/giam-doc-trung-tam-phat-trien-kinh-doanh-va-giai-phap-kinh-doanh-so-1798027232194379638-2145417-jv#",
-      "title": "Mới Giám Đốc Trung Tâm Phát Triển Kinh Doanh và Giải Pháp Kinh Doanh Số",
       "reason": "MODAL_ERROR"
     },
     {
@@ -445,26 +469,6 @@
     {
       "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-1797841854249541902-2144441-jv#",
       "title": "Trưởng Phòng Kinh Doanh",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/pho-tong-giam-doc-khoi-kinh-doanh-1796899500445307120-2140866-jv#",
-      "title": "Phó Tổng Giám Đốc Khối Kinh Doanh",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/giam-doc-kinh-doanh-1797387724475091436-2142866-jv#",
-      "title": "Giám Đốc Kinh Doanh",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/giam-doc-kinh-doanh-1797932024404984267-2144891-jv#",
-      "title": "Mới Giám Đốc Kinh Doanh",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/ha-noi-project-key-account-manager-1797581233061096463-2144039-jv#",
-      "title": "[Hà Nội] Project Key Account Manager",
       "reason": "MODAL_ERROR"
     }
   ]
