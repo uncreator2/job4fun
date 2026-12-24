@@ -1,17 +1,67 @@
 {
   "platform": "VietnamWorks",
-  "timestamp": "2026-12-23T19:53:35.264601",
-  "todo_count": 85,
-  "applied_count": 0,
-  "applied_jobs": [],
+  "timestamp": "2026-12-24T07:31:46.507760",
+  "todo_count": 90,
+  "applied_count": 2,
+  "applied_jobs": [
+    {
+      "title": "Mới Onsite Sales Manager (Hanoi)",
+      "company": "Air Liquide Viet Nam",
+      "url": "https://www.vietnamworks.com/onsite-sales-manager-hanoi-1798096076656598305-2145571-jv#",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798097573.png"
+    },
+    {
+      "title": "Phó Phòng Kinh Doanh - Hà Nội",
+      "company": "Ngân Hàng TNHH Indovina – Hội Sở",
+      "url": "https://www.vietnamworks.com/pho-phong-kinh-doanh-ha-noi-1794458490699222154-2130588-jv#",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798097731.png"
+    }
+  ],
   "skipped_counts": {
     "already_applied": 0,
     "expired": 0,
     "cf_blocked": 0,
     "daily_limit": 0,
-    "errors": 85
+    "errors": 88
   },
   "skipped_details": [
+    {
+      "url": "https://www.vietnamworks.com/executive-assistant-mb-representative-office-in-china-chuyen-vien-van-phong-dai-dien-mb-tai-quang-chau-trung-quoc-2026td456736-1795748914783370553-2135728-jv#",
+      "title": "Executive Assistant MB Representative Office in China - Chuyên viên Văn phòng đại diện MB tại Quảng Châu (Trung Quốc) (2026TD456736)",
+      "reason": "MODAL_ERROR"
+    },
+    {
+      "url": "https://www.vietnamworks.com/truong-ban-tu-van-giam-sat-xay-dung-cong-trinh-ho-dap-1796869283863327317-2140549-jv#",
+      "title": "Mới Trưởng Ban Tư Vấn Giám Sát Xây Dựng Công Trình Hồ Đập",
+      "reason": "MODAL_ERROR"
+    },
+    {
+      "url": "https://www.vietnamworks.com/global-manufacturing-future-leader-quality-director-1798084157529695774-2145502-jv#",
+      "title": "Mới [Global Manufacturing] Future Leader - Quality Director",
+      "reason": "MODAL_ERROR"
+    },
+    {
+      "url": "https://www.vietnamworks.com/manager-business-development-1797842280273151835-2144496-jv#",
+      "title": "Manager Business Development",
+      "reason": "MODAL_ERROR"
+    },
+    {
+      "url": "https://www.vietnamworks.com/urgent-business-development-manager-quan-ly-phat-trien-kinh-doanh-mang-quan-ly-van-hanh-bat-djong-san-2144403-jv#",
+      "title": "[Urgent] Business Development Manager / Quản lý phát triển kinh doanh Mảng quản lý vận hành bất động sản",
+      "reason": "MODAL_ERROR"
+    },
+    {
+      "url": "https://www.vietnamworks.com/cvcc-cvc-phat-trien-san-pham-tren-kenh-dien-tu-1796013145794667321-2136529-jv#",
+      "title": "Mới CVCC/CVC Phát Triển Sản Phẩm Trên Kênh Điện Tử",
+      "reason": "MODAL_ERROR"
+    },
+    {
+      "url": "https://www.vietnamworks.com/b2b-home-appliances-sales-manager-1798081232129551530-2145456-jv#",
+      "title": "Mới B2B Home Appliances Sales Manager",
+      "reason": "MODAL_ERROR"
+    },
     {
       "url": "https://www.vietnamworks.com/koc-booking-operator-2123620-jv#",
       "title": "KOC Booking Operator",
@@ -85,11 +135,6 @@
     {
       "url": "https://www.vietnamworks.com/business-development-manager-1792391970493749083-2120929-jv#",
       "title": "Business Development Manager",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/pho-phong-kinh-doanh-ha-noi-1794458490699222154-2130588-jv#",
-      "title": "Phó Phòng Kinh Doanh - Hà Nội",
       "reason": "MODAL_ERROR"
     },
     {
@@ -420,21 +465,6 @@
     {
       "url": "https://www.vietnamworks.com/ha-noi-project-key-account-manager-1797581233061096463-2144039-jv#",
       "title": "[Hà Nội] Project Key Account Manager",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/hn-hcm-giam-doc-khu-vuc-kinh-doanh-thu-nhap-tu-50-200m-1796031265602515870-2136798-jv#",
-      "title": "[HN/HCM] Giám Đốc Khu Vực Kinh Doanh (Thu Nhập Từ 50 - 200M)",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/giam-doc-phong-kinh-doanh-sm-ha-noi-1797924464728056138-2144811-jv#",
-      "title": "Mới Giám Đốc Phòng Kinh Doanh (SM) - Hà Nội",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/pho-giam-djoc-chuyen-trach-kinh-doanh-linh-vuc-van-hanh-kho-2142521-jv#",
-      "title": "Mới Phó Giám đốc (chuyên trách Kinh doanh) - Lĩnh vực Vận hành kho",
       "reason": "MODAL_ERROR"
     }
   ]
