@@ -1,57 +1,99 @@
 {
   "platform": "Vieclam24h",
-  "timestamp": "2026-12-18T18:26:58.557129",
-  "todo_count": 7,
-  "applied_count": 7,
+  "timestamp": "2026-12-24T16:52:33.341947",
+  "todo_count": 13,
+  "applied_count": 13,
   "applied_jobs": [
     {
-      "title": "Giám Đốc Kinh Doanh B2B",
+      "title": "Phó Phòng Phát Triển Kinh Doanh (Mảng Sản Phẩm Tiêu Chuẩn Etek & Sản Phẩm Hãng)",
       "company": "Công Ty TNHH MTV Xe Điện Dk Việt Nhật",
-      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/giam-doc-kinh-doanh-b2b-c13p210000160id201017913.html",
+      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/pho-phong-phat-trien-kinh-doanh-mang-san-pham-tieu-chuan-etek-san-pham-hang-c13p210000160id201028152.html",
       "status": "APPLIED_SUCCESS",
-      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201017913.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201028152.png"
     },
     {
-      "title": "Phó Giám Đốc",
+      "title": "Trưởng Phòng Kinh Doanh",
       "company": "Công Ty TNHH MTV Xe Điện Dk Việt Nhật",
-      "url": "https://vieclam24h.vn/y-te-cham-soc-suc-khoe/pho-giam-doc-c21p210000160id201023499.html",
+      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/truong-phong-kinh-doanh-c13p210000160id201023943.html",
       "status": "APPLIED_SUCCESS",
-      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201023499.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201023943.png"
     },
     {
-      "title": "Giám Đốc Kinh Doanh OTC (Nghệ An, Hà Nội)",
+      "title": "Phó Giám Đốc - 17440 - Bán Buôn, Bán Lẻ",
       "company": "Công Ty TNHH MTV Xe Điện Dk Việt Nhật",
-      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/giam-doc-kinh-doanh-otc-nghe-an-ha-noi-c13p210000160id201006829.html",
+      "url": "https://vieclam24h.vn/ban-si-ban-le-quan-ly-cua-hang/pho-giam-doc-17440-ban-buon-ban-le-c6p210000160id201024263.html",
       "status": "APPLIED_SUCCESS",
-      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201006829.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201024263.png"
     },
     {
-      "title": "Phó Phòng Kinh Doanh (Ưu Tiên Nam)",
+      "title": "Giám Đốc Kinh Doanh Khu Vực (ASM) Thu Nhập Từ 20Tr Đến 50Tr",
+      "company": "Công Ty TNHH MTV Xe Điện Dk Việt Nhật",
+      "url": "https://vieclam24h.vn/ban-si-ban-le-quan-ly-cua-hang/giam-doc-kinh-doanh-khu-vuc-asm-thu-nhap-tu-20tr-den-50tr-c6p210000160id200640090.html",
+      "status": "APPLIED_SUCCESS",
+      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_200640090.png"
+    },
+    {
+      "title": "Quản Lý Kinh Doanh B2B (Biết Tiếng Trung)",
+      "company": "Công Ty TNHH MTV Xe Điện Dk Việt Nhật",
+      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/quan-ly-kinh-doanh-b2b-biet-tieng-trung-c13p210000160id201026307.html",
+      "status": "APPLIED_SUCCESS",
+      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201026307.png"
+    },
+    {
+      "title": "Giám Đốc Trung Tâm Giáo Dục",
+      "company": "Công Ty TNHH MTV Xe Điện Dk Việt Nhật",
+      "url": "https://vieclam24h.vn/giao-duc-dao-tao/giam-doc-trung-tam-giao-duc-c32p210000187id201027108.html",
+      "status": "APPLIED_SUCCESS",
+      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201027108.png"
+    },
+    {
+      "title": "Giám Đốc Kinh Doanh – Oscar Travel Việt Nam",
       "company": "Công Ty Cổ Phần Tập Đoàn Everland",
-      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/pho-phong-kinh-doanh-uu-tien-nam-c13p210000160id201023968.html",
+      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/giam-doc-kinh-doanh-oscar-travel-viet-nam-c13p210000160id201027101.html",
       "status": "APPLIED_SUCCESS",
-      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201023968.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201027101.png"
     },
     {
-      "title": "Sales Manager",
+      "title": "Phó Giám Đốc Doanh Nghiệp - Lĩnh Vực Xây Dựng",
       "company": "Công Ty Cổ Phần Tập Đoàn Everland",
-      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/sales-manager-c13p210000160id201022795.html",
+      "url": "https://vieclam24h.vn/xay-dung/pho-giam-doc-doanh-nghiep-linh-vuc-xay-dung-c31p210000160id201025730.html",
       "status": "APPLIED_SUCCESS",
-      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201022795.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201025730.png"
     },
     {
-      "title": "Giám Sát Kinh Doanh / Sales Supervisor (Mt)",
-      "company": "Công Ty TNHH Thương Mại Godo",
-      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/giam-sat-kinh-doanh-sales-supervisor-mt-c13p210000160id201023015.html",
+      "title": "Sales Manager Logistics - Đi Làm Ngay",
+      "company": "Công Ty Cổ Phần Tập Đoàn Everland",
+      "url": "https://vieclam24h.vn/xuat-nhap-khau/sales-manager-logistics-di-lam-ngay-c15p210000160id201024778.html",
       "status": "APPLIED_SUCCESS",
-      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201023015.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201024778.png"
     },
     {
-      "title": "Quản Lý Khu Vực (F&b) Tại Hà Nội",
-      "company": "Công Ty TNHH TTT Việt Nam",
-      "url": "https://vieclam24h.vn/ban-si-ban-le-quan-ly-cua-hang/quan-ly-khu-vuc-f-b-tai-ha-noi-c6p210000160id201024054.html",
+      "title": "Trưởng Nhóm Kinh Doanh Online (Thu Nhập Tới 50Triệu / Tháng) Tại Hà Nội, Vĩnh Phúc Cũ",
+      "company": "Công Ty TNHH Fujiwon",
+      "url": "https://vieclam24h.vn/co-khi-o-to-tu-dong-hoa/truong-nhom-kinh-doanh-online-thu-nhap-toi-50trieu-thang-tai-ha-noi-vinh-phuc-cu-c47p210000160id201027723.html",
       "status": "APPLIED_SUCCESS",
-      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201024054.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201027723.png"
+    },
+    {
+      "title": "Giám Sát Kinh Doanh - B2B / Horeca",
+      "company": "Công Ty TNHH Kính Mắt Simba",
+      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/giam-sat-kinh-doanh-b2b-horeca-c13p210000160id201025323.html",
+      "status": "APPLIED_SUCCESS",
+      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201025323.png"
+    },
+    {
+      "title": "Giám Sát Kinh Doanh - B2B / Horeca (Hà Nội)",
+      "company": "Công Ty TNHH Kính Mắt Simba",
+      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/giam-sat-kinh-doanh-b2b-horeca-ha-noi-c13p210000160id201026842.html",
+      "status": "APPLIED_SUCCESS",
+      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201026842.png"
+    },
+    {
+      "title": "Trưởng Nhóm Phát Triển Thị Trường (Trực Thuộc Phòng Bd)",
+      "company": "Công Ty Tnhh Dịch Vụ Vận Tải Hà Lâm",
+      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/truong-nhom-phat-trien-thi-truong-truc-thuoc-phong-bd-c13p210000160id201028138.html",
+      "status": "APPLIED_SUCCESS",
+      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201028138.png"
     }
   ],
   "skipped_counts": {
