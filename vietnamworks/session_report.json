@@ -1,100 +1,15 @@
 {
   "platform": "VietnamWorks",
-  "timestamp": "2026-12-24T16:59:55.334955",
-  "todo_count": 90,
-  "applied_count": 12,
-  "applied_jobs": [
-    {
-      "title": "Business Development Manager (Freight Forwarding)",
-      "company": "Hellmann Worldwide Logistics (Vietnam)",
-      "url": "https://www.vietnamworks.com/business-development-manager-freight-forwarding-1797848364309155640-2144586-jv#",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798131595.png"
-    },
-    {
-      "title": "Giám Đốc Kinh Doanh",
-      "company": "Công ty Cổ phần Bất động sản NEWX",
-      "url": "https://www.vietnamworks.com/giam-djoc-kinh-doanh-2144561-jv#",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798131627.png"
-    },
-    {
-      "title": "Executive Assistant MB Representative Office in China - Chuyên viên Văn phòng đại diện MB tại Quảng Châu (Trung Quốc) (2026TD456736)",
-      "company": "NGÂN HÀNG TMCP QUÂN ĐỘI – MBBANK",
-      "url": "https://www.vietnamworks.com/executive-assistant-mb-representative-office-in-china-chuyen-vien-van-phong-dai-dien-mb-tai-quang-chau-trung-quoc-2026td456736-1795748914783370553-2135728-jv#",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798131651.png"
-    },
-    {
-      "title": "Mới Trưởng Ban Tư Vấn Giám Sát Xây Dựng Công Trình Hồ Đập",
-      "company": "Công Ty CP Tập Đoàn Đầu Tư Việt Phương",
-      "url": "https://www.vietnamworks.com/truong-ban-tu-van-giam-sat-xay-dung-cong-trinh-ho-dap-1796869283863327317-2140549-jv#",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798131665.png"
-    },
-    {
-      "title": "Manager Business Development",
-      "company": "Cargo - Partner Logistics Viet Nam Co., Ltd.",
-      "url": "https://www.vietnamworks.com/manager-business-development-1797842280273151835-2144496-jv#",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798131687.png"
-    },
-    {
-      "title": "[Urgent] Business Development Manager / Quản lý phát triển kinh doanh Mảng quản lý vận hành bất động sản",
-      "company": "Navigos Search's Client",
-      "url": "https://www.vietnamworks.com/urgent-business-development-manager-quan-ly-phat-trien-kinh-doanh-mang-quan-ly-van-hanh-bat-djong-san-2144403-jv#",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798131701.png"
-    },
-    {
-      "title": "Mới Giám Đốc Kinh Doanh",
-      "company": "Công ty Cổ phần Bất động sản NEWX",
-      "url": "https://www.vietnamworks.com/giam-doc-kinh-doanh-1798018794569352159-2144561-jv#",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798131897.png"
-    },
-    {
-      "title": "Mới Quản Lý Sản Xuất",
-      "company": "CÔNG TY TNHH NEW WING INTERCONNECT TECHNOLOGY (BẮC GIANG)",
-      "url": "https://www.vietnamworks.com/quan-ly-san-xuat-1796118026952611469-2137361-jv#",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798131920.png"
-    },
-    {
-      "title": "Giám Đốc Showroom Ô Tô (Vinfast hoặc Suzuki)",
-      "company": "VÂN ĐẠO GROUP",
-      "url": "https://www.vietnamworks.com/giam-doc-showroom-o-to-vinfast-hoac-suzuki-1796725112525170557-2139394-jv#",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798131934.png"
-    },
-    {
-      "title": "Sales Admin (Temporary 6 Months)",
-      "company": "Công Ty TNHH Wipro Consumer Care Việt Nam",
-      "url": "https://www.vietnamworks.com/sales-admin-temporary-6-months-1797499292906826525-2143595-jv#",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798131948.png"
-    },
-    {
-      "title": "Mới Trưởng Phòng Kinh Doanh (Bất Động Sản Khu Công Nghiệp)",
-      "company": "Tập Đoàn CEO",
-      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-bat-dong-san-khu-cong-nghiep-1796368188888892321--2142345-jv#",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798131972.png"
-    },
-    {
-      "title": "IT Business Operations Manager",
-      "company": "One Mount",
-      "url": "https://www.vietnamworks.com/it-business-operations-manager-1795161305254485479-2133573-jv#",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798131995.png"
-    }
-  ],
+  "timestamp": "2026-12-24T19:46:01.852722",
+  "todo_count": 82,
+  "applied_count": 0,
+  "applied_jobs": [],
   "skipped_counts": {
     "already_applied": 0,
     "expired": 0,
     "cf_blocked": 0,
     "daily_limit": 0,
-    "errors": 78
+    "errors": 82
   },
   "skipped_details": [
     {
@@ -485,6 +400,26 @@
     {
       "url": "https://www.vietnamworks.com/giam-doc-kinh-doanh-1797932024404984267-2144891-jv#",
       "title": "Mới Giám Đốc Kinh Doanh",
+      "reason": "MODAL_ERROR"
+    },
+    {
+      "url": "https://www.vietnamworks.com/ha-noi-project-key-account-manager-1797581233061096463-2144039-jv#",
+      "title": "[Hà Nội] Project Key Account Manager",
+      "reason": "MODAL_ERROR"
+    },
+    {
+      "url": "https://www.vietnamworks.com/hn-hcm-giam-doc-khu-vuc-kinh-doanh-thu-nhap-tu-50-200m-1796031265602515870-2136798-jv#",
+      "title": "[HN/HCM] Giám Đốc Khu Vực Kinh Doanh (Thu Nhập Từ 50 - 200M)",
+      "reason": "MODAL_ERROR"
+    },
+    {
+      "url": "https://www.vietnamworks.com/giam-doc-phong-kinh-doanh-sm-ha-noi-1797924464728056138-2144811-jv#",
+      "title": "Mới Giám Đốc Phòng Kinh Doanh (SM) - Hà Nội",
+      "reason": "MODAL_ERROR"
+    },
+    {
+      "url": "https://www.vietnamworks.com/pho-giam-djoc-chuyen-trach-kinh-doanh-linh-vuc-van-hanh-kho-2142521-jv#",
+      "title": "Mới Phó Giám đốc (chuyên trách Kinh doanh) - Lĩnh vực Vận hành kho",
       "reason": "MODAL_ERROR"
     }
   ]
