@@ -1,19 +1,13 @@
 {
   "platform": "CareerViet",
-  "timestamp": "2026-12-24T14:07:11.970565",
-  "todo_count": 2,
-  "applied_count": 2,
+  "timestamp": "2026-12-25T07:40:39.706510",
+  "todo_count": 1,
+  "applied_count": 1,
   "applied_jobs": [
     {
-      "title": "Giám đốc Kinh doanh B2B",
-      "company": "Công Ty TNHH NDC",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-kinh-doanh-b2b.35C91658.html",
-      "status": "APPLIED_OK"
-    },
-    {
-      "title": "Giám đốc Trung tâm kinh doanh trực tiếp",
-      "company": "Ngân Hàng TMCP Quốc Tế Việt Nam",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-trung-tam-kinh-doanh-truc-tiep.35C91625.html",
+      "title": "Trưởng Nhóm Kinh Doanh Chuyển Phát Nhanh Quốc Tế",
+      "company": "Công Ty Cổ Phần Hai Bốn Bảy",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-nhom-kinh-doanh-chuyen-phat-nhanh-quoc-te.35C9174C.html",
       "status": "APPLIED_OK"
     }
   ],
