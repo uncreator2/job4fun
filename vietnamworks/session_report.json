@@ -1,17 +1,115 @@
 {
   "platform": "VietnamWorks",
-  "timestamp": "2026-12-24T19:46:01.852722",
-  "todo_count": 82,
-  "applied_count": 0,
-  "applied_jobs": [],
+  "timestamp": "2026-12-25T07:46:09.422209",
+  "todo_count": 88,
+  "applied_count": 11,
+  "applied_jobs": [
+    {
+      "title": "Sales Manager - B2B Japanese Clients",
+      "company": "MSIG Insurance (Vietnam) Co., Ltd.",
+      "url": "https://www.vietnamworks.com/sales-manager-b2b-japanese-clients-1796369562641849942-2138539-jv#",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798184778.png"
+    },
+    {
+      "title": "Mới Giám Đốc Kinh Doanh (Phụ Trách Mảng Thiết Bị & Công Nghiệp)",
+      "company": "CÔNG TY TNHH SANY HEAVY INDUSTRY (VIỆT NAM)",
+      "url": "https://www.vietnamworks.com/giam-doc-kinh-doanh-phu-trach-mang-thiet-bi-cong-nghiep-1798169832872133580-2145844-jv#",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798184820.png"
+    },
+    {
+      "title": "KOC Booking Operator",
+      "company": "Công Ty TNHH PICKDI Việt Nam",
+      "url": "https://www.vietnamworks.com/koc-booking-operator-2123620-jv#",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798184890.png"
+    },
+    {
+      "title": "Mới Chuyên viên Nhân Sự - (Làm Việc Tại Nước Ngoài - Mozambique) - Mức Lương Từ 2.000 2.400 USD Net/tháng",
+      "company": "Viettel Mozambique (Movitel S.A)",
+      "url": "https://www.vietnamworks.com/chuyen-vien-nhan-su-lam-viec-tai-nuoc-ngoai-mozambique-muc-luong-tu-2-000-2-400-usd-net-thang-1796972875843209634-2138220-jv#",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798184914.png"
+    },
+    {
+      "title": "Mới Quản Lý Trung Tâm - Center Sales Manager",
+      "company": "Mathnasium Việt Nam",
+      "url": "https://www.vietnamworks.com/quan-ly-trung-tam-center-sales-manager-1794966342485821087-2132416-jv#",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798184937.png"
+    },
+    {
+      "title": "[Hà Nội] Sales Manager Industrial Automation",
+      "company": "Navigos Search's Client",
+      "url": "https://www.vietnamworks.com/ha-noi-sales-manager-industrial-automation-2144709-jv#",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798184950.png"
+    },
+    {
+      "title": "Senior Manager, Business Development",
+      "company": "DHL Supply Chain",
+      "url": "https://www.vietnamworks.com/senior-manager-business-development--2141996-jv#",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798184982.png"
+    },
+    {
+      "title": "Business Development Manager",
+      "company": "Công Ty Luật TNHH Harvey Law Group Ltd.",
+      "url": "https://www.vietnamworks.com/business-development-manager-1792391970493749083-2120929-jv#",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798185034.png"
+    },
+    {
+      "title": "Mới Quản lý kinh doanh xuất khẩu",
+      "company": "Công Ty Cổ Phần Tập đoàn Vinapro",
+      "url": "https://www.vietnamworks.com/quan-ly-kinh-doanh-xuat-khau-1798014571974729646-2145193-jv#",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798185057.png"
+    },
+    {
+      "title": "Mới Inbound Sales Manager (English Market)/ Trưởng Phòng Kinh Doanh Tour Du Lịch",
+      "company": "Công ty TNHH Du Lịch Sang Trọng Việt Nam",
+      "url": "https://www.vietnamworks.com/inbound-sales-manager-english-market-truong-phong-kinh-doanh-tour-du-lich-1797409426239123489-2129278-jv#",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798185071.png"
+    },
+    {
+      "title": "Technical Sales Manager (Aftermarket/ Spare Parts)",
+      "company": "DKSH Vietnam Co., Ltd.",
+      "url": "https://www.vietnamworks.com/technical-sales-manager-aftermarket-spare-parts-1793602719461822923-2126762-jv#",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798185113.png"
+    }
+  ],
   "skipped_counts": {
     "already_applied": 0,
     "expired": 0,
     "cf_blocked": 0,
     "daily_limit": 0,
-    "errors": 82
+    "errors": 77
   },
   "skipped_details": [
+    {
+      "url": "https://www.vietnamworks.com/enterprise-sales-strategic-partnerships-manager-1798021140489986734-2139144-jv#",
+      "title": "Enterprise Sales & Strategic Partnerships Manager",
+      "reason": "MODAL_ERROR"
+    },
+    {
+      "url": "https://www.vietnamworks.com/chuyen-vien-quan-ly-du-an-kinh-doanh-business-admin-chief-1798182895251118999-2145918-jv#",
+      "title": "Mới Chuyên Viên Quản Lý Dự Án & Kinh Doanh (Business Admin Chief)",
+      "reason": "MODAL_ERROR"
+    },
+    {
+      "url": "https://www.vietnamworks.com/pho-phong-quan-ly-ke-hoach-kinh-doanh-phu-trach-hieu-suat-ban-khoi-ngan-hang-ban-le-1796366218308122760-2138589-jv#",
+      "title": "Mới Phó Phòng Quản lý kế hoạch kinh doanh phụ trách Hiệu suất bán - Khối Ngân hàng Bán lẻ",
+      "reason": "MODAL_ERROR"
+    },
+    {
+      "url": "https://www.vietnamworks.com/senior-horeca-sales-executive-1794295802794136298-2129689-jv#",
+      "title": "Mới Senior HORECA Sales Executive",
+      "reason": "MODAL_ERROR"
+    },
     {
       "url": "https://www.vietnamworks.com/data-center-facility-sales-manager-1798098868605300032-2145594-jv#",
       "title": "Mới Data Center Facility Sales Manager",
@@ -43,33 +141,13 @@
       "reason": "MODAL_ERROR"
     },
     {
-      "url": "https://www.vietnamworks.com/koc-booking-operator-2123620-jv#",
-      "title": "KOC Booking Operator",
-      "reason": "MODAL_ERROR"
-    },
-    {
       "url": "https://www.vietnamworks.com/-2144365-jv#",
       "title": "高级区域销售经理",
       "reason": "MODAL_ERROR"
     },
     {
-      "url": "https://www.vietnamworks.com/chuyen-vien-nhan-su-lam-viec-tai-nuoc-ngoai-mozambique-muc-luong-tu-2-000-2-400-usd-net-thang-1796972875843209634-2138220-jv#",
-      "title": "Mới Chuyên viên Nhân Sự - (Làm Việc Tại Nước Ngoài - Mozambique) - Mức Lương Từ 2.000 2.400 USD Net/tháng",
-      "reason": "MODAL_ERROR"
-    },
-    {
       "url": "https://www.vietnamworks.com/chuyen-vien-kinh-doanh-so-2145252-jv#",
       "title": "Mới Chuyên Viên Kinh Doanh Số",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/quan-ly-trung-tam-center-sales-manager-1794966342485821087-2132416-jv#",
-      "title": "Mới Quản Lý Trung Tâm - Center Sales Manager",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/ha-noi-sales-manager-industrial-automation-2144709-jv#",
-      "title": "[Hà Nội] Sales Manager Industrial Automation",
       "reason": "MODAL_ERROR"
     },
     {
@@ -80,11 +158,6 @@
     {
       "url": "https://www.vietnamworks.com/sales-manager-1796360601388598061-2138621-jv#",
       "title": "Sales Manager",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/senior-manager-business-development--2141996-jv#",
-      "title": "Senior Manager, Business Development",
       "reason": "MODAL_ERROR"
     },
     {
@@ -108,23 +181,8 @@
       "reason": "MODAL_ERROR"
     },
     {
-      "url": "https://www.vietnamworks.com/business-development-manager-1792391970493749083-2120929-jv#",
-      "title": "Business Development Manager",
-      "reason": "MODAL_ERROR"
-    },
-    {
       "url": "https://www.vietnamworks.com/regional-sales-manager-nghe-an-ha-tinh-1798013146203113894-2145270-jv#",
       "title": "Mới Regional Sales Manager ( Nghe An - Ha Tinh)",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/quan-ly-kinh-doanh-xuat-khau-1798014571974729646-2145193-jv#",
-      "title": "Mới Quản lý kinh doanh xuất khẩu",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/inbound-sales-manager-english-market-truong-phong-kinh-doanh-tour-du-lich-1797409426239123489-2129278-jv#",
-      "title": "Mới Inbound Sales Manager (English Market)/ Trưởng Phòng Kinh Doanh Tour Du Lịch",
       "reason": "MODAL_ERROR"
     },
     {
@@ -140,11 +198,6 @@
     {
       "url": "https://www.vietnamworks.com/business-development-manager-japanese-company-1-2145071-jv#",
       "title": "Mới Business Development Manager (Japanese Company)",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/technical-sales-manager-aftermarket-spare-parts-1793602719461822923-2126762-jv#",
-      "title": "Technical Sales Manager (Aftermarket/ Spare Parts)",
       "reason": "MODAL_ERROR"
     },
     {
