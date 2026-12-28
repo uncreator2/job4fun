@@ -6168,5 +6168,63 @@
     "status": "APPLIED_SUCCESS",
     "applied_at": "2026-12-24T16:56:12.767463",
     "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201028138.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/giam-doc-kinh-doanh-oscar-travel-viet-nam-thu-nhap-khong-gioi-han-c13p210000160id201029748.html",
+    "id": "201029748",
+    "title": "Giám Đốc Kinh Doanh – Oscar Travel Việt Nam - Thu Nhập Không Giới Hạn",
+    "applied_at": "portal_sync",
+    "status": "APPLIED_PORTAL"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/truong-nhom-ban-hang-di-lam-ngay-thu-nhap-tren-35tr-c13p210000187id201030099.html",
+    "id": "201030099",
+    "title": "Trưởng Nhóm Bán Hàng Đi Làm Ngay Thu Nhập Trên 35Tr",
+    "applied_at": "portal_sync",
+    "status": "APPLIED_PORTAL"
+  },
+  {
+    "url": "https://vieclam24h.vn/giao-duc-dao-tao/giam-doc-trung-tam-c32p210000160id201029813.html",
+    "id": "201029813",
+    "title": "Giám Đốc Trung Tâm",
+    "company": "Công Ty TNHH Việt Nam Oscar Travel",
+    "salary": "30 - 60 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-28T23:34:33.240587",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201029813.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/quan-ly-kinh-doanh-khu-vuc-mien-trung-ha-noi-dong-nai-binh-duong-can-tho-c13p210000160id201028980.html",
+    "id": "201028980",
+    "title": "Quản Lý Kinh Doanh Khu Vực (Miền Trung, Hà Nội, Đồng Nai, Bình Dương, Cần Thơ)",
+    "company": "Công Ty TNHH Việt Nam Oscar Travel",
+    "salary": "30 - 60 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-28T23:34:50.102926",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201028980.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/quan-ly-kinh-doanh-c13p210000160id201029149.html",
+    "id": "201029149",
+    "title": "Quản Lý Kinh Doanh",
+    "company": "Công Ty Cổ Phần Tập Đoàn Everland",
+    "salary": "20 - 25 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-28T23:35:09.464207",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201029149.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/corporate-sales-sales-b2b-apple-business-thi-truong-education-fdi-smb-c13p210000160id201026521.html",
+    "id": "201026521",
+    "title": "Corporate Sales / Sales B2B - Apple Business (Thị Trường Education / Fdi / Smb)",
+    "company": "Công Ty TNHH Thương Mại Kata Việt Nam",
+    "salary": "5 - 10 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-28T23:35:26.199314",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201026521.png"
   }
 ]
