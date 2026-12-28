@@ -1,13 +1,19 @@
 {
   "platform": "CareerViet",
-  "timestamp": "2026-12-25T07:40:39.706510",
-  "todo_count": 1,
-  "applied_count": 1,
+  "timestamp": "2026-12-28T08:06:53.353740",
+  "todo_count": 2,
+  "applied_count": 2,
   "applied_jobs": [
     {
-      "title": "Trưởng Nhóm Kinh Doanh Chuyển Phát Nhanh Quốc Tế",
-      "company": "Công Ty Cổ Phần Hai Bốn Bảy",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-nhom-kinh-doanh-chuyen-phat-nhanh-quoc-te.35C9174C.html",
+      "title": "Giám đốc Sell out",
+      "company": "Tập Đoàn Karofi Holding",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-sell-out.35C91A58.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "Trưởng phòng Kinh doanh",
+      "company": "Công Ty Cổ Phần Công Nghệ Mạng Viễn Thông C-LINK",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh.35C91A1C.html",
       "status": "APPLIED_OK"
     }
   ],
