@@ -1,7 +1,7 @@
 {
   "platform": "VietnamWorks",
-  "timestamp": "2026-12-28T20:22:37.890662",
-  "todo_count": 61,
+  "timestamp": "2026-12-28T23:39:02.280141",
+  "todo_count": 60,
   "applied_count": 0,
   "applied_jobs": [],
   "skipped_counts": {
@@ -9,7 +9,7 @@
     "expired": 1,
     "cf_blocked": 0,
     "daily_limit": 0,
-    "errors": 21
+    "errors": 24
   },
   "skipped_details": [
     {
@@ -118,8 +118,23 @@
       "reason": "MODAL_ERROR"
     },
     {
-      "url": "https://www.vietnamworks.com/global-manufacturing-future-leader-logistics-director-2136039-jv#",
-      "title": "Mới [Global Manufacturing] Future Leader - Logistics Director",
+      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-cdt-bat-dong-san-1797223170068321000-2141951-jv#",
+      "title": "Trưởng Phòng Kinh Doanh (CĐT Bất Động Sản)",
+      "reason": "MODAL_ERROR"
+    },
+    {
+      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-b2b-sales-manager-1794372257818655072-2130071-jv#",
+      "title": "Trưởng Phòng Kinh Doanh B2B - Sales Manager",
+      "reason": "MODAL_ERROR"
+    },
+    {
+      "url": "https://www.vietnamworks.com/giam-doc-kinh-doanh-logistics-5-2137134-jv#",
+      "title": "Giám Đốc Kinh Doanh Logistics",
+      "reason": "MODAL_ERROR"
+    },
+    {
+      "url": "https://www.vietnamworks.com/giam-doc-cao-cap-danh-gia-va-quan-ly-tsbd-2135648-jv#",
+      "title": "Giám Đốc Cao Cấp Đánh Giá Và Quản Lý TSBĐ",
       "reason": "Redirected"
     }
   ]
