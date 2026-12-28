@@ -1,77 +1,17 @@
 {
   "platform": "VietnamWorks",
-  "timestamp": "2026-12-28T17:04:42.918305",
-  "todo_count": 73,
-  "applied_count": 7,
-  "applied_jobs": [
-    {
-      "title": "PR & Marketing and Business Development Specialist, Arts and Entertainment (Fully Remote)",
-      "company": "Original Spin",
-      "url": "https://www.vietnamworks.com/pr-marketing-and-business-development-specialist-arts-and-entertainment-fully-remote-1796161175362672349-2137495-jv#",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798477498.png"
-    },
-    {
-      "title": "Trưởng phòng Kinh doanh Marketing LC upto 35tr + KPI",
-      "company": "CÔNG TY CỔ PHẦN THƯƠNG MẠI QUỐC TẾ LB GLOBAL",
-      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-marketing-lc-upto-35tr-kpi-2146041-jv#",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798477540.png"
-    },
-    {
-      "title": "Mới TRƯỞNG PHÒNG MARKETING",
-      "company": "Công ty TNHH Kinh doanh Bất động sản MIK Home",
-      "url": "https://www.vietnamworks.com/truong-phong-marketing-2145555-jv#",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798477556.png"
-    },
-    {
-      "title": "Mới Trưởng Phòng Kinh Doanh",
-      "company": "Công ty TNHH Kinh doanh Bất động sản MIK Home",
-      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-2145554-jv#",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798477572.png"
-    },
-    {
-      "title": "Phó Phòng Kinh Doanh",
-      "company": "Công Ty Cổ Phần Tập Đoàn Trường Hải (Thaco)",
-      "url": "https://www.vietnamworks.com/pho-phong-kinh-doanh-1796614636811223366-2139158-jv#",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798477588.png"
-    },
-    {
-      "title": "Quản lý kinh doanh xuất khẩu",
-      "company": "Công Ty Cổ Phần Tập đoàn Vinapro",
-      "url": "https://www.vietnamworks.com/quan-ly-kinh-doanh-xuat-khau-2145193-jv#",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798477687.png"
-    },
-    {
-      "title": "Chuyên Gia / Giám Đốc Kinh Doanh Khu Liên Hiệp Thể Thao Quốc Gia Mỹ Đình",
-      "company": "",
-      "url": "https://www.vietnamworks.com/chuyen-gia-giam-doc-kinh-doanh-khu-lien-hiep-the-thao-quoc-gia-my-dinh-1797137743679271918-2141730-jv#",
-      "status": "SUBMITTED",
-      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798477798.png"
-    }
-  ],
+  "timestamp": "2026-12-28T20:22:37.890662",
+  "todo_count": 61,
+  "applied_count": 0,
+  "applied_jobs": [],
   "skipped_counts": {
-    "already_applied": 3,
-    "expired": 2,
+    "already_applied": 0,
+    "expired": 1,
     "cf_blocked": 0,
     "daily_limit": 0,
     "errors": 21
   },
   "skipped_details": [
-    {
-      "url": "https://www.vietnamworks.com/marketing-content-creator-social-media-executive-1793333159840137619-2125728-jv#",
-      "title": "Marketing Content Creator & Social Media Executive",
-      "reason": "Đã ứng tuyển trước đó"
-    },
-    {
-      "url": "https://www.vietnamworks.com/nhan-vien-kinh-doanh-lam-viec-tai-van-phong-han-quoc-sale-staff-work-at-korea-offfice-1797846252139300670-2144326-jv#",
-      "title": "Mới Nhân Viên Kinh Doanh - Làm Việc Tại Văn Phòng Hàn Quốc (Sale Staff - Work AT Korea Offfice)",
-      "reason": "Đã ứng tuyển trước đó"
-    },
     {
       "url": "https://www.vietnamworks.com/national-sales-manager-technical-manager-poultry-business-2146702-jv#",
       "title": "Mới National Sales Manager/Technical Manager - Poultry Business",
@@ -101,11 +41,6 @@
       "url": "https://www.vietnamworks.com/hanoi-bacninh-logistics-sales-manager-focus-ocean-freight-1795144156722119512-2133400-jv#",
       "title": "Mới [HANOI/ BACNINH] LOGISTICS SALES MANAGER - FOCUS OCEAN FREIGHT",
       "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-marketing-lc-upto-35tr-kpi-1798190839944587747-2146041-jv#",
-      "title": "Trưởng phòng Kinh doanh Marketing LC upto 35tr + KPI",
-      "reason": "Đã ứng tuyển trước đó"
     },
     {
       "url": "https://www.vietnamworks.com/sales-manager-dich-vu-cong-nghiep-di-lam-sau-tet-1798101117754038868-2145602-jv#",
@@ -183,13 +118,8 @@
       "reason": "MODAL_ERROR"
     },
     {
-      "url": "https://www.vietnamworks.com/mechanical-design-engineer-tooling-fixture-global-team-1795676659772603703-2135304-jv#",
-      "title": "Mechanical Design Engineer - Tooling/fixture (Global Team)",
-      "reason": "Redirected"
-    },
-    {
-      "url": "https://www.vietnamworks.com/2-ky-su-thiet-ke-mach-dien-dieu-khien-thiet-bi-phong-thiet-ke-he-thong-2-1795771164254475269-2135935-jv#",
-      "title": "설비 전장 회로 설계 엔지니어 (시스템설계2팀) - Kỹ sư Thiết kế Mạch điện Điều khiển Thiết bị (Phòng Thiết kế Hệ thống 2)",
+      "url": "https://www.vietnamworks.com/global-manufacturing-future-leader-logistics-director-2136039-jv#",
+      "title": "Mới [Global Manufacturing] Future Leader - Logistics Director",
       "reason": "Redirected"
     }
   ]
