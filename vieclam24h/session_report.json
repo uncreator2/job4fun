@@ -1,44 +1,36 @@
 {
   "platform": "Vieclam24h",
-  "timestamp": "2026-12-28T23:34:20.415814",
-  "todo_count": 4,
-  "applied_count": 4,
+  "timestamp": "2026-12-29T21:00:54.622024",
+  "todo_count": 2,
+  "applied_count": 2,
   "applied_jobs": [
     {
-      "title": "Giám Đốc Trung Tâm",
+      "title": "Trưởng Phòng Kinh Doanh - Đi Làm Ngay - Lương 20Tr| Làm Việc Từ Thứ Hai Đến Thứ Sáu Hàng Tuần",
       "company": "Công Ty TNHH Việt Nam Oscar Travel",
-      "url": "https://vieclam24h.vn/giao-duc-dao-tao/giam-doc-trung-tam-c32p210000160id201029813.html",
+      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/truong-phong-kinh-doanh-di-lam-ngay-luong-20tr-lam-viec-tu-thu-hai-den-thu-sau-hang-tuan-c13p210000160id201031060.html",
       "status": "APPLIED_SUCCESS",
-      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201029813.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201031060.png"
     },
     {
-      "title": "Quản Lý Kinh Doanh Khu Vực (Miền Trung, Hà Nội, Đồng Nai, Bình Dương, Cần Thơ)",
+      "title": "Trưởng Phòng Kinh Doanh Dự Án - Lương Cứng 15 - 20Tr",
       "company": "Công Ty TNHH Việt Nam Oscar Travel",
-      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/quan-ly-kinh-doanh-khu-vuc-mien-trung-ha-noi-dong-nai-binh-duong-can-tho-c13p210000160id201028980.html",
-      "status": "APPLIED_SUCCESS",
-      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201028980.png"
-    },
-    {
-      "title": "Quản Lý Kinh Doanh",
-      "company": "Công Ty Cổ Phần Tập Đoàn Everland",
-      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/quan-ly-kinh-doanh-c13p210000160id201029149.html",
-      "status": "APPLIED_SUCCESS",
-      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201029149.png"
-    },
-    {
-      "title": "Corporate Sales / Sales B2B - Apple Business (Thị Trường Education / Fdi / Smb)",
-      "company": "Công Ty TNHH Thương Mại Kata Việt Nam",
-      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/corporate-sales-sales-b2b-apple-business-thi-truong-education-fdi-smb-c13p210000160id201026521.html",
-      "status": "APPLIED_SUCCESS",
-      "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201026521.png"
+      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/truong-phong-kinh-doanh-du-an-luong-cung-15-20tr-c13p210000160id200865555.html",
+      "status": "ALREADY_APPLIED",
+      "proof": ""
     }
   ],
   "skipped_counts": {
-    "already_applied": 0,
+    "already_applied": 1,
     "expired": 0,
     "cf_blocked": 0,
     "daily_limit": 0,
     "errors": 0
   },
-  "skipped_details": []
+  "skipped_details": [
+    {
+      "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/truong-phong-kinh-doanh-du-an-luong-cung-15-20tr-c13p210000160id200865555.html",
+      "title": "Trưởng Phòng Kinh Doanh Dự Án - Lương Cứng 15 - 20Tr",
+      "reason": "Đã ứng tuyển trước đó"
+    }
+  ]
 }

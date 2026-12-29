@@ -6226,5 +6226,41 @@
     "status": "APPLIED_SUCCESS",
     "applied_at": "2026-12-28T23:35:26.199314",
     "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201026521.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/quan-7-sales-business-development-manager-b2b-upto-40m-oem-odm-my-pham-c13p210000187id201028935.html",
+    "id": "201028935",
+    "title": "[Quận 7] Sales & Business Development Manager (B2B) - Upto 40M - Oem / Odm Mỹ Phẩm",
+    "applied_at": "portal_sync",
+    "status": "APPLIED_PORTAL"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/sales-trainer-c13p210000187id201030096.html",
+    "id": "201030096",
+    "title": "Sales Trainer",
+    "applied_at": "portal_sync",
+    "status": "APPLIED_PORTAL"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/truong-phong-kinh-doanh-di-lam-ngay-luong-20tr-lam-viec-tu-thu-hai-den-thu-sau-hang-tuan-c13p210000160id201031060.html",
+    "id": "201031060",
+    "title": "Trưởng Phòng Kinh Doanh - Đi Làm Ngay - Lương 20Tr| Làm Việc Từ Thứ Hai Đến Thứ Sáu Hàng Tuần",
+    "company": "Công Ty TNHH Việt Nam Oscar Travel",
+    "salary": "30 - 60 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2026-12-29T21:01:07.386035",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201031060.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/truong-phong-kinh-doanh-du-an-luong-cung-15-20tr-c13p210000160id200865555.html",
+    "id": "200865555",
+    "title": "Trưởng Phòng Kinh Doanh Dự Án - Lương Cứng 15 - 20Tr",
+    "company": "Công Ty TNHH Việt Nam Oscar Travel",
+    "salary": "30 - 60 triệu",
+    "location": "Hà Nội",
+    "status": "ALREADY_APPLIED",
+    "applied_at": "2026-12-29T21:01:14.722361",
+    "proof": null
   }
 ]
