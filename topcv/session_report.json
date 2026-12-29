@@ -1,21 +1,31 @@
 {
   "platform": "TopCV",
-  "timestamp": "2026-12-29T08:34:42.226189",
+  "timestamp": "2026-12-29T17:44:08.675481",
   "todo_count": 120,
   "applied_count": 0,
   "applied_jobs": [],
   "skipped_counts": {
     "already_applied": 0,
     "expired": 0,
-    "cf_blocked": 0,
-    "daily_limit": 1,
+    "cf_blocked": 3,
+    "daily_limit": 0,
     "errors": 0
   },
   "skipped_details": [
     {
-      "url": "https://www.topcv.vn/viec-lam/nhan-vien-quan-ly-khu-vuc/2387742.html",
-      "title": "Nhân Viên Quản Lý Khu Vực",
-      "reason": "Chạm giới hạn tài khoản trong ngày"
+      "url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-du-lich/2387934.html",
+      "title": "Sorry, you have been blocked",
+      "reason": "Bị Cloudflare WAF chặn"
+    },
+    {
+      "url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-telesale-mang-duoc-pham/2372179.html",
+      "title": "Sorry, you have been blocked",
+      "reason": "Bị Cloudflare WAF chặn"
+    },
+    {
+      "url": "https://www.topcv.vn/viec-lam/truong-phong-kinh-doanh-telesale-mang-duoc-thu-nhap-tu-20-30-trieu-di-lam-ngay-tai-hoang-mai-tu-liem-ha-noi-moi-truong-on-dinh-thuong-hoa-hong-cao-phuc-loi-them-ho-tro-nhan-vien-co-con-nho-1-2tr-th/2192463.html",
+      "title": "Sorry, you have been blocked",
+      "reason": "Bị Cloudflare WAF chặn"
     }
   ]
 }
