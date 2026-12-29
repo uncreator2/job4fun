@@ -1,7 +1,7 @@
 {
   "platform": "VietnamWorks",
-  "timestamp": "2026-12-29T17:36:10.406113",
-  "todo_count": 38,
+  "timestamp": "2026-12-29T21:04:53.589172",
+  "todo_count": 39,
   "applied_count": 0,
   "applied_jobs": [],
   "skipped_counts": {
@@ -9,9 +9,14 @@
     "expired": 0,
     "cf_blocked": 0,
     "daily_limit": 0,
-    "errors": 38
+    "errors": 39
   },
   "skipped_details": [
+    {
+      "url": "https://www.vietnamworks.com/assistant-sales-manager-b2b-female-2145911-jv#",
+      "title": "Assistant Sales Manager B2B (Female)",
+      "reason": "MODAL_ERROR"
+    },
     {
       "url": "https://www.vietnamworks.com/senior-full-stack-developer-loan-andamp-finance-systems-or-based-in-laos-2146783-jv#",
       "title": "Mới Senior Full-Stack Developer Loan & Finance Systems | Based in Laos",
