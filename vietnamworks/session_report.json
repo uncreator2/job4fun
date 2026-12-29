@@ -1,21 +1,71 @@
 {
   "platform": "VietnamWorks",
-  "timestamp": "2026-12-28T23:39:02.280141",
-  "todo_count": 60,
-  "applied_count": 0,
-  "applied_jobs": [],
+  "timestamp": "2026-12-29T08:26:31.242210",
+  "todo_count": 66,
+  "applied_count": 2,
+  "applied_jobs": [
+    {
+      "title": "Mới [HANOI/ BACNINH] LOGISTICS SALES MANAGER - FOCUS OCEAN FREIGHT",
+      "company": "Công Ty TNHH Samsung SDS Vietnam",
+      "url": "https://www.vietnamworks.com/hanoi-bacninh-logistics-sales-manager-focus-ocean-freight-1795144156722119512-2133400-jv#",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798532911.png"
+    },
+    {
+      "title": "Mới Data Center Facility Sales Manager",
+      "company": "Công Ty TNHH Công Nghệ Huawei Việt Nam",
+      "url": "https://www.vietnamworks.com/data-center-facility-sales-manager-1798098868605300032-2145594-jv#",
+      "status": "SUBMITTED",
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798532983.png"
+    }
+  ],
   "skipped_counts": {
-    "already_applied": 0,
+    "already_applied": 1,
     "expired": 1,
     "cf_blocked": 0,
     "daily_limit": 0,
-    "errors": 24
+    "errors": 30
   },
   "skipped_details": [
     {
+      "url": "https://www.vietnamworks.com/fresher-qa-engineer-2072-2146642-jv#",
+      "title": "Fresher QA Engineer",
+      "reason": "MODAL_ERROR"
+    },
+    {
+      "url": "https://www.vietnamworks.com/lead-infrastructure-amp-cloud-engineer-based-in-laos-2146720-jv#",
+      "title": "Lead Infrastructure & Cloud Engineer | Based in Laos",
+      "reason": "MODAL_ERROR"
+    },
+    {
+      "url": "https://www.vietnamworks.com/lead-infrastructure-amp-cloud-engineer-based-in-laos-1-2146724-jv#",
+      "title": "Lead Infrastructure & Cloud Engineer | Based in Laos",
+      "reason": "MODAL_ERROR"
+    },
+    {
+      "url": "https://www.vietnamworks.com/motor-technical-sales-engineer-1795164411404416775-2133745-jv#",
+      "title": "Mới Motor Technical Sales Engineer",
+      "reason": "MODAL_ERROR"
+    },
+    {
+      "url": "https://www.vietnamworks.com/materials-sourcing-manager-fabrics-trims-based-in-siem-reap-cambodia-quan-ly-nguon-cung-nguyen-phu-lieu-work-in-siem-reap-cambodia-2146883-jv#",
+      "title": "Mới Materials & Sourcing Manager (Fabrics & Trims) based in Siem Reap Cambodia - Quản Lý Nguồn Cung Nguyên Phụ Liệu Work In Siem Reap, Cambodia",
+      "reason": "MODAL_ERROR"
+    },
+    {
+      "url": "https://www.vietnamworks.com/truong-nhom-kinh-doanh-xuat-khau-or-sales-leader-thu-nhap-up-to-40-50-trieuthang-nghi-t7cn-2139761-jv#",
+      "title": "Trưởng nhóm kinh doanh xuất khẩu | Sales Leader (Thu nhập up to 40-50 triệu/tháng, Nghỉ T7,CN)",
+      "reason": "MODAL_ERROR"
+    },
+    {
+      "url": "https://www.vietnamworks.com/senior-regional-sales-manager-industry-logistics-supply-chain-transportation-2137424-jv#",
+      "title": "Senior Regional Sales Manager - Industry Logistics, Supply Chain, Transportation",
+      "reason": "MODAL_ERROR"
+    },
+    {
       "url": "https://www.vietnamworks.com/national-sales-manager-technical-manager-poultry-business-2146702-jv#",
       "title": "Mới National Sales Manager/Technical Manager - Poultry Business",
-      "reason": "MODAL_ERROR"
+      "reason": "Đã ứng tuyển trước đó"
     },
     {
       "url": "https://www.vietnamworks.com/business-development-manager-japanese-company-2145063-jv#",
@@ -35,11 +85,6 @@
     {
       "url": "https://www.vietnamworks.com/quan-ly-phong-kinh-doanh-sales-1798431022181430504-2146315-jv#",
       "title": "Mới Quản lý Phòng Kinh doanh (Sales)",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/hanoi-bacninh-logistics-sales-manager-focus-ocean-freight-1795144156722119512-2133400-jv#",
-      "title": "Mới [HANOI/ BACNINH] LOGISTICS SALES MANAGER - FOCUS OCEAN FREIGHT",
       "reason": "MODAL_ERROR"
     },
     {
@@ -70,11 +115,6 @@
     {
       "url": "https://www.vietnamworks.com/senior-horeca-sales-executive-1794295802794136298-2129689-jv#",
       "title": "Mới Senior HORECA Sales Executive",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/data-center-facility-sales-manager-1798098868605300032-2145594-jv#",
-      "title": "Mới Data Center Facility Sales Manager",
       "reason": "MODAL_ERROR"
     },
     {
@@ -133,8 +173,18 @@
       "reason": "MODAL_ERROR"
     },
     {
-      "url": "https://www.vietnamworks.com/giam-doc-cao-cap-danh-gia-va-quan-ly-tsbd-2135648-jv#",
-      "title": "Giám Đốc Cao Cấp Đánh Giá Và Quản Lý TSBĐ",
+      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-sales-manager-2133138-jv#",
+      "title": "Trưởng Phòng Kinh Doanh (Sales Manager)",
+      "reason": "MODAL_ERROR"
+    },
+    {
+      "url": "https://www.vietnamworks.com/giam-doc-cao-cap-danh-gia-va-quan-ly-tsbd-1796035003216509063-2136871-jv#",
+      "title": "Mới Giám Đốc Cao Cấp Đánh Giá Và Quản Lý TSBĐ",
+      "reason": "MODAL_ERROR"
+    },
+    {
+      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-1795667301723845854-2135197-jv#",
+      "title": "Trưởng Phòng Kinh Doanh",
       "reason": "Redirected"
     }
   ]
