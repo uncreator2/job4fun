@@ -1,31 +1,21 @@
 {
   "platform": "TopCV",
-  "timestamp": "2026-12-28T23:45:04.697582",
+  "timestamp": "2026-12-29T08:34:42.226189",
   "todo_count": 120,
   "applied_count": 0,
   "applied_jobs": [],
   "skipped_counts": {
     "already_applied": 0,
     "expired": 0,
-    "cf_blocked": 3,
-    "daily_limit": 0,
+    "cf_blocked": 0,
+    "daily_limit": 1,
     "errors": 0
   },
   "skipped_details": [
     {
-      "url": "https://www.topcv.vn/viec-lam/giam-doc-dieu-hanh/2387472.html",
-      "title": "Sorry, you have been blocked",
-      "reason": "Bị Cloudflare WAF chặn"
-    },
-    {
-      "url": "https://www.topcv.vn/brand/duonganhvietnam/tuyen-dung/truong-phong-kinh-doanh-j2386700.html",
-      "title": "Sorry, you have been blocked",
-      "reason": "Bị Cloudflare WAF chặn"
-    },
-    {
-      "url": "https://www.topcv.vn/viec-lam/giam-doc-thuong-mai/2387355.html",
-      "title": "Sorry, you have been blocked",
-      "reason": "Bị Cloudflare WAF chặn"
+      "url": "https://www.topcv.vn/viec-lam/nhan-vien-quan-ly-khu-vuc/2387742.html",
+      "title": "Nhân Viên Quản Lý Khu Vực",
+      "reason": "Chạm giới hạn tài khoản trong ngày"
     }
   ]
 }
