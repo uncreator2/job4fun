@@ -11504,5 +11504,45 @@
     "applied_at": "2026-12-30T10:27:56.381304",
     "status": "SUBMITTED",
     "proof": "/Users/macos/Downloads/github cronjobs repos/jobs/vietnamworks/apply_proof_vnw_1798601265.png"
+  },
+  {
+    "id": "",
+    "title": "Mới Quản Lý Kinh Doanh Kênh Khách Đoàn Trường Học, Cơ Quan, Đoàn Thể",
+    "company": "Công ty Cổ phần Gia Phát Hòa Lạc",
+    "salary": "",
+    "url": "https://www.vietnamworks.com/quan-ly-kinh-doanh-kenh-khach-doan-truong-hoc-co-quan-doan-the-2147275-jv#",
+    "applied_at": "2026-12-30T08:18:36.882078",
+    "status": "SUBMITTED",
+    "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798618696.png"
+  },
+  {
+    "id": "",
+    "title": "Trưởng phòng Giải pháp thanh toán - Khối Ngân hàng bán lẻ",
+    "company": "Ngân Hàng TMCP Sài Gòn – Hà Nội (SHB)",
+    "salary": "Thương lượng",
+    "url": "https://www.vietnamworks.com/truong-phong-giai-phap-thanh-toan-khoi-ngan-hang-ban-le-1793690769164881656-2127215-jv#",
+    "applied_at": "2026-12-30T08:20:04.179514",
+    "status": "SUBMITTED",
+    "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798618781.png"
+  },
+  {
+    "id": "",
+    "title": "Giám Đốc Kinh Doanh_Mảng Nội Thất",
+    "company": "",
+    "salary": "",
+    "url": "https://www.vietnamworks.com/giam-doc-kinh-doanh-mang-noi-that-1796176972875195987-2137509-jv#",
+    "applied_at": "2026-12-30T08:20:27.549157",
+    "status": "SUBMITTED",
+    "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798618806.png"
+  },
+  {
+    "id": "",
+    "title": "Fresher QA Engineer",
+    "company": "Công Ty Cổ Phần Navous",
+    "salary": "$ 700-1,000 /tháng",
+    "url": "https://www.vietnamworks.com/fresher-qa-engineer-2072-2146642-jv#",
+    "applied_at": "2026-12-30T08:21:26.417242",
+    "status": "EXPIRED_OR_CLOSED",
+    "reason": "Redirected"
   }
 ]

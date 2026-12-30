@@ -1,51 +1,83 @@
 {
   "platform": "VietnamWorks",
-  "timestamp": "2026-12-30T10:26:52.862042",
+  "timestamp": "2026-12-30T08:18:08.260303",
   "todo_count": 90,
-  "applied_count": 5,
+  "applied_count": 3,
   "applied_jobs": [
     {
-      "title": "[Global Manufacturing] Future Leader - Quality Director",
-      "company": "VINFAST TRADING AND PRODUCTION JSC",
-      "url": "https://www.vietnamworks.com/global-manufacturing-future-leader-quality-director-1797491829659826213-2143532-jv#",
+      "title": "Mới Quản Lý Kinh Doanh Kênh Khách Đoàn Trường Học, Cơ Quan, Đoàn Thể",
+      "company": "Công ty Cổ phần Gia Phát Hòa Lạc",
+      "url": "https://www.vietnamworks.com/quan-ly-kinh-doanh-kenh-khach-doan-truong-hoc-co-quan-doan-the-2147275-jv#",
       "status": "SUBMITTED",
-      "proof": "/Users/macos/Downloads/github cronjobs repos/jobs/vietnamworks/apply_proof_vnw_1798601212.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798618696.png"
     },
     {
-      "title": "Mới Giám Đốc Trung Tâm Phát Triển Kinh Doanh KHDN SME",
+      "title": "Trưởng phòng Giải pháp thanh toán - Khối Ngân hàng bán lẻ",
       "company": "Ngân Hàng TMCP Sài Gòn – Hà Nội (SHB)",
-      "url": "https://www.vietnamworks.com/giam-doc-trung-tam-phat-trien-kinh-doanh-khdn-sme-2147288-jv#",
+      "url": "https://www.vietnamworks.com/truong-phong-giai-phap-thanh-toan-khoi-ngan-hang-ban-le-1793690769164881656-2127215-jv#",
       "status": "SUBMITTED",
-      "proof": "/Users/macos/Downloads/github cronjobs repos/jobs/vietnamworks/apply_proof_vnw_1798601226.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798618781.png"
     },
     {
-      "title": "Mới [HN/HCM] Giám Đốc Khu Vực Kinh Doanh (Thu Nhập Từ 50 - 200M)",
-      "company": "Công Ty Cổ Phần Quản lý Tài sản EMIR",
-      "url": "https://www.vietnamworks.com/hn-hcm-giam-doc-khu-vuc-kinh-doanh-thu-nhap-tu-50-200m-2147223-jv#",
+      "title": "Giám Đốc Kinh Doanh_Mảng Nội Thất",
+      "company": "",
+      "url": "https://www.vietnamworks.com/giam-doc-kinh-doanh-mang-noi-that-1796176972875195987-2137509-jv#",
       "status": "SUBMITTED",
-      "proof": "/Users/macos/Downloads/github cronjobs repos/jobs/vietnamworks/apply_proof_vnw_1798601239.png"
-    },
-    {
-      "title": "Assistant Sales Manager B2B (Female)",
-      "company": "Q Industries & Trade JSC",
-      "url": "https://www.vietnamworks.com/assistant-sales-manager-b2b-female-2145911-jv#",
-      "status": "SUBMITTED",
-      "proof": "/Users/macos/Downloads/github cronjobs repos/jobs/vietnamworks/apply_proof_vnw_1798601252.png"
-    },
-    {
-      "title": "Mới Senior Full-Stack Developer Loan & Finance Systems | Based in Laos",
-      "company": "Navigos Search's Client",
-      "url": "https://www.vietnamworks.com/senior-full-stack-developer-loan-andamp-finance-systems-or-based-in-laos-2146783-jv#",
-      "status": "SUBMITTED",
-      "proof": "/Users/macos/Downloads/github cronjobs repos/jobs/vietnamworks/apply_proof_vnw_1798601265.png"
+      "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798618806.png"
     }
   ],
   "skipped_counts": {
     "already_applied": 0,
-    "expired": 0,
+    "expired": 1,
     "cf_blocked": 0,
     "daily_limit": 0,
-    "errors": 0
+    "errors": 8
   },
-  "skipped_details": []
+  "skipped_details": [
+    {
+      "url": "https://www.vietnamworks.com/truong-phong-quan-tri-kinh-doanh-2147348-jv#",
+      "title": "Mới Trưởng Phòng Quản trị Kinh Doanh",
+      "reason": "MODAL_ERROR"
+    },
+    {
+      "url": "https://www.vietnamworks.com/sales-and-operation-manager-logistics-2146364-jv#",
+      "title": "Sales & Operation Manager (Logistics)",
+      "reason": "SUBMIT_UNVERIFIED"
+    },
+    {
+      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-logistics-hang-khong-quoc-te-ung-vien-co-the-di-lam-sau-tet-2147142-jv#",
+      "title": "Mới Trưởng Phòng Kinh Doanh Logistics Hàng Không Quốc Tế (Ứng viên có thể đi làm sau Tết)",
+      "reason": "MODAL_ERROR"
+    },
+    {
+      "url": "https://www.vietnamworks.com/account-manager-business-development-giai-phap-cloud-ai-bfsi-fdi-2-2141976-jv#",
+      "title": "Account Manager / Business Development Giải Pháp Cloud/Ai (Bfsi, FDI)",
+      "reason": "SUBMIT_UNVERIFIED"
+    },
+    {
+      "url": "https://www.vietnamworks.com/executive-assistant-mb-representative-office-in-singapore-chuyen-vien-van-phong-dai-dien-mb-tai-singapore-2026td456730-1795749077258854601-2135736-jv#",
+      "title": "Mới Executive Assistant MB Representative Office in Singapore - Chuyên viên Văn phòng đại diện MB tại Singapore (2026TD456730)",
+      "reason": "MODAL_ERROR"
+    },
+    {
+      "url": "https://www.vietnamworks.com/chief-representaive-officer-mb-representative-office-in-china-truong-van-phong-dai-dien-mb-tai-quang-chau-trung-quoc-2026td456735-1795748948315196289-2135731-jv#",
+      "title": "Mới Chief Representaive Officer MB Representative Office in China - Trưởng Văn phòng đại diện MB tại Quảng Châu (Trung Quốc) (2026TD456735)",
+      "reason": "MODAL_ERROR"
+    },
+    {
+      "url": "https://www.vietnamworks.com/chief-representative-officer-mb-representative-office-in-taiwan-truong-van-phong-dai-dien-mb-tai-dai-loan-2026td456733-1795749015727092500-2135733-jv#",
+      "title": "Mới Chief Representative Officer MB Representative Office in Taiwan - Trưởng Văn phòng đại diện MB tại Đài Loan (2026TD456733)",
+      "reason": "MODAL_ERROR"
+    },
+    {
+      "url": "https://www.vietnamworks.com/ky-su-ky-thuat-san-xuat-2147066-jv#",
+      "title": "Mới Kỹ Sư Kỹ Thuật Sản Xuất (生產技術工程師)",
+      "reason": "SUBMIT_UNVERIFIED"
+    },
+    {
+      "url": "https://www.vietnamworks.com/fresher-qa-engineer-2072-2146642-jv#",
+      "title": "Fresher QA Engineer",
+      "reason": "Redirected"
+    }
+  ]
 }
