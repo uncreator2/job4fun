@@ -1,22 +1,247 @@
 {
   "platform": "CareerViet",
-  "timestamp": "2026-12-30T10:35:07.969406",
-  "todo_count": 2,
-  "applied_count": 1,
+  "timestamp": "2026-12-30T07:55:23.913839",
+  "todo_count": 60,
+  "applied_count": 30,
   "applied_jobs": [
     {
-      "title": "Giám sát kinh doanh khu vực",
-      "company": "CÔNG TY CỔ PHẦN ULTD THỊNH PHÁT",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-sat-kinh-doanh-khu-vuc.35C91C29.html",
-      "status": "DRY_RUN_OK"
+      "title": "Giám đốc Sell out",
+      "company": "Tập Đoàn Karofi Holding",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-sell-out.35C91A58.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "Trưởng Nhóm Kinh Doanh Chuyển Phát Nhanh Quốc Tế",
+      "company": "Công Ty Cổ Phần Hai Bốn Bảy",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-nhom-kinh-doanh-chuyen-phat-nhanh-quoc-te.35C9174C.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "Giám đốc Trung tâm kinh doanh trực tiếp",
+      "company": "Ngân Hàng TMCP Quốc Tế Việt Nam",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-trung-tam-kinh-doanh-truc-tiep.35C91625.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "Giám đốc Kinh doanh B2B",
+      "company": "Công Ty TNHH NDC",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-kinh-doanh-b2b.35C91658.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "Giám đốc khách sạn 2-3 sao",
+      "company": "Công Ty Cổ Phần A25 Hotel",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-khach-san-2-3-sao.35C8FA4C.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "Trợ lý Giám đốc khối Kinh doanh",
+      "company": "Công ty Cổ phần thực phẩm và đồ uống Barett",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/tro-ly-giam-doc-khoi-kinh-doanh.35C91258.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "Giám đốc quản trị am hiểu và CVP phân khúc Affluent - RB - MSB - 1O352",
+      "company": "Ngân hàng Thương mại Cổ phần Hàng Hải Việt Nam (MSB)",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-quan-tri-am-hieu-va-cvp-phan-khuc-affluent-rb-msb-1o352.35C912AB.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "Quản lý kinh doanh vùng kênh GT",
+      "company": "Công ty cổ phần Nu Việt Nam",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/quan-ly-kinh-doanh-vung-kenh-gt.35C912D0.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "Trưởng Phòng Cung Ứng - Phát triển đối tác vận tải",
+      "company": "Công ty TNHH A Sóc",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-cung-ung-phat-trien-doi-tac-van-tai.35C8CB79.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "Giám Đốc Tài Chính Kế Toán (Nghệ An)",
+      "company": "CÔNG TY CỔ PHẦN NGUYÊN LIỆU Á CHÂU AIG",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-tai-chinh-ke-toan-nghe-an.35C90E90.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "Trưởng Nhóm Kinh Doanh - Ngành Hàng Smarthome",
+      "company": "CÔNG TY CỔ PHẦN KỸ THUẬT VÀ XÂY DỰNG MECO VIỆT NAM",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-nhom-kinh-doanh-nganh-hang-smarthome.35C90F5E.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "Trưởng Phòng Phát Triển Kinh Doanh Offline",
+      "company": "CÔNG TY TNHH ĐỒ DÙNG THỂ THAO DO-WIN VIETNAM",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-phat-trien-kinh-doanh-offline.35C90F6D.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "Trưởng Phòng Kinh Doanh (Ưu tiên Nữ)",
+      "company": "CÔNG TY TNHH HARICO GLOBAL",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-uu-tien-nu.35C90DF7.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "Sales Manager, Wood Finishes",
+      "company": "AkzoNobel Vietnam",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/sales-manager-wood-finishes.35C90E33.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "Quản lý Kinh doanh và Phát triển thị trường (Sales Business Development Manager)",
+      "company": "Công ty Cổ phần Vietsol",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/quan-ly-kinh-doanh-va-phat-trien-thi-truong-sales-business-development-manager.35C90DD6.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "Trưởng phòng Kinh doanh bán lẻ",
+      "company": "Công ty TNHH PHD",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-ban-le.35C90E09.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "GIÁM ĐỐC KINH DOANH TOÀN QUỐC",
+      "company": "CÔNG TY TNHH PHỒN THỊNH - TAE GWANG",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-kinh-doanh-toan-quoc.35C90D3D.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "Trưởng phòng kinh doanh & mua hàng",
+      "company": "Công Ty Cổ Phần T - Martstores",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-mua-hang.35C90C6D.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "Quản lý vùng hệ thống siêu thị",
+      "company": "Bảo mật",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/quan-ly-vung-he-thong-sieu-thi.35C90C72.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "HN_TRƯỞNG PHÒNG KINH DOANH (Cạnh Tranh Thu Nhập)",
+      "company": "THỜI TRANG LINING_CÔNG TY TNHH QUỐC TẾ HẢI LONG",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/hn_truong-phong-kinh-doanh-canh-tranh-thu-nhap.35C90A06.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "Giám đốc Phòng giao dịch",
+      "company": "Ngân Hàng TMCP Sài Gòn - Hà Nội ( SHB )",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-phong-giao-dich.35C90842.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "Trưởng Ban Sales OTA",
+      "company": "Công Ty Cổ Phần A25 Hotel",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-ban-sales-ota.35C9081B.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "International Sales Director - Giám đốc Kinh doanh Quốc tế",
+      "company": "Tập Đoàn Karofi Holding",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/international-sales-director-giam-doc-kinh-doanh-quoc-te.35C90823.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "Quản Lý / Giám Sát Kinh Doanh Kênh Siêu Thị",
+      "company": "CÔNG TY TNHH MỘT THÀNH VIÊN XUẤT NHẬP KHẨU THƯƠNG MẠI DỊCH VỤ HÙNG THỦY",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/quan-ly-giam-sat-kinh-doanh-kenh-sieu-thi.35C90781.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "[ Hà Nội] Quản lý vùng Generic ( Kênh BV Tư nhân)",
+      "company": "Công ty Cổ phần Dược Hậu Giang",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/ha-noi-quan-ly-vung-generic-kenh-bv-tu-nhan.35C90701.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "Trưởng Phòng Kinh Doanh Bán Buôn",
+      "company": "Công ty cổ phần Nu Việt Nam",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-ban-buon.35C9066D.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "Trưởng Phòng Kinh Doanh",
+      "company": "CÔNG TY CỔ PHẦN THÔNG GIÓ CÔNG NGHIỆP BREEZE",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh.35C8F941.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "Trưởng phòng kinh doanh",
+      "company": "CÔNG TY CỔ PHẦN HỌC VIỆN MINH TRÍ THÀNH",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh.35C902B2.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "Trợ lí Tổng giám đốc tài chính",
+      "company": "Hoàng Cương Group - Hệ Thống Bếp Hoàng Cương",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/tro-li-tong-giam-doc-tai-chinh.35C8F5DB.html",
+      "status": "APPLIED_OK"
+    },
+    {
+      "title": "Trợ lý Tổng Giám Đốc (Mảng Kinh Doanh)",
+      "company": "Công ty TNHH Thiên Thủy Mộc",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/tro-ly-tong-giam-doc-mang-kinh-doanh.35C90280.html",
+      "status": "APPLIED_OK"
     }
   ],
   "skipped_counts": {
-    "already_applied": 0,
-    "expired": 0,
+    "already_applied": 1,
+    "expired": 2,
     "cf_blocked": 0,
     "daily_limit": 0,
-    "errors": 0
+    "errors": 7
   },
-  "skipped_details": []
+  "skipped_details": [
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-sat-kinh-doanh-khu-vuc.35C91C29.html",
+      "title": "Giám sát kinh doanh khu vực",
+      "reason": "FAILED"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-tai-chinh-cfo.35C904E1.html",
+      "title": "Giám Đốc Tài Chính (CFO)",
+      "reason": "FAILED"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-kinh-doanh-so-ca-nhan-doanh-nghiep-khoi-ngan-hang-so-va-du-lieu.35C91183.html",
+      "title": "Giám đốc Kinh doanh số (cá nhân/doanh nghiệp) - Khối Ngân hàng số và Dữ liệu",
+      "reason": "FAILED"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/territory-sales-assistant-manager.35C9110D.html",
+      "title": "Territory Sales Assistant Manager",
+      "reason": "FAILED"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/doi-truong-kam-key-account-manager.35C90EAD.html",
+      "title": "ĐỘI TRƯỞNG KAM - KEY ACCOUNT MANAGER",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh.35C90DF7.html",
+      "title": "Trưởng Phòng Kinh Doanh",
+      "reason": "Đã ứng tuyển trước đó"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-thi-truong.35C90D42.html",
+      "title": "Trưởng Phòng Kinh Doanh – Thị Trường",
+      "reason": "FAILED"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/head-of-e-commerce.35C90964.html",
+      "title": "HEAD OF E-COMMERCE",
+      "reason": "FAILED"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-sat-ban-le-retail-supervisor-philippines-market.35C8FD32.html",
+      "title": "Giám sát Bán lẻ (Retail Supervisor - Philippines Market)",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/sale-manager.35C904C4.html",
+      "title": "SALE MANAGER",
+      "reason": "FAILED"
+    }
+  ]
 }
