@@ -96,9 +96,22 @@ def format_cookies_for_playwright(raw_cookies):
             "path": c.get("path", "/"),
         }
         if "secure" in c:
-            cookie["secure"] = c["secure"]
+            cookie["secure"] = bool(c["secure"])
         if "httpOnly" in c:
-            cookie["httpOnly"] = c["httpOnly"]
+            cookie["httpOnly"] = bool(c["httpOnly"])
+        exp = c.get("expires") or c.get("expirationDate")
+        if exp:
+            try:
+                cookie["expires"] = float(exp)
+            except Exception:
+                pass
+        ss_raw = str(c.get("sameSite", "")).lower()
+        if ss_raw == "strict":
+            cookie["sameSite"] = "Strict"
+        elif ss_raw == "lax":
+            cookie["sameSite"] = "Lax"
+        elif ss_raw in ("none", "no_restriction"):
+            cookie["sameSite"] = "None"
         cookies.append(cookie)
     return cookies
 
@@ -120,17 +133,34 @@ def _load_cv_credentials():
         return lines[0], lines[1]
     return "", ""
 
-def verify_and_ensure_login(page, context):
-    print("🔍 Đang kiểm tra trạng thái đăng nhập CareerViet...")
+def _is_cv_header_authenticated(page, timeout_ms=8000):
     try:
-        safe_goto(page, "https://careerviet.vn/vi/jobseekers/mykiemviec/jobapplied", wait_until="domcontentloaded", timeout=35000)
-        time.sleep(2.5)
-        header_txt = page.locator("header").inner_text() if page.locator("header").count() > 0 else ""
-        if "/login" not in page.url and "Đăng nhập" not in header_txt and "Việc làm đã nộp" in page.locator("body").inner_text():
-            print("✅ Đã xác thực đăng nhập CareerViet (Session active).")
-            return True
-    except Exception as e:
-        print(f"⚠️ Kiểm tra session CareerViet gặp lỗi: {e}")
+        page.wait_for_function(
+            """() => {
+                if (location.href.includes('/login')) return true;
+                const h = document.querySelector('header');
+                const ht = h ? h.innerText : '';
+                return ht.includes('Chào') || ht.includes('Đăng nhập');
+            }""",
+            timeout=timeout_ms
+        )
+    except Exception:
+        pass
+    header_txt = page.locator("header").inner_text() if page.locator("header").count() > 0 else ""
+    body_txt = page.locator("body").inner_text()
+    return ("/login" not in page.url) and ("Chào" in header_txt) and ("Đăng nhập" not in header_txt) and ("Việc làm đã nộp" in body_txt)
+
+def verify_and_ensure_login(page, context, force_relogin=False):
+    print("🔍 Đang kiểm tra trạng thái đăng nhập CareerViet...")
+    if not force_relogin:
+        try:
+            safe_goto(page, "https://careerviet.vn/vi/jobseekers/mykiemviec/jobapplied", wait_until="domcontentloaded", timeout=35000)
+            time.sleep(1.5)
+            if _is_cv_header_authenticated(page, timeout_ms=9000):
+                print("✅ Đã xác thực đăng nhập CareerViet (Session active).")
+                return True
+        except Exception as e:
+            print(f"⚠️ Kiểm tra session CareerViet gặp lỗi: {e}")
 
     email, password = _load_cv_credentials()
     if not email or not password:
@@ -164,9 +194,8 @@ def verify_and_ensure_login(page, context):
                 pass
 
         safe_goto(page, "https://careerviet.vn/vi/jobseekers/mykiemviec/jobapplied", wait_until="domcontentloaded", timeout=35000)
-        time.sleep(2.0)
-        header_txt = page.locator("header").inner_text() if page.locator("header").count() > 0 else ""
-        if "/login" not in page.url and "Đăng nhập" not in header_txt:
+        time.sleep(1.5)
+        if _is_cv_header_authenticated(page, timeout_ms=9000):
             try:
                 new_cookies = context.cookies()
                 with open(COOKIE_FILE, "w", encoding="utf-8") as f:
@@ -282,10 +311,33 @@ def apply_single_job(page, job, dry_run=False):
     apply_url = f"https://careerviet.vn/vi/jobseekers/jobs/apply?job_id={job_id}"
     try:
         safe_goto(page, apply_url, timeout=30000)
-        time.sleep(2.0)
+        time.sleep(1.5)
     except Exception as e:
         print(f"  ❌ Không thể mở trang nộp đơn {apply_url}: {e}")
         return "FAILED"
+
+    # Nếu CareerViet chuyển hướng khỏi /jobs/apply (ví dụ về trang tìm kiếm hoặc trang chủ) => tin đã đóng/hết hạn
+    if "jobs/apply" not in page.url:
+        if "/login" in page.url:
+            print("  🔒 Chuyển hướng sang /login (phiên đăng nhập chưa hợp lệ).")
+            return "AUTH_EXPIRED"
+        print(f"  ℹ️ Tin tuyển dụng đã đóng/hết hạn (chuyển hướng khỏi trang nộp đơn -> {page.url}).")
+        return "EXPIRED"
+
+    # Chờ Next.js hydrate trạng thái đăng nhập (tránh bắt nhầm khung SSR khi avatar/profile đang skeleton loading)
+    try:
+        page.wait_for_function(
+            """() => {
+                const fn = document.querySelector('#fullname_missing_apply');
+                if (fn && fn.value && fn.value.trim().length > 0 && (document.body.innerText.includes('CVProfile') || document.body.innerText.includes('Chọn hồ sơ'))) return true;
+                if (document.body.innerText.includes('Đăng nhập và chọn hồ sơ của bạn') && document.body.innerText.includes('Thử một mã mới')) return true;
+                return false;
+            }""",
+            timeout=10000
+        )
+        time.sleep(0.8)
+    except Exception:
+        pass
 
     # Bảo vệ: nếu form hiện giao diện khách chưa đăng nhập (có CAPTCHA / "Đăng nhập và chọn hồ sơ"), dừng ngay!
     body_txt = page.locator("body").inner_text()
@@ -295,27 +347,15 @@ def apply_single_job(page, job, dry_run=False):
         page.screenshot(path=err_shot)
         return "AUTH_EXPIRED"
 
-    # Nếu CareerViet chuyển hướng khỏi /jobs/apply (ví dụ về trang tìm kiếm hoặc trang chủ) => tin đã đóng/hết hạn
-    if "jobs/apply" not in page.url:
-        print(f"  ℹ️ Tin tuyển dụng đã đóng/hết hạn (chuyển hướng khỏi trang nộp đơn -> {page.url}).")
-        return "EXPIRED"
-
-    # Kiểm tra sự xuất hiện của nút Nộp đơn & đợi Next.js nạp xong hồ sơ + thông tin liên hệ
+    # Kiểm tra sự xuất hiện của nút Nộp đơn
     submit_btn = page.locator('button#btnsubmit, button[name="btnsubmit"]').first
     try:
         submit_btn.wait_for(state="visible", timeout=12000)
-        page.wait_for_function(
-            "() => { const fn = document.querySelector('#fullname_missing_apply'); return fn && fn.value && fn.value.trim().length > 0 && (document.body.innerText.includes('CVProfile') || document.body.innerText.includes('Chọn hồ sơ')); }",
-            timeout=10000
-        )
-        time.sleep(0.8)
     except Exception:
-        if submit_btn.count() == 0 or not submit_btn.is_visible():
-            print("  ℹ️ Không tìm thấy nút submit #btnsubmit (tin tuyển dụng có thể đã hết hạn/đóng).")
-            err_shot = os.path.join(ERRORS_DIR, f"err_no_submit_{job_id}.png")
-            page.screenshot(path=err_shot)
-            return "EXPIRED"
-        print("  ⚠️ Cảnh báo: Thông tin hồ sơ CareerViet nạp chậm, kiểm tra lại trước khi nộp...")
+        print("  ℹ️ Không tìm thấy nút submit #btnsubmit (tin tuyển dụng có thể đã hết hạn/đóng).")
+        err_shot = os.path.join(ERRORS_DIR, f"err_no_submit_{job_id}.png")
+        page.screenshot(path=err_shot)
+        return "EXPIRED"
 
     # Bước 3: Dry-run hoặc Nộp thật
     if dry_run:
@@ -538,6 +578,10 @@ def run_applier(max_applies=30, dry_run=False, use_cdp=False):
                 break
 
             status = apply_single_job(page, job, dry_run=dry_run)
+            if status == "AUTH_EXPIRED":
+                print("🔄 Phát hiện cookie CareerViet không đủ quyền ở /jobs/apply — thử đăng nhập lại bằng tài khoản...")
+                if verify_and_ensure_login(page, context, force_relogin=True):
+                    status = apply_single_job(page, job, dry_run=dry_run)
 
             if status in ["APPLIED_OK", "DRY_RUN_OK"]:
                 success_count += 1

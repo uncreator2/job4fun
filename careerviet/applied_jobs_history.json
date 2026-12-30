@@ -91,5 +91,27 @@
     "applied_at": "2026-12-29 10:33:12",
     "dry_run": false,
     "source": "careerviet"
+  },
+  {
+    "id": "35C91D62",
+    "title": "Senior Sales Manager",
+    "company": "CareerViet",
+    "salary": "Cạnh tranh",
+    "location": "Hà Nội",
+    "url": "https://careerviet.vn/vi/tim-viec-lam/senior-sales-manager.35C91D62.html",
+    "applied_at": "2026-12-30 10:33:25",
+    "dry_run": false,
+    "source": "careerviet"
+  },
+  {
+    "id": "35C91D10",
+    "title": "Trưởng phòng Kinh doanh Bia hơi",
+    "company": "CÔNG TY CP BIA & NGK HẠ LONG",
+    "salary": "Lương: 30 - 40 Triệu VND",
+    "location": "Hà Nội",
+    "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-bia-hoi.35C91D10.html",
+    "applied_at": "2026-12-30 10:33:48",
+    "dry_run": false,
+    "source": "careerviet"
   }
 ]

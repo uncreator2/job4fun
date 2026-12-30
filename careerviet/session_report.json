@@ -1,14 +1,14 @@
 {
   "platform": "CareerViet",
-  "timestamp": "2026-12-29T10:32:52.831851",
+  "timestamp": "2026-12-30T10:35:07.969406",
   "todo_count": 2,
   "applied_count": 1,
   "applied_jobs": [
     {
-      "title": "Trưởng phòng Kinh doanh",
-      "company": "Công Ty Cổ Phần Công Nghệ Mạng Viễn Thông C-LINK",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh.35C91A1C.html",
-      "status": "APPLIED_OK"
+      "title": "Giám sát kinh doanh khu vực",
+      "company": "CÔNG TY CỔ PHẦN ULTD THỊNH PHÁT",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-sat-kinh-doanh-khu-vuc.35C91C29.html",
+      "status": "DRY_RUN_OK"
     }
   ],
   "skipped_counts": {

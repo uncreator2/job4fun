@@ -1,15 +1,43 @@
 {
   "platform": "VietnamWorks",
-  "timestamp": "2026-12-29T10:35:21.945641",
+  "timestamp": "2026-12-30T10:26:52.862042",
   "todo_count": 90,
-  "applied_count": 1,
+  "applied_count": 5,
   "applied_jobs": [
     {
-      "title": "PR & Marketing and Business Development Specialist, Arts and Entertainment (Fully Remote)",
-      "company": "Original Spin",
-      "url": "https://www.vietnamworks.com/pr-marketing-and-business-development-specialist-arts-and-entertainment-fully-remote-1796161175362672349-2137495-jv#",
+      "title": "[Global Manufacturing] Future Leader - Quality Director",
+      "company": "VINFAST TRADING AND PRODUCTION JSC",
+      "url": "https://www.vietnamworks.com/global-manufacturing-future-leader-quality-director-1797491829659826213-2143532-jv#",
       "status": "SUBMITTED",
-      "proof": "/Users/macos/Downloads/github cronjobs repos/jobs/vietnamworks/apply_proof_vnw_1798515321.png"
+      "proof": "/Users/macos/Downloads/github cronjobs repos/jobs/vietnamworks/apply_proof_vnw_1798601212.png"
+    },
+    {
+      "title": "Mới Giám Đốc Trung Tâm Phát Triển Kinh Doanh KHDN SME",
+      "company": "Ngân Hàng TMCP Sài Gòn – Hà Nội (SHB)",
+      "url": "https://www.vietnamworks.com/giam-doc-trung-tam-phat-trien-kinh-doanh-khdn-sme-2147288-jv#",
+      "status": "SUBMITTED",
+      "proof": "/Users/macos/Downloads/github cronjobs repos/jobs/vietnamworks/apply_proof_vnw_1798601226.png"
+    },
+    {
+      "title": "Mới [HN/HCM] Giám Đốc Khu Vực Kinh Doanh (Thu Nhập Từ 50 - 200M)",
+      "company": "Công Ty Cổ Phần Quản lý Tài sản EMIR",
+      "url": "https://www.vietnamworks.com/hn-hcm-giam-doc-khu-vuc-kinh-doanh-thu-nhap-tu-50-200m-2147223-jv#",
+      "status": "SUBMITTED",
+      "proof": "/Users/macos/Downloads/github cronjobs repos/jobs/vietnamworks/apply_proof_vnw_1798601239.png"
+    },
+    {
+      "title": "Assistant Sales Manager B2B (Female)",
+      "company": "Q Industries & Trade JSC",
+      "url": "https://www.vietnamworks.com/assistant-sales-manager-b2b-female-2145911-jv#",
+      "status": "SUBMITTED",
+      "proof": "/Users/macos/Downloads/github cronjobs repos/jobs/vietnamworks/apply_proof_vnw_1798601252.png"
+    },
+    {
+      "title": "Mới Senior Full-Stack Developer Loan & Finance Systems | Based in Laos",
+      "company": "Navigos Search's Client",
+      "url": "https://www.vietnamworks.com/senior-full-stack-developer-loan-andamp-finance-systems-or-based-in-laos-2146783-jv#",
+      "status": "SUBMITTED",
+      "proof": "/Users/macos/Downloads/github cronjobs repos/jobs/vietnamworks/apply_proof_vnw_1798601265.png"
     }
   ],
   "skipped_counts": {

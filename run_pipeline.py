@@ -121,10 +121,23 @@ def main():
         vn_tz = timezone(timedelta(hours=7))
         today_str = datetime.now(vn_tz).strftime("%Y-%m-%d")
         limit_flag = os.path.join(TOPCV_DIR, f"topcv_daily_limit_{today_str}.flag")
+        cooldown_flag = os.path.join(TOPCV_DIR, "topcv_daily_limit_cooldown.flag")
+        cooldown_active = False
+        cooldown_reason = "Tài khoản của bạn có dấu hiệu bất thường, vui lòng quay lại ứng tuyển vào ngày mai"
+        if os.path.exists(cooldown_flag):
+            try:
+                with open(cooldown_flag, "r", encoding="utf-8") as cf:
+                    c_data = json.load(cf)
+                until_date = c_data.get("cooldown_until", "")
+                if until_date and today_str < until_date:
+                    cooldown_active = True
+                    cooldown_reason = c_data.get("reason", cooldown_reason)
+            except Exception:
+                pass
 
-        if os.path.exists(limit_flag):
+        if os.path.exists(limit_flag) or cooldown_active:
             print(f"🛑 [BỎ QUA TOPCV] Phát hiện cờ giới hạn tài khoản TopCV ngày {today_str}.")
-            print("   Lý do: 'Tài khoản của bạn có dấu hiệu bất thường, vui lòng quay lại ứng tuyển vào ngày mai'.")
+            print(f"   Lý do: '{cooldown_reason}'.")
             print("   ⏩ Tự động bỏ qua TopCV ca này và chuyển sang các sàn tiếp theo!\n")
             summary["TopCV"] = {"crawled": True, "applied": True, "skipped_limit": True, "dir": TOPCV_DIR}
         else:
