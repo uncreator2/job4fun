@@ -154,29 +154,34 @@ def verify_and_ensure_login(page):
     except Exception as e:
         print(f"⚠️ Kiểm tra đăng nhập gặp lỗi: {e}")
 
-    # Fallback login attempt
+    # Fallback login attempt (supports VNW_ENV secret and local env.txt)
+    raw_vnw_env = os.environ.get("VNW_ENV", "").strip()
+    lines = [l.strip() for l in raw_vnw_env.splitlines() if l.strip()] if raw_vnw_env else []
     env_file = os.path.join(SCRIPT_DIR, "env.txt")
-    if os.path.exists(env_file):
+    if len(lines) < 2 and os.path.exists(env_file):
         try:
             with open(env_file, "r", encoding="utf-8") as f:
                 lines = [l.strip() for l in f if l.strip()]
-            if len(lines) >= 2:
-                user, pwd = lines[0], lines[1]
-                print("🔐 Thử đăng nhập tự động bằng tài khoản env.txt...")
-                safe_goto(page, "https://www.vietnamworks.com/login", wait_until="domcontentloaded", timeout=35000)
-                page.wait_for_timeout(2000)
-                handle_experience_modal(page)
+        except Exception:
+            pass
+    if len(lines) >= 2:
+        try:
+            user, pwd = lines[0], lines[1]
+            print("🔐 Thử đăng nhập tự động bằng tài khoản VNW...")
+            safe_goto(page, "https://www.vietnamworks.com/login", wait_until="domcontentloaded", timeout=35000)
+            page.wait_for_timeout(2000)
+            handle_experience_modal(page)
 
-                email_input = page.locator('input[type="email"], input[name="email"], input[placeholder*="email"]')
-                if email_input.count() > 0:
-                    email_input.first.fill(user)
-                    pwd_input = page.locator('input[type="password"], input[name="password"]')
-                    pwd_input.first.fill(pwd)
-                    submit_login = page.locator('button[type="submit"], button:has-text("Đăng nhập")')
-                    submit_login.first.click()
-                    page.wait_for_timeout(5000)
-                    handle_experience_modal(page)
-                    return True
+            email_input = page.locator('input[type="email"], input[name="username"], input[name="email"], input#email, input[placeholder*="email"]')
+            if email_input.count() > 0:
+                email_input.first.fill(user)
+                pwd_input = page.locator('input[type="password"], input[name="password"]')
+                pwd_input.first.fill(pwd)
+                submit_login = page.locator('button[type="submit"], button:has-text("Đăng nhập")')
+                submit_login.first.click()
+                page.wait_for_timeout(5000)
+                handle_experience_modal(page)
+                return True
         except Exception as e:
             print(f"❌ Thử đăng nhập tự động thất bại: {e}")
     return False
@@ -367,8 +372,21 @@ def apply_job(page, job, dry_run=False):
             return {"status": "APPLICATION_CLOSED", "submitted": False, "reason": "Apply button disabled by employer"}
 
         print("🚀 Nhấn nút 'Nộp đơn'...")
-        target_btn.click(timeout=8000)
-        page.wait_for_timeout(2000)
+        modal_triggered = False
+        for click_attempt in range(2):
+            target_btn.click(timeout=8000)
+            try:
+                page.wait_for_selector(
+                    'button:has-text("Tiếp tục ứng tuyển"), .vnw-popup-content, [role="dialog"] button:has-text("Ứng tuyển"), button.apply-in-form-btn',
+                    timeout=6000
+                )
+                modal_triggered = True
+                break
+            except Exception:
+                if click_attempt == 0:
+                    print("⏳ Modal chưa bật sau lần bấm đầu (React hydration chậm), thử bấm 'Nộp đơn' lại...")
+                    page.wait_for_timeout(1500)
+        page.wait_for_timeout(800)
 
         # Check if daily limit was triggered right after clicking apply
         is_limit, limit_msg = check_daily_limit(page)
@@ -386,23 +404,93 @@ def apply_job(page, job, dry_run=False):
         if ai_btn.count() > 0 and ai_btn.first.is_visible():
             print("✨ Vượt qua Popup AI: Nhấn 'Tiếp tục ứng tuyển'...")
             ai_btn.first.click(timeout=5000)
-            page.wait_for_timeout(2500)
+            try:
+                page.wait_for_selector(
+                    '.vnw-popup-content, [role="dialog"]:has-text("Ứng tuyển công việc"), button.apply-in-form-btn',
+                    timeout=10000
+                )
+            except Exception:
+                pass
+            page.wait_for_timeout(1000)
 
-        # Wait for actual modal: "Ứng tuyển công việc"
-        dialog = page.locator('div:has-text("Ứng tuyển công việc"), [role="dialog"]')
-        page.wait_for_timeout(1500)
+        # Locate the application modal container accurately (VNW uses .vnw-popup-content without role="dialog")
+        modal_root = page.locator('.vnw-popup-content, [role="dialog"], .modal').filter(has_text="Ứng tuyển công việc").first
+        if modal_root.count() == 0 or not modal_root.is_visible():
+            popup_fallback = page.locator('.vnw-popup-content').filter(has_text="Hồ sơ của bạn").first
+            if popup_fallback.count() > 0 and popup_fallback.is_visible():
+                modal_root = popup_fallback
 
-        # Check privacy policy checkbox if present
+        if modal_root.count() == 0 or not modal_root.is_visible():
+            print("⚠️ Không tìm thấy hộp thoại 'Ứng tuyển công việc' (.vnw-popup-content).")
+            err_shot = os.path.join(ERRORS_DIR, f"error_no_modal_{job_id}.png")
+            page.screenshot(path=err_shot)
+            return {"status": "MODAL_ERROR", "submitted": False, "screenshot": err_shot}
+
+        # Wait briefly for skeleton loaders inside the modal (profile radios / privacy checkbox) to finish hydrating
         try:
-            privacy_chk = page.locator('input[type="checkbox"], label:has-text("Tôi đồng ý với Quy định bảo mật")')
-            if privacy_chk.count() > 0:
-                chk = privacy_chk.first
-                try:
-                    if not chk.is_checked():
-                        chk.click()
-                except Exception:
-                    chk.click()
-                page.wait_for_timeout(500)
+            modal_root.locator('[data-check-state], input[type="radio"], input[type="checkbox"]').first.wait_for(state="visible", timeout=5000)
+        except Exception:
+            page.wait_for_timeout(1500)
+
+        # Handle employer privacy checkbox strictly INSIDE modal_root
+        # VNW renders a custom <div data-check-state="none"><div tabindex="0"></div><label>Tôi đồng ý...</label></div>
+        privacy_ok = True
+        try:
+            custom_priv = modal_root.locator('[data-check-state]').filter(has_text="Tôi đồng ý")
+            if custom_priv.count() == 0:
+                custom_priv = modal_root.locator('[data-check-state]').filter(has_text="Quy định bảo mật")
+
+            if custom_priv.count() > 0:
+                chk_wrap = custom_priv.first
+                state = (chk_wrap.get_attribute("data-check-state") or "").lower()
+                if state != "checked":
+                    chk_wrap.scroll_into_view_if_needed()
+                    inner_box = chk_wrap.locator('div[tabindex], input[type="checkbox"], svg').first
+                    if inner_box.count() > 0:
+                        inner_box.click(timeout=5000)
+                    else:
+                        chk_wrap.click(position={"x": 8, "y": 10}, timeout=5000)
+                    page.wait_for_timeout(500)
+                    state = (chk_wrap.get_attribute("data-check-state") or "").lower()
+                    if state != "checked" and inner_box.count() > 0:
+                        inner_box.click(force=True)
+                        page.wait_for_timeout(500)
+                        state = (chk_wrap.get_attribute("data-check-state") or "").lower()
+                if state != "checked":
+                    privacy_ok = False
+                else:
+                    print("☑️ Đã tick 'Tôi đồng ý với Quy định bảo mật' (data-check-state=checked).")
+            else:
+                std_chk = modal_root.locator('input[type="checkbox"]').filter(has=page.locator('xpath=..[contains(., "Tôi đồng ý") or contains(., "Quy định bảo mật")]'))
+                if std_chk.count() == 0:
+                    std_row = modal_root.locator('label:has-text("Tôi đồng ý"), div:has-text("Tôi đồng ý")').locator('input[type="checkbox"]')
+                    std_chk = std_row
+                if std_chk.count() > 0:
+                    c_el = std_chk.first
+                    if not c_el.is_checked():
+                        c_el.check(force=True)
+                        page.wait_for_timeout(400)
+                    if not c_el.is_checked():
+                        privacy_ok = False
+        except Exception as e_chk:
+            print(f"⚠️ Lỗi khi kiểm tra/tick checkbox bảo mật: {e_chk}")
+
+        if not privacy_ok:
+            print("❌ Không thể tick checkbox 'Tôi đồng ý với Quy định bảo mật' — dừng để tránh lỗi nộp ảo.")
+            err_shot = os.path.join(ERRORS_DIR, f"error_privacy_{job_id}.png")
+            page.screenshot(path=err_shot)
+            return {"status": "PRIVACY_UNCHECKED_ERROR", "submitted": False, "screenshot": err_shot}
+
+        # Fill cover letter textarea if present & empty (required by some employers like Original Spin)
+        try:
+            cover_ta = modal_root.locator('textarea').first
+            if cover_ta.count() > 0 and cover_ta.is_visible() and not cover_ta.input_value().strip():
+                cover_ta.fill(
+                    f"Dear Hiring Team, with over 10 years of senior leadership in B2B/B2C business development, "
+                    f"commercial strategy, and regional market expansion, I am excited to contribute to your team in the {title} role."
+                )
+                print("✍️ Đã điền 'Thư giới thiệu' trong modal ứng tuyển.")
+                page.wait_for_timeout(400)
         except Exception:
             pass
 
@@ -411,32 +499,82 @@ def apply_job(page, job, dry_run=False):
         if dry_run:
             print("🧪 [DRY-RUN] Chụp ảnh xác thực form sẵn sàng (Không bấm nộp thật)...")
             page.screenshot(path=proof_path)
-            # Close modal
-            close_btn = page.locator('button[aria-label="Close"], button.close, [class*="Modal"] button:has-text("✕")')
-            if close_btn.count() > 0:
-                close_btn.first.click()
+            close_btn = modal_root.locator('button[aria-label="Close"], button.close, [class*="close"], button:has-text("✕")').first
+            if close_btn.count() > 0 and close_btn.is_visible():
+                close_btn.click()
             return {"status": "DRY_RUN_READY", "submitted": False, "proof": proof_path}
 
-        # Real Application Submit
-        submit_btn = page.locator('[role="dialog"] button:has-text("Ứng tuyển"), .modal button:has-text("Ứng tuyển"), button.btn-primary:has-text("Ứng tuyển")')
-        if submit_btn.count() > 0 and submit_btn.first.is_visible():
-            print("📤 Bấm nút 'Ứng tuyển' (Nộp đơn thật)...")
-            submit_btn.first.click(timeout=8000)
-            page.wait_for_timeout(4000)
+        # Real Application Submit strictly scoped to modal_root
+        submit_btn = modal_root.locator('button.apply-in-form-btn, button.btn-primary:has-text("Ứng tuyển"), button:has-text("Ứng tuyển")').last
+        if submit_btn.count() == 0 or not submit_btn.is_visible():
+            submit_btn = page.locator('.vnw-popup-content button.apply-in-form-btn, [role="dialog"] button:has-text("Ứng tuyển"), .modal button:has-text("Ứng tuyển")').last
 
-            # Check if daily limit was triggered upon submission
-            is_limit, limit_msg = check_daily_limit(page)
-            if is_limit:
-                print(f"🛑 PHÁT HIỆN ĐẠT GIỚI HẠN NỘP HỒ SƠ TRONG NGÀY (SAU KHI BẤM NỘP): {limit_msg}")
-                limit_shot = os.path.join(ERRORS_DIR, f"daily_limit_{job_id}.png")
+        if submit_btn.count() > 0 and submit_btn.is_visible():
+            if submit_btn.is_disabled():
+                print("❌ Nút 'Ứng tuyển' trong modal đang bị vô hiệu hóa (disabled) — thiếu trường bắt buộc hoặc chưa tick bảo mật.")
+                err_shot = os.path.join(ERRORS_DIR, f"error_btn_disabled_{job_id}.png")
+                page.screenshot(path=err_shot)
+                return {"status": "PRIVACY_UNCHECKED_ERROR", "submitted": False, "screenshot": err_shot}
+
+            api_confirmed = [False]
+            def _on_vnw_resp(resp):
                 try:
-                    page.screenshot(path=limit_shot)
+                    if resp.request.method == "POST" and ("vietnamworks.com" in resp.url) and any(k in resp.url.lower() for k in ["apply", "application"]):
+                        if resp.status in (200, 201):
+                            api_confirmed[0] = True
                 except Exception:
                     pass
-                return {"status": "DAILY_LIMIT_REACHED", "submitted": False, "reason": limit_msg, "proof": limit_shot}
 
+            page.on("response", _on_vnw_resp)
+            print("📤 Bấm nút 'Ứng tuyển' (Nộp đơn thật)...")
+            try:
+                submit_btn.scroll_into_view_if_needed()
+                submit_btn.click(timeout=8000)
+
+                # Poll up to 8s for objective submission confirmation
+                confirmed = False
+                for _ in range(16):
+                    page.wait_for_timeout(500)
+                    is_limit, limit_msg = check_daily_limit(page)
+                    if is_limit:
+                        print(f"🛑 PHÁT HIỆN ĐẠT GIỚI HẠN NỘP HỒ SƠ TRONG NGÀY (SAU KHI BẤM NỘP): {limit_msg}")
+                        limit_shot = os.path.join(ERRORS_DIR, f"daily_limit_{job_id}.png")
+                        try:
+                            page.screenshot(path=limit_shot)
+                        except Exception:
+                            pass
+                        return {"status": "DAILY_LIMIT_REACHED", "submitted": False, "reason": limit_msg, "proof": limit_shot}
+
+                    modal_closed = modal_root.count() == 0 or not modal_root.first.is_visible()
+                    success_toast = page.locator(':text-matches("ứng tuyển thành công|nộp đơn thành công|gửi hồ sơ thành công", "i")').count() > 0
+                    if api_confirmed[0] or success_toast or modal_closed:
+                        confirmed = True
+                        break
+            finally:
+                try:
+                    page.remove_listener("response", _on_vnw_resp)
+                except Exception:
+                    pass
+
+            if not confirmed:
+                # Re-check page button as last resort in case modal lingered over success banner
+                page.wait_for_timeout(1500)
+                if page.locator('button:has-text("Đã ứng tuyển"), button:has-text("Đã nộp đơn"), :text-matches("ứng tuyển thành công|nộp đơn thành công", "i")').count() > 0:
+                    confirmed = True
+
+            if not confirmed:
+                print("❌ KHÔNG xác nhận được nộp thành công trên VietnamWorks (modal vẫn mở và không thấy API 200/toast thành công).")
+                err_shot = os.path.join(ERRORS_DIR, f"err_unverified_{job_id}.png")
+                page.screenshot(path=err_shot)
+                return {"status": "SUBMIT_UNVERIFIED", "submitted": False, "screenshot": err_shot}
+
+            try:
+                page.wait_for_load_state("domcontentloaded", timeout=5000)
+                page.wait_for_timeout(1200)
+            except Exception:
+                pass
             page.screenshot(path=proof_path)
-            print(f"📸 Đã lưu ảnh kết quả nộp: {proof_path}")
+            print(f"📸 Đã xác nhận & lưu ảnh kết quả nộp: {proof_path}")
             return {"status": "SUBMITTED", "submitted": True, "proof": proof_path}
         else:
             print("⚠️ Không tìm thấy nút xác nhận nộp trong modal.")

@@ -28,7 +28,19 @@ def get_limit_flag_path(date_str: str = None) -> str:
     return os.path.join(BASE_DIR, f"topcv_daily_limit_{date_str}.flag")
 
 def is_topcv_daily_limited():
-    flag_file = get_limit_flag_path()
+    today = get_vn_today_str()
+    cooldown_file = os.path.join(BASE_DIR, "topcv_daily_limit_cooldown.flag")
+    if os.path.exists(cooldown_file):
+        try:
+            with open(cooldown_file, "r", encoding="utf-8") as f:
+                content = json.load(f)
+            until_date = content.get("cooldown_until", "")
+            if until_date and today < until_date:
+                return True, content.get("reason", f"TopCV tạm khóa ứng tuyển đến {until_date}.")
+        except Exception:
+            pass
+
+    flag_file = get_limit_flag_path(today)
     if os.path.exists(flag_file):
         try:
             with open(flag_file, "r", encoding="utf-8") as f:
@@ -53,6 +65,18 @@ def mark_topcv_daily_limited(reason: str = "Tài khoản của bạn có dấu h
         log(f"🛑 [TOPCV LIMIT] Đã ghi nhận cờ khoá giới hạn TopCV ngày {today}: {flag_file}")
     except Exception as e:
         log(f"[!] Warning khi ghi cờ giới hạn TopCV: {e}")
+
+    m_until = re.search(r"(\d{2})/(\d{2})/(\d{4})", reason or "")
+    if m_until:
+        dd, mm, yyyy = m_until.groups()
+        cooldown_until = f"{yyyy}-{mm}-{dd}"
+        cooldown_file = os.path.join(BASE_DIR, "topcv_daily_limit_cooldown.flag")
+        try:
+            with open(cooldown_file, "w", encoding="utf-8") as f:
+                json.dump({**data, "cooldown_until": cooldown_until}, f, ensure_ascii=False, indent=2)
+            log(f"🛑 [TOPCV COOLDOWN] Đã ghi nhận khoá hạn mức TopCV đến ngày {cooldown_until}: {cooldown_file}")
+        except Exception as e:
+            log(f"[!] Warning khi ghi cờ cooldown TopCV: {e}")
 
 # Candidate Profile (from N.P.H.H - QUANTUM OPERATIONS DOSSIER_VIE.pdf)
 CANDIDATE = {
@@ -231,8 +255,19 @@ async def inject_cookies(context):
                     item["httpOnly"] = bool(c["httpOnly"])
                 if "secure" in c:
                     item["secure"] = bool(c["secure"])
-                if c.get("sameSite") in ["Strict", "Lax", "None"]:
-                    item["sameSite"] = c["sameSite"]
+                exp = c.get("expires") or c.get("expirationDate")
+                if exp:
+                    try:
+                        item["expires"] = float(exp)
+                    except Exception:
+                        pass
+                ss_raw = str(c.get("sameSite", "")).lower()
+                if ss_raw == "strict":
+                    item["sameSite"] = "Strict"
+                elif ss_raw == "lax":
+                    item["sameSite"] = "Lax"
+                elif ss_raw in ("none", "no_restriction"):
+                    item["sameSite"] = "None"
                 formatted.append(item)
             await context.add_cookies(formatted)
             log(f"[*] Đã nạp {len(formatted)} cookies mới nhất vào phiên TopCV.")
@@ -312,9 +347,10 @@ async def verify_and_ensure_login(page, context, force_relogin=False):
         except Exception:
             pass
 
-        await page.wait_for_selector("input[name=email]", state="visible", timeout=10000)
-        await page.fill("input[name=email]", email)
-        await page.fill("input[name=password]", password)
+        email_sel = "input[name='email']:not([type='hidden']), input[type='email']"
+        await page.wait_for_selector(email_sel, state="visible", timeout=10000)
+        await page.fill(email_sel, email)
+        await page.fill("input[name='password']:not([type='hidden']), input[type='password']", password)
         await asyncio.sleep(1.0)
         await page.click("button.btn-sign, button[type='submit']")
         await asyncio.sleep(5.0)
@@ -717,7 +753,7 @@ async def apply_to_single_job(page, job_url: str, dry_run: bool = False) -> dict
     await asyncio.sleep(6.0)
 
     # Kiểm tra xác nhận thành công hoặc cảnh báo giới hạn / bất thường (CHỈ kiểm tra trên modal/toast/alert đang hiển thị, KHÔNG quét bodyText của JD)
-    submit_status = {"isSuccess": False, "isLimited": False, "alertMsg": ""}
+    submit_status = {"isSuccess": False, "isLimited": False, "alertMsg": "", "modalStillOpen": False, "navigated": False}
     try:
         submit_status = await page.evaluate("""() => {
             const bodyText = document.body ? document.body.innerText : "";
@@ -738,18 +774,21 @@ async def apply_to_single_job(page, job_url: str, dry_run: bool = False) -> dict
             ];
             for (const kw of limitKeywords) {
                 if (modalTextLower.includes(kw)) {
-                    return { isSuccess: false, isLimited: true, alertMsg: modalText.trim().substring(0, 300) };
+                    return { isSuccess: false, isLimited: true, alertMsg: modalText.trim().substring(0, 300), modalStillOpen: true, navigated: false };
                 }
             }
 
             const isSuccess = bodyText.includes('Ứng tuyển thành công') ||
                               bodyText.includes('Hồ sơ của bạn đã được gửi') ||
                               !!document.querySelector('.modal-apply-success, #modal-apply-success');
-            const alertMsg = document.querySelector('.alert, .toast-message, .error-message')?.innerText?.trim() || "";
-            return { isSuccess: isSuccess, isLimited: false, alertMsg: alertMsg };
+            const applyModalOpen = Array.from(document.querySelectorAll('#modal-apply-cv, #modal-apply, .modal.show, .modal.in'))
+                .some(m => m.offsetWidth > 0 && m.offsetHeight > 0 && (m.innerText || '').includes('Ứng tuyển'));
+            const alertMsg = document.querySelector('.alert-danger, .toast-message, .error-message, .text-danger')?.innerText?.trim() || "";
+            return { isSuccess: isSuccess, isLimited: false, alertMsg: alertMsg, modalStillOpen: applyModalOpen, navigated: false };
         }""")
     except Exception as e:
         log(f"[*] Trang đã chuyển hướng hoặc tải lại sau khi nộp (Navigation confirmed): {e}")
+        submit_status = {"isSuccess": False, "isLimited": False, "alertMsg": "", "modalStillOpen": False, "navigated": True}
 
     # Xử lý nếu phát hiện giới hạn TopCV sau khi nộp
     if submit_status.get("isLimited"):
@@ -770,15 +809,36 @@ async def apply_to_single_job(page, job_url: str, dry_run: bool = False) -> dict
             "proof": limit_shot
         }
 
+    verified_success = bool(submit_status.get("isSuccess")) or (bool(submit_status.get("navigated")) and not submit_status.get("alertMsg"))
+    if not verified_success:
+        if submit_status.get("modalStillOpen") or submit_status.get("alertMsg"):
+            log(f"❌ Không xác nhận được nộp thành công trên TopCV (modalOpen={submit_status.get('modalStillOpen')}, alert={submit_status.get('alertMsg')!r}).")
+            await save_error(page, job_url, "SUBMIT_UNVERIFIED", submit_status.get("alertMsg") or "Modal vẫn mở và thiếu thông báo thành công")
+            return {"status": "ERROR", "title": job_info["title"], "reason": submit_status.get("alertMsg") or "Submit unverified"}
+        # Last check on reloaded job page for applied badge
+        try:
+            await page.reload(wait_until="domcontentloaded", timeout=25000)
+            await asyncio.sleep(2.0)
+            recheck_applied = await page.evaluate("() => { const t = (document.body?.innerText || '').toLowerCase(); return t.includes('đã ứng tuyển') || t.includes('ứng tuyển lại'); }")
+            if recheck_applied:
+                verified_success = True
+        except Exception:
+            pass
+
+    if not verified_success:
+        log("❌ Không xác nhận được trạng thái 'Ứng tuyển thành công' / 'Đã ứng tuyển' trên TopCV — từ chối ghi nhận thành công giả.")
+        await save_error(page, job_url, "SUBMIT_UNVERIFIED", "Không thấy dấu hiệu xác nhận sau khi nộp")
+        return {"status": "ERROR", "title": job_info["title"], "reason": "Submit unverified"}
+
     try:
         await page.screenshot(path=proof_path)
         log(f"📸 Đã lưu ảnh chụp kết quả: {proof_path}")
     except Exception as e:
         log(f"[!] Warning screenshot: {e}")
 
-    log(f"🎉 KẾT QUẢ ỨNG TUYỂN: {'THÀNH CÔNG RỰC RỠ' if submit_status.get('isSuccess') else 'ĐÃ GỬI (Chờ kiểm tra)'}")
+    log("🎉 KẾT QUẢ ỨNG TUYỂN: XÁC NHẬN THÀNH CÔNG")
     return {
-        "status": "SUCCESS" if submit_status.get("isSuccess") else "SUBMITTED",
+        "status": "SUCCESS",
         "title": job_info["title"],
         "company": job_info["company"],
         "letter": cover_letter,
@@ -814,7 +874,7 @@ async def run(target_url=None, dry_run=None, max_applies=None):
                 "--disable-dev-shm-usage"
             ]
         )
-        proxy_config = get_proxy_config()
+        proxy_config = None if os.environ.get("DISABLE_TOPCV_PROXY", "false").lower() == "true" or os.environ.get("DISABLE_PROXY", "false").lower() == "true" else get_proxy_config()
         if proxy_config:
             log(f"🌐 Đã cấu hình Residential/4G Proxy: {proxy_config.get('server')}")
 

@@ -1,211 +1,23 @@
 {
   "platform": "VietnamWorks",
-  "timestamp": "2026-12-29T21:04:53.589172",
-  "todo_count": 39,
-  "applied_count": 0,
-  "applied_jobs": [],
+  "timestamp": "2026-12-29T10:35:21.945641",
+  "todo_count": 90,
+  "applied_count": 1,
+  "applied_jobs": [
+    {
+      "title": "PR & Marketing and Business Development Specialist, Arts and Entertainment (Fully Remote)",
+      "company": "Original Spin",
+      "url": "https://www.vietnamworks.com/pr-marketing-and-business-development-specialist-arts-and-entertainment-fully-remote-1796161175362672349-2137495-jv#",
+      "status": "SUBMITTED",
+      "proof": "/Users/macos/Downloads/github cronjobs repos/jobs/vietnamworks/apply_proof_vnw_1798515321.png"
+    }
+  ],
   "skipped_counts": {
     "already_applied": 0,
     "expired": 0,
     "cf_blocked": 0,
     "daily_limit": 0,
-    "errors": 39
+    "errors": 0
   },
-  "skipped_details": [
-    {
-      "url": "https://www.vietnamworks.com/assistant-sales-manager-b2b-female-2145911-jv#",
-      "title": "Assistant Sales Manager B2B (Female)",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/senior-full-stack-developer-loan-andamp-finance-systems-or-based-in-laos-2146783-jv#",
-      "title": "Mới Senior Full-Stack Developer Loan & Finance Systems | Based in Laos",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/account-manager-business-development-giai-phap-cloud-ai-bfsi-fdi-2-2141976-jv#",
-      "title": "Account Manager / Business Development Giải Pháp Cloud/Ai (Bfsi, FDI)",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/truong-phong-giai-phap-thanh-toan-khoi-ngan-hang-ban-le-1793690769164881656-2127215-jv#",
-      "title": "Trưởng phòng Giải pháp thanh toán - Khối Ngân hàng bán lẻ",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/giam-doc-kinh-doanh-mang-noi-that-1796176972875195987-2137509-jv#",
-      "title": "Giám Đốc Kinh Doanh_Mảng Nội Thất",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/ky-su-ky-thuat-san-xuat-2147066-jv#",
-      "title": "Mới Kỹ Sư Kỹ Thuật Sản Xuất (生產技術工程師)",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/lead-infrastructure-amp-cloud-engineer-based-in-laos-2146720-jv#",
-      "title": "Lead Infrastructure & Cloud Engineer | Based in Laos",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/lead-infrastructure-amp-cloud-engineer-based-in-laos-1-2146724-jv#",
-      "title": "Lead Infrastructure & Cloud Engineer | Based in Laos",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/motor-technical-sales-engineer-1795164411404416775-2133745-jv#",
-      "title": "Mới Motor Technical Sales Engineer",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/materials-sourcing-manager-fabrics-trims-based-in-siem-reap-cambodia-quan-ly-nguon-cung-nguyen-phu-lieu-work-in-siem-reap-cambodia-2146883-jv#",
-      "title": "Mới Materials & Sourcing Manager (Fabrics & Trims) based in Siem Reap Cambodia - Quản Lý Nguồn Cung Nguyên Phụ Liệu Work In Siem Reap, Cambodia",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/senior-regional-sales-manager-industry-logistics-supply-chain-transportation-2137424-jv#",
-      "title": "Senior Regional Sales Manager - Industry Logistics, Supply Chain, Transportation",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/business-development-manager-japanese-company-2145063-jv#",
-      "title": "Business Development Manager (Japanese Company)",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/account-manager-b2b-sales-mandarin-required-b2b-1798438513870918854-2139730-jv#",
-      "title": "Account Manager – B2B Sales (Mandarin Required) | B2B客户经理（需中文）",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/quan-ly-ban-hang-khu-vuc-area-sale-manager-b2b-2142063-jv#",
-      "title": "Mới Quản Lý Bán Hàng Khu Vực - Area Sale Manager (B2B)",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/quan-ly-phong-kinh-doanh-sales-1798431022181430504-2146315-jv#",
-      "title": "Mới Quản lý Phòng Kinh doanh (Sales)",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-sales-manager-1798187552490089411-2146029-jv#",
-      "title": "Mới Trưởng Phòng Kinh Doanh/ Sales Manager",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/giam-doc-kinh-doanh-1796373331837233448-2138778-jv#",
-      "title": "Mới GIÁM ĐỐC KINH DOANH",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/pho-phong-quan-ly-ke-hoach-kinh-doanh-phu-trach-hieu-suat-ban-khoi-ngan-hang-ban-le-1796366218308122760-2138589-jv#",
-      "title": "Mới Phó Phòng Quản lý kế hoạch kinh doanh phụ trách Hiệu suất bán - Khối Ngân hàng Bán lẻ",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/giam-doc-kenh-kinh-doanh-so-1-2145746-jv#",
-      "title": "Mới Giám Đốc Kênh Kinh Doanh Số",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/global-manufacturing-future-leader-quality-director-1798084157529695774-2145502-jv#",
-      "title": "Mới [Global Manufacturing] Future Leader - Quality Director",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/-2144365-jv#",
-      "title": "高级区域销售经理",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/cybersecurity-sales-manager-chinese-speaking-2140579-jv#",
-      "title": "Cybersecurity Sales Manager (Chinese Speaking)",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/giam-doc-kinh-doanh-1797995246492045204-2144561-jv#",
-      "title": "Mới Giám Đốc Kinh Doanh",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/quan-ly-phat-trien-kenh-doi-tac-offline-1796876589717106007-2140611-jv#",
-      "title": "Quản lý Phát triển Kênh Đối tác Offline",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-b2b-sales-manager-1794372257818655072-2130071-jv#",
-      "title": "Trưởng Phòng Kinh Doanh B2B - Sales Manager",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/giam-doc-kinh-doanh-logistics-5-2137134-jv#",
-      "title": "Giám Đốc Kinh Doanh Logistics",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-sales-manager-2133138-jv#",
-      "title": "Trưởng Phòng Kinh Doanh (Sales Manager)",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/giam-doc-cao-cap-danh-gia-va-quan-ly-tsbd-1796035003216509063-2136871-jv#",
-      "title": "Mới Giám Đốc Cao Cấp Đánh Giá Và Quản Lý TSBĐ",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/nhan-vien-kinh-doanh-b2b-account-manager-sales-it-luong-cung-upto-20-000-000-1796781611480904800-2139621-jv#",
-      "title": "Mới Nhân Viên Kinh Doanh B2B / Account Manager (Sales IT) - Lương Cứng Upto 20,000,000",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/sales-account-manager-1797327874426297578-2142638-jv#",
-      "title": "Mới Sales Account Manager",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/ha-noi-chuyen-gia-quan-tri-mang-luoi-1797324613371317263-2142603-jv#",
-      "title": "Mới [Hà Nội] Chuyên gia Quản trị mạng lưới",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/after-sales-manager-hanoi-ho-chi-minh-city-saigon-1797929792702597658-2144887-jv#",
-      "title": "Mới After Sales Manager - Hanoi / Ho Chi Minh City (Saigon)",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/pho-phong-kinh-doanh-thuong-mai-1796270611661098203-2138127-jv#",
-      "title": "Phó Phòng Kinh Doanh Thương Mại",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/pho-phong-kinh-doanh-du-an-1796374992391444830-2138808-jv#",
-      "title": "Phó Phòng Kinh Doanh Dự Án",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-noi-dia-xuat-khau-thu-nhap-tu-30-40-trieu-1797820581893971609-2133570-jv#",
-      "title": "Trưởng Phòng Kinh Doanh (Nội Địa & Xuất Khẩu) Thu Nhập Từ 30 - 40 Triệu",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/truong-phong-dieu-phoi-dich-vu-kinh-doanh-sales-operation-manager-1796979814204085992-2141456-jv#",
-      "title": "Trưởng Phòng Điều Phối Dịch Vụ Kinh Doanh (Sales Operation Manager)",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/pho-tong-giam-doc-khoi-kinh-doanh-1796899500445307120-2140866-jv#",
-      "title": "Phó Tổng Giám Đốc Khối Kinh Doanh",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/hn-hcm-giam-doc-khu-vuc-kinh-doanh-thu-nhap-tu-50-200m-1796031265602515870-2136798-jv#",
-      "title": "[HN/HCM] Giám Đốc Khu Vực Kinh Doanh (Thu Nhập Từ 50 - 200M)",
-      "reason": "MODAL_ERROR"
-    },
-    {
-      "url": "https://www.vietnamworks.com/pho-giam-djoc-chuyen-trach-kinh-doanh-linh-vuc-van-hanh-kho-2142521-jv#",
-      "title": "Mới Phó Giám đốc (chuyên trách Kinh doanh) - Lĩnh vực Vận hành kho",
-      "reason": "MODAL_ERROR"
-    }
-  ]
+  "skipped_details": []
 }

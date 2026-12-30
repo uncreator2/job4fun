@@ -102,6 +102,111 @@ def format_cookies_for_playwright(raw_cookies):
         cookies.append(cookie)
     return cookies
 
+def _load_cv_credentials():
+    raw_env = os.environ.get("CAREERVIET_ENV", "").strip()
+    lines = [l.strip() for l in raw_env.splitlines() if l.strip()] if raw_env else []
+    if len(lines) < 2:
+        env_path = os.path.join(SCRIPT_DIR, "env.txt")
+        if os.path.exists(env_path):
+            try:
+                with open(env_path, "r", encoding="utf-8") as f:
+                    lines = [l.strip() for l in f if l.strip()]
+            except Exception:
+                pass
+    if len(lines) == 1 and ":" in lines[0]:
+        u, pw = lines[0].split(":", 1)
+        return u.strip(), pw.strip()
+    if len(lines) >= 2:
+        return lines[0], lines[1]
+    return "", ""
+
+def verify_and_ensure_login(page, context):
+    print("🔍 Đang kiểm tra trạng thái đăng nhập CareerViet...")
+    try:
+        safe_goto(page, "https://careerviet.vn/vi/jobseekers/mykiemviec/jobapplied", wait_until="domcontentloaded", timeout=35000)
+        time.sleep(2.5)
+        header_txt = page.locator("header").inner_text() if page.locator("header").count() > 0 else ""
+        if "/login" not in page.url and "Đăng nhập" not in header_txt and "Việc làm đã nộp" in page.locator("body").inner_text():
+            print("✅ Đã xác thực đăng nhập CareerViet (Session active).")
+            return True
+    except Exception as e:
+        print(f"⚠️ Kiểm tra session CareerViet gặp lỗi: {e}")
+
+    email, password = _load_cv_credentials()
+    if not email or not password:
+        print("❌ Không tìm thấy thông tin CAREERVIET_ENV hoặc env.txt để đăng nhập lại!")
+        return False
+
+    print(f"🔐 Cookie hết hạn — đang tự động đăng nhập CareerViet ({email})...")
+    try:
+        safe_goto(page, "https://careerviet.vn/vi/jobseekers/login", wait_until="domcontentloaded", timeout=35000)
+        time.sleep(2.0)
+        page.locator("input#email").fill(email)
+        page.locator("input#password").fill(password)
+        login_ok = [False]
+        def _on_login_resp(resp):
+            try:
+                if resp.request.method == "POST" and "/api/auth/jobseekers/login" in resp.url and resp.status == 200:
+                    login_ok[0] = True
+            except Exception:
+                pass
+        page.on("response", _on_login_resp)
+        try:
+            page.locator("#submit_login, button[type='submit']").first.click(timeout=10000)
+            for _ in range(10):
+                time.sleep(0.8)
+                if login_ok[0] or ("/login" not in page.url):
+                    break
+        finally:
+            try:
+                page.remove_listener("response", _on_login_resp)
+            except Exception:
+                pass
+
+        safe_goto(page, "https://careerviet.vn/vi/jobseekers/mykiemviec/jobapplied", wait_until="domcontentloaded", timeout=35000)
+        time.sleep(2.0)
+        header_txt = page.locator("header").inner_text() if page.locator("header").count() > 0 else ""
+        if "/login" not in page.url and "Đăng nhập" not in header_txt:
+            try:
+                new_cookies = context.cookies()
+                with open(COOKIE_FILE, "w", encoding="utf-8") as f:
+                    json.dump(new_cookies, f, indent=2, ensure_ascii=False)
+            except Exception:
+                pass
+            print("🎉 Đăng nhập CareerViet thành công & đã làm mới cookie!")
+            return True
+    except Exception as e:
+        print(f"❌ Lỗi đăng nhập CareerViet: {e}")
+
+    print("❌ Xác thực đăng nhập CareerViet THẤT BẠI.")
+    return False
+
+def sync_cv_applied_history(page, applied_history):
+    try:
+        if "jobapplied" not in page.url:
+            safe_goto(page, "https://careerviet.vn/vi/jobseekers/mykiemviec/jobapplied", wait_until="domcontentloaded", timeout=30000)
+            time.sleep(2.0)
+        links = page.locator("table tbody tr a[href*='/tim-viec-lam/'], a[href*='.html'][href*='/tim-viec-lam/']").evaluate_all(
+            "els => els.map(e => ({title: (e.innerText||'').trim(), url: e.href.split('?')[0]})).filter(x => x.title && x.url.includes('/tim-viec-lam/'))"
+        )
+        added = 0
+        for item in links:
+            u = item["url"]
+            if u not in applied_history:
+                applied_history[u] = {
+                    "title": item["title"],
+                    "url": u,
+                    "applied_at": "portal_sync",
+                    "dry_run": False,
+                    "source": "careerviet"
+                }
+                added += 1
+        if added > 0:
+            save_applied_history(applied_history)
+        print(f"🔄 Đồng bộ CareerViet live 'Việc làm đã nộp': {len(links)} tin trên cổng (thêm mới {added}).")
+    except Exception as e:
+        print(f"⚠️ Cảnh báo đồng bộ lịch sử CareerViet: {e}")
+
 def load_applied_history():
     applied = {}
     if os.path.exists(APPLIED_HISTORY_FILE):
@@ -182,21 +287,41 @@ def apply_single_job(page, job, dry_run=False):
         print(f"  ❌ Không thể mở trang nộp đơn {apply_url}: {e}")
         return "FAILED"
 
-    # Kiểm tra sự xuất hiện của nút Nộp đơn
+    # Bảo vệ: nếu form hiện giao diện khách chưa đăng nhập (có CAPTCHA / "Đăng nhập và chọn hồ sơ"), dừng ngay!
+    body_txt = page.locator("body").inner_text()
+    if "/login" in page.url or "Đăng nhập và chọn hồ sơ của bạn" in body_txt or "Thử một mã mới" in body_txt:
+        print("  🔒 Trang nộp đơn yêu cầu đăng nhập / CAPTCHA (phiên đăng nhập chưa hợp lệ). Từ chối bấm nộp giả.")
+        err_shot = os.path.join(ERRORS_DIR, f"err_auth_expired_{job_id}.png")
+        page.screenshot(path=err_shot)
+        return "AUTH_EXPIRED"
+
+    # Nếu CareerViet chuyển hướng khỏi /jobs/apply (ví dụ về trang tìm kiếm hoặc trang chủ) => tin đã đóng/hết hạn
+    if "jobs/apply" not in page.url:
+        print(f"  ℹ️ Tin tuyển dụng đã đóng/hết hạn (chuyển hướng khỏi trang nộp đơn -> {page.url}).")
+        return "EXPIRED"
+
+    # Kiểm tra sự xuất hiện của nút Nộp đơn & đợi Next.js nạp xong hồ sơ + thông tin liên hệ
     submit_btn = page.locator('button#btnsubmit, button[name="btnsubmit"]').first
     try:
         submit_btn.wait_for(state="visible", timeout=12000)
+        page.wait_for_function(
+            "() => { const fn = document.querySelector('#fullname_missing_apply'); return fn && fn.value && fn.value.trim().length > 0 && (document.body.innerText.includes('CVProfile') || document.body.innerText.includes('Chọn hồ sơ')); }",
+            timeout=10000
+        )
+        time.sleep(0.8)
     except Exception:
-        print("  ❌ Không tìm thấy nút submit #btnsubmit trên trang nộp đơn.")
-        err_shot = os.path.join(ERRORS_DIR, f"err_no_submit_{job_id}.png")
-        page.screenshot(path=err_shot)
-        return "FAILED"
+        if submit_btn.count() == 0 or not submit_btn.is_visible():
+            print("  ℹ️ Không tìm thấy nút submit #btnsubmit (tin tuyển dụng có thể đã hết hạn/đóng).")
+            err_shot = os.path.join(ERRORS_DIR, f"err_no_submit_{job_id}.png")
+            page.screenshot(path=err_shot)
+            return "EXPIRED"
+        print("  ⚠️ Cảnh báo: Thông tin hồ sơ CareerViet nạp chậm, kiểm tra lại trước khi nộp...")
 
     # Bước 3: Dry-run hoặc Nộp thật
     if dry_run:
         proof_path = os.path.join(PROOFS_DIR, f"dryrun_cv_{job_id}.png")
         page.screenshot(path=proof_path)
-        print(f"  🧪 [DRY-RUN] Đã xác nhận trang nộp đơn sẵn sàng. Chụp ảnh lưu tại: {proof_path}")
+        print(f"  🧪 [DRY-RUN] Đã xác nhận trang nộp đơn sẵn sàng (đã đăng nhập). Chụp ảnh lưu tại: {proof_path}")
         return "DRY_RUN_OK"
 
     # NỘP THẬT: Bấm nút #btnsubmit
@@ -204,28 +329,51 @@ def apply_single_job(page, job, dry_run=False):
     try:
         api_response_status = [None]
         def handle_response(response):
-            if f"/apply-jobs/{job_id}" in response.url or "/apply-jobs" in response.url:
-                try:
+            try:
+                u_low = response.url.lower()
+                if response.request.method == "POST" and ("apply-jobs" in u_low or "applyjob" in u_low or f"/apply-jobs/{job_id}".lower() in u_low):
                     if response.status in [200, 201]:
                         api_response_status[0] = response.status
-                except Exception:
-                    pass
+            except Exception:
+                pass
 
         page.on("response", handle_response)
-        submit_btn.click()
-        
-        # Chờ tối đa 8s cho API phản hồi hoặc trang điều hướng sau khi nộp
-        for _ in range(8):
-            time.sleep(1.0)
-            if api_response_status[0] in [200, 201]:
-                break
-            try:
-                if f"jobs/apply?job_id={job_id}" not in page.url:
+        redirected_non_login = False
+        try:
+            submit_btn.click()
+
+            # Chờ tối đa 10s cho API phản hồi hoặc trang điều hướng sau khi nộp
+            for _ in range(10):
+                time.sleep(1.0)
+                if api_response_status[0] in [200, 201]:
                     break
+                try:
+                    cur = page.url
+                    if f"jobs/apply?job_id={job_id}" not in cur:
+                        if "/login" not in cur:
+                            redirected_non_login = True
+                        break
+                except Exception:
+                    break
+        finally:
+            try:
+                page.remove_listener("response", handle_response)
             except Exception:
-                break
-        
-        # Thử kiểm tra xác nhận trên trang chi tiết việc làm
+                pass
+
+        # Kiểm tra NoticeDialog / cảnh báo lỗi nếu còn trên trang apply
+        notice_err = ""
+        try:
+            dlg_err = page.locator('[role="dialog"], .notice-dialog, .error').first
+            if dlg_err.count() > 0 and dlg_err.is_visible():
+                t_err = dlg_err.inner_text().strip()
+                if t_err:
+                    notice_err = t_err[:200]
+        except Exception:
+            pass
+
+        # Xác nhận trên trang chi tiết việc làm ("đã nộp" / "đã ứng tuyển" / "applied")
+        verified_on_job_page = False
         time.sleep(2.0)
         try:
             safe_goto(page, job_url, timeout=20000)
@@ -234,9 +382,17 @@ def apply_single_job(page, job, dry_run=False):
             if check_btn.count() > 0:
                 t = check_btn.inner_text().strip().lower()
                 if any(k in t for k in ["đã", "applied"]):
+                    verified_on_job_page = True
                     print(f"  🌟 Xác nhận thành công trên trang việc làm: '{t.upper()}'")
         except Exception as e_verify:
             print(f"  ℹ️ Lưu ý sau nộp: {e_verify}")
+
+        # CHỈ trả về APPLIED_OK nếu có bằng chứng khách quan (API 200/201 hoặc nút đổi sang 'Đã...' hoặc redirect hợp lệ không lỗi)
+        if not (api_response_status[0] in [200, 201] or verified_on_job_page or (redirected_non_login and not notice_err)):
+            print(f"  ❌ KHÔNG xác nhận được nộp thành công trên CareerViet (api={api_response_status[0]}, verified_btn={verified_on_job_page}, redirect={redirected_non_login}, err={notice_err!r}).")
+            err_shot = os.path.join(ERRORS_DIR, f"err_unverified_{job_id}.png")
+            page.screenshot(path=err_shot)
+            return "FAILED"
 
         proof_path = os.path.join(PROOFS_DIR, f"apply_proof_cv_{job_id}.png")
         page.screenshot(path=proof_path)
@@ -274,7 +430,7 @@ def run_applier(max_applies=30, dry_run=False, use_cdp=False):
 
     # 3. Lọc danh sách việc làm mục tiêu chưa nộp
     candidate_jobs = []
-    for j in all_extracted:
+    for j in reversed(all_extracted):
         u = j.get("url", "")
         jid = j.get("id", "")
         if u in applied_history or jid in applied_history:
@@ -361,6 +517,21 @@ def run_applier(max_applies=30, dry_run=False, use_cdp=False):
             "skipped_details": []
         }
 
+        if not verify_and_ensure_login(page, context):
+            session_report["skipped_counts"]["errors"] += 1
+            session_report["skipped_details"].append({"url": "https://careerviet.vn/vi/jobseekers/login", "title": "Auth", "reason": "Không thể đăng nhập tài khoản CareerViet"})
+            report_path = os.path.join(SCRIPT_DIR, "session_report.json")
+            with open(report_path, "w", encoding="utf-8") as f:
+                json.dump(session_report, f, indent=2, ensure_ascii=False)
+            page.close()
+            if not use_cdp and browser:
+                browser.close()
+            return 0
+
+        sync_cv_applied_history(page, applied_history)
+        evaluation_queue = [j for j in evaluation_queue if j.get("url", "") not in applied_history and j.get("id", "") not in applied_history]
+        session_report["todo_count"] = len(evaluation_queue)
+
         for job in evaluation_queue:
             if success_count >= max_applies:
                 print(f"🏁 Đạt hạn mức {max_applies} việc làm cho ca hiện tại. Kết thúc phiên.")
@@ -411,17 +582,29 @@ def run_applier(max_applies=30, dry_run=False, use_cdp=False):
                 }
                 save_applied_history(applied_history)
 
+            elif status in ["CLOSED", "EXPIRED"]:
+                consecutive_fails = 0
+                session_report["skipped_counts"]["expired"] += 1
+                session_report["skipped_details"].append({"url": job.get("url", ""), "title": job.get("title", ""), "reason": "Tin tuyển dụng hết hạn/đóng"})
+                now_str = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+                applied_history[job["url"]] = {
+                    "id": job.get("id"),
+                    "title": job.get("title"),
+                    "company": job.get("company"),
+                    "url": job["url"],
+                    "applied_at": now_str,
+                    "status": "EXPIRED_OR_CLOSED",
+                    "source": "careerviet"
+                }
+                save_applied_history(applied_history)
+
             else:
                 consecutive_fails += 1
-                if status in ["CLOSED", "EXPIRED"]:
-                    session_report["skipped_counts"]["expired"] += 1
-                    session_report["skipped_details"].append({"url": job.get("url", ""), "title": job.get("title", ""), "reason": "Tin tuyển dụng hết hạn/đóng"})
-                else:
-                    session_report["skipped_counts"]["errors"] += 1
-                    session_report["skipped_details"].append({"url": job.get("url", ""), "title": job.get("title", ""), "reason": status or "Lỗi nộp đơn"})
+                session_report["skipped_counts"]["errors"] += 1
+                session_report["skipped_details"].append({"url": job.get("url", ""), "title": job.get("title", ""), "reason": status or "Lỗi nộp đơn"})
 
-                if consecutive_fails >= 5:
-                    print("🛑 Circuit breaker: Đạt 5 lần thất bại liên tiếp. Tạm dừng để bảo vệ tài khoản.")
+                if status == "AUTH_EXPIRED" or consecutive_fails >= 5:
+                    print("🛑 Circuit breaker: Lỗi xác thực hoặc đạt 5 lần thất bại liên tiếp. Tạm dừng để bảo vệ tài khoản.")
                     break
 
         page.close()

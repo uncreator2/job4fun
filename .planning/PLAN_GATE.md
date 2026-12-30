@@ -1,28 +1,22 @@
 # Plan Verification Gate
 
-- **Task**: Fix Playwright Headless Shell Missing Binary in GitHub Actions Runners (ATT-022)
-- **Certainty Tier**: `T1-VERIFIED-STANDARD`
-- **Spike / Evidence Status**: `PROVEN`
-  - Downloaded and analyzed full job log for Run #66 (`116020338130`):
-    `playwright._impl._errors.Error: BrowserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell`
-  - Root cause identified: GitHub Actions cache restored an older `~/.cache/ms-playwright` directory. Because `cache-hit == 'true'`, the workflow executed `playwright install-deps chromium` (apt dependencies only) instead of `playwright install --with-deps chromium`. The updated Playwright package from PyPI required `chromium_headless_shell-1248`, which was missing from the cache.
-  - Solution: Remove the conditional check and ensure `playwright install --with-deps chromium` is always invoked across all workflow definitions (`multi_platform_pipeline.yml`, `debug_parallel_pipeline.yml`, `test_site.yml`).
-- **Host Profile Status**: `PROVEN` (`.planning/HOST_PROFILE.md`)
-- **Ledger Status**: `ATTEMPTS.md` to be updated with `ATT-022`.
+- **Task**: Repair Auto-Appliers (`DEF-002` VietnamWorks, `DEF-003` CareerViet, `DEF-004` TopCV/Vieclam24h) & Clean False-Positive History Ledgers *(CareerLink Phase 2 remains BLOCKED pending CareerLink credentials/cookies)*
+- **Certainty Tier**:
+  - `vietnamworks/vnw_applier.py` modal `.vnw-popup-content`, inner `div[tabindex="0"]` privacy toggle, & verified `SUBMITTED`: `T2-WEB-GROUNDED` (`PROVEN`)
+  - `careerviet/cv_applier.py` `#submit_login` auth, `CAREERVIET_ENV`/`env.txt` fallback, guest CAPTCHA guard, & verified `APPLIED_OK`: `T2-WEB-GROUNDED` (`PROVEN`)
+  - `topcv/topcv_applier.py` & `vieclam24h/v24h_applier.py` post-submit confirmation tightening: `T1-VERIFIED-STANDARD` (`PROVEN`)
+- **Spike / Evidence Status**: `PROVEN` (all reproduction spikes executed 2026-12-29 against live portals; see `.planning/ATTEMPTS.md` `ATT-045`)
+  - **VNW**: Captured `.planning/spikes/vnw_debug_1.png` & `vnw_debug_2.png`; confirmed modal root `.vnw-popup-content` lacks `role="dialog"`, confirmed `chk[1]` (`Tôi đồng ý với Quy định bảo mật`) toggles `data-check-state` `"none" -> "checked"` only via inner `div[tabindex="0"]`.
+  - **CareerViet**: Confirmed `POST /api/auth/jobseekers/login` -> `200 {"success":true}` via `#submit_login` (`task-11248`), captured `.planning/spikes/cv_apply_debug.png` showing authenticated `CVProfile` form, and extracted `22759-0844f596450f1bda.js` `applyJob` handler.
+- **Host Profile Status**: `PROVEN` (`.planning/HOST_PROFILE.md`, `SAME-CONTEXT REVIEW`)
+- **Ledger Status**: `.planning/DEFECTS.md`, `.planning/ATTEMPTS.md`
 
 ## Evaluation Criteria
-1. Workflows always execute `playwright install --with-deps chromium`.
-2. PyYAML validates syntax across all workflow files.
-3. Test dispatch run confirms browser launches cleanly without `Executable doesn't exist`.
+1. `vietnamworks/vnw_applier.py`: Opens `.vnw-popup-content` deterministically, toggles `[data-check-state]` inner `div[tabindex]` and asserts `data-check-state == "checked"`, verifies submit button enabled + API/modal-close/applied-badge confirmation before returning `"SUBMITTED"`.
+2. `careerviet/cv_applier.py`: Verifies authentication on `mykiemviec/jobapplied` and logs in cleanly via `CAREERVIET_ENV`/`env.txt` + `#submit_login` when expired; rejects guest CAPTCHA form; requires HTTP 200/201 / non-login redirect + no error dialog / `"đã"` button before returning `"APPLIED_OK"`.
+3. `topcv/topcv_applier.py` & `vieclam24h/v24h_applier.py`: Eliminates unconditional false-positive fallback when modal fails or shows errors while keeping existing working submit flows intact.
+4. `vietnamworks/applied_jobs_history.*` and `careerviet/applied_jobs_history.*`: Reconciled cleanly against live portal histories (`viec-lam-cua-toi` and `mykiemviec/jobapplied`) so unsubmitted false positives are removed and re-queued.
+5. Dry-run live end-to-end validation (`--dry-run`) passes cleanly across all repaired appliers with zero crashes or regressions.
 
 ## Decision
-**Decision: GO**
-
-## Verification Outcome
-- **Run #68 (`38692124119`)**: Completed 100% SUCCESS across all 4 sequential runners (CV -> V24H -> VNW -> TopCV).
-- **Execution Evidence**:
-  - CareerViet: 4/4 applied (`f2e0ba5`)
-  - Vieclam24h: 5/6 applied (`596056d`)
-  - VietnamWorks: 16/22 applied (`c1f64a8`)
-  - TopCV: 30 applied, reached max batch quota (`72fc726`)
-  - Total: **55 real managerial jobs applied**. Missing browser executable error completely eradicated.
+**Decision: GO** (Applier Repair `DEF-002`, `DEF-003`, `DEF-004` + ledger reconciliation; CareerLink Phase 2 remains **HOLD/BLOCKED** pending user credentials/cookies)

@@ -571,6 +571,14 @@ def apply_single_job(page, job, dry_run=False):
             page.screenshot(path=limit_shot)
             return {"status": "DAILY_LIMIT_REACHED", "submitted": False, "reason": limit_msg, "proof": limit_shot}
 
+        # Guard against silent validation/submission failure (submit button still visible or error toast)
+        still_open_submit = page.locator('button:has-text("Nộp hồ sơ ngay")')
+        if still_open_submit.count() > 0 and still_open_submit.last.is_visible():
+            print("❌ Nút 'Nộp hồ sơ ngay' vẫn hiển thị sau khi bấm nộp — có thể thiếu trường bắt buộc hoặc lỗi gửi đơn.")
+            err_shot = os.path.join(ERRORS_DIR, f"v24h_unverified_submit_{job_id}.png")
+            page.screenshot(path=err_shot)
+            return {"status": "SUBMIT_UNVERIFIED", "submitted": False, "reason": "Submit button still visible", "proof": err_shot}
+
         # Dismiss success modal/toast if open so it does not interfere with future page state
         try:
             close_btn = page.locator('.svicon-close, [data-test-id*="close"], button:has-text("Đóng"), button:has-text("Hoàn tất")').first
