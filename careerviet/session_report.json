@@ -1,291 +1,82 @@
 {
   "platform": "CareerViet",
-  "timestamp": "2026-12-31T07:58:05.531486",
+  "timestamp": "2026-12-31T14:45:49.959143",
   "todo_count": 60,
-  "applied_count": 14,
+  "applied_count": 10,
   "applied_jobs": [
     {
-      "title": "Phó Phòng Kinh Doanh",
-      "company": "Tập Đoàn An Phát Holdings",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/pho-phong-kinh-doanh.35C8DD54.html",
+      "title": "Trưởng Phòng Kinh Doanh Thiết Bị Điện Công Nghiệp",
+      "company": "SANAKY MIỀN BẮC",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-thiet-bi-dien-cong-nghiep.35C8DA28.html",
       "status": "APPLIED_OK"
     },
     {
-      "title": "Trưởng, Phó Phòng Kinh Doanh",
-      "company": "CÔNG TY CỔ PHẦN TƯ VẤN XÂY DỰNG VÀ THƯƠNG MẠI TQT",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-pho-phong-kinh-doanh.35C8D2ED.html",
+      "title": "Sales Director (Oncology)",
+      "company": "Bảo mật",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/sales-director-oncology.35C8B64A.html",
       "status": "APPLIED_OK"
     },
     {
-      "title": "TRƯỞNG PHÒNG KINH DOANH",
-      "company": "HR Vietnam’s ESS Client",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh.35C8D645.html",
+      "title": "Trưởng phòng kinh doanh",
+      "company": "Công ty Cổ phần Masscom Việt Nam",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh.35C8B4FF.html",
       "status": "APPLIED_OK"
     },
     {
-      "title": "Trưởng phòng Kinh doanh Hàng hóa phái sinh",
-      "company": "CÔNG TY CỔ PHẦN ĐẦU TƯ FIREANT",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-hang-hoa-phai-sinh.35C8D3FB.html",
+      "title": "Recruitment & Training Supervisor",
+      "company": "Công ty TNHH Olam Việt Nam",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/recruitment-training-supervisor.35C8A766.html",
       "status": "APPLIED_OK"
     },
     {
-      "title": "Trưởng Phòng Kinh Doanh (Sales Manager)",
-      "company": "Nhất Tín Logistics",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-sales-manager.35C8D0D0.html",
+      "title": "Giám sát sản xuất",
+      "company": "Công ty TNHH Olam Việt Nam",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-sat-san-xuat.35C8AA68.html",
       "status": "APPLIED_OK"
     },
     {
-      "title": "Giám Đốc Kinh Doanh (Tiếng Trung - LCB 45tr)",
-      "company": "CIG SCI-TECH COMPANY LIMITED",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-kinh-doanh-tieng-trung-lcb-45tr.35C8D09A.html",
+      "title": "134730 - Sales & Marketing Manager - Real Estate",
+      "company": "RGF HR Agent Vietnam Co., LTD",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/134730-sales-marketing-manager-real-estate.35C8A474.html",
       "status": "APPLIED_OK"
     },
     {
-      "title": "Giám Đốc Kinh Doanh - CN Hà Nội",
-      "company": "Nhất Tín Logistics",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-kinh-doanh-cn-ha-noi.35C8D0D9.html",
+      "title": "Trưởng phòng Kinh doanh - Khu vực Hà Nội, Ninh Bình, Nghệ An",
+      "company": "Tổng Công ty Cổ phần Bảo hiểm Ngân hàng Đầu tư và Phát triển Việt Nam (BIC)",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-khu-vuc-ha-noi-ninh-binh-nghe-an.35C8A392.html",
       "status": "APPLIED_OK"
     },
     {
-      "title": "Trưởng phòng Phát triển Kinh doanh và Marketing",
-      "company": "Công ty TNHH Thực Phẩm Sạch Thương Mại T&P",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-phat-trien-kinh-doanh-va-marketing.35C8CFCD.html",
+      "title": "Trưởng nhóm Kinh doanh Ngành Truyền Thông Quảng Cáo Thang Máy (Sales Team Leader)",
+      "company": "CÔNG TY TNHH FOCUS MEDIA (VIỆT NAM)",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-nhom-kinh-doanh-nganh-truyen-thong-quang-cao-thang-may-sales-team-leader.35C8A3C1.html",
       "status": "APPLIED_OK"
     },
     {
-      "title": "Giám Đốc Kinh Doanh Toàn Quốc",
-      "company": "Công ty TNHH Thực Phẩm Sạch Thương Mại T&P",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-kinh-doanh-toan-quoc.35C8CFC0.html",
+      "title": "Manager Technical Operations",
+      "company": "Công ty TNHH Olam Việt Nam",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/manager-technical-operations.35C8A33B.html",
       "status": "APPLIED_OK"
     },
     {
-      "title": "Trưởng Phòng Kinh Doanh B2B (Sales Manager)",
-      "company": "Long Hải Securitas",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-b2b-sales-manager.35C8C2CA.html",
-      "status": "APPLIED_OK"
-    },
-    {
-      "title": "Trưởng Phòng Kinh Doanh",
-      "company": "CÔNG TY CỔ PHẦN QUỐC TẾ AEMG",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh.35C8BD0B.html",
-      "status": "APPLIED_OK"
-    },
-    {
-      "title": "TRƯỞNG PHÒNG KINH DOANH FDI BĐS CÔNG NGHIỆP",
-      "company": "CÔNG TY CỔ PHẦN ĐẦU TƯ MAI VIỆT INDUSTRIAL",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-fdi-bds-cong-nghiep.35C8B8AA.html",
-      "status": "APPLIED_OK"
-    },
-    {
-      "title": "Trưởng phòng Kinh doanh & Phát triển thị trường",
-      "company": "CÔNG TY CỔ PHẦN ĐIỆN CƠ THỐNG NHẤT",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-phat-trien-thi-truong.35C8B6EF.html",
-      "status": "APPLIED_OK"
-    },
-    {
-      "title": "Trưởng Phòng Kinh Doanh (Mảng Logistics)",
-      "company": "Nhất Tín Logistics",
-      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-mang-logistics.35C8B54A.html",
+      "title": "GIÁM ĐỐC CÔNG TY BẢO HIỂM MIC THÀNH ĐÔ(MỚI)",
+      "company": "Tổng Công ty Cổ phần Bảo hiểm Quân đội (MIC)",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-cong-ty-bao-hiem-mic-thanh-do.35C898BC.html",
       "status": "APPLIED_OK"
     }
   ],
   "skipped_counts": {
-    "already_applied": 3,
-    "expired": 38,
+    "already_applied": 0,
+    "expired": 48,
     "cf_blocked": 0,
     "daily_limit": 0,
-    "errors": 5
+    "errors": 2
   },
   "skipped_details": [
-    {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/territory-sales-assistant-manager.35C9110D.html",
-      "title": "Territory Sales Assistant Manager",
-      "reason": "Đã ứng tuyển trước đó"
-    },
-    {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-cao-cap-quan-he-khach-hang-srm-trung-tam-fdi-hn-hcm-id2196.35C8C163.html",
-      "title": "Giám Đốc Cao Cấp Quan Hệ Khách Hàng (SRM) - Trung Tâm FDI - HN, HCM - ID2196",
-      "reason": "Đã ứng tuyển trước đó"
-    },
-    {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/pho-tong-giam-doc.35C8DD66.html",
-      "title": "Phó Tổng Giám Đốc",
-      "reason": "Tin tuyển dụng hết hạn/đóng"
-    },
-    {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-van-hanh.35C8DCA9.html",
-      "title": "Giám đốc Vận hành",
-      "reason": "Tin tuyển dụng hết hạn/đóng"
-    },
-    {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/business-development-manager.35C89EA2.html",
-      "title": "Business Development Manager",
-      "reason": "Tin tuyển dụng hết hạn/đóng"
-    },
-    {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-tools-va-dao-cu-may-cnc.35C8DD9A.html",
-      "title": "Trưởng Phòng Kinh Doanh Tools Và Dao Cụ Máy CNC",
-      "reason": "Tin tuyển dụng hết hạn/đóng"
-    },
-    {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-kinh-doanh-b2b.35C8DE53.html",
-      "title": "Giám đốc Kinh doanh B2B",
-      "reason": "Tin tuyển dụng hết hạn/đóng"
-    },
-    {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/sale-director-ha-noi.35C8DE43.html",
-      "title": "Sale Director - Hà Nội",
-      "reason": "Tin tuyển dụng hết hạn/đóng"
-    },
-    {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/quan-ly-khu-vuc-he-thong-sieu-thi.35C8DC37.html",
-      "title": "Quản Lý Khu Vực (Hệ Thống Siêu Thị)",
-      "reason": "Tin tuyển dụng hết hạn/đóng"
-    },
-    {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-tool-dao-cu-may-cnc.35C8DBD3.html",
-      "title": "Trưởng Phòng Kinh Doanh Tool Dao Cụ Máy CNC",
-      "reason": "Tin tuyển dụng hết hạn/đóng"
-    },
-    {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-bat-dong-san-luong-up-to-40tr.35C8DB83.html",
-      "title": "Trưởng phòng Kinh doanh Bất Động Sản ( Lương up to 40tr)",
-      "reason": "Tin tuyển dụng hết hạn/đóng"
-    },
-    {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-thiet-bi-dien-cong-nghiep.35C8DA28.html",
-      "title": "Trưởng Phòng Kinh Doanh Thiết Bị Điện Công Nghiệp",
-      "reason": "FAILED"
-    },
-    {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-mua-hang.35C8D8D8.html",
-      "title": "Trưởng phòng kinh doanh & mua hàng",
-      "reason": "Tin tuyển dụng hết hạn/đóng"
-    },
-    {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-kinh-doanh-nganh-hang-gia-dung-kenh-mt.35C8D829.html",
-      "title": "Giám Đốc Kinh Doanh Ngành Hàng Gia Dụng (Kênh MT)",
-      "reason": "Tin tuyển dụng hết hạn/đóng"
-    },
-    {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-du-an-b2b-nganh-vat-lieu.35C8D613.html",
-      "title": "TRƯỞNG PHÒNG KINH DOANH DỰ ÁN B2B - NGÀNH VẬT LIỆU",
-      "reason": "Tin tuyển dụng hết hạn/đóng"
-    },
-    {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-sat-kinh-doanh-khu-vuc.35C8D660.html",
-      "title": "Giám Sát Kinh Doanh Khu Vực",
-      "reason": "Tin tuyển dụng hết hạn/đóng"
-    },
-    {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-ban-le.35C8D4C8.html",
-      "title": "Trưởng phòng Kinh doanh bán lẻ",
-      "reason": "Tin tuyển dụng hết hạn/đóng"
-    },
-    {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/quan-ly-kinh-doanh-kenh-mt-nganh-dien-lanh-va-may-loc-nuoc.35C8B3DA.html",
-      "title": "Quản Lý Kinh Doanh Kênh MT (Ngành Điện Lạnh và Máy Lọc Nước)",
-      "reason": "Tin tuyển dụng hết hạn/đóng"
-    },
-    {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/quan-ly-kinh-doanh-vung-bancassurance-timeshare.35C8D42F.html",
-      "title": "Quản Lý Kinh Doanh Vùng (Bancassurance / Timeshare)",
-      "reason": "Tin tuyển dụng hết hạn/đóng"
-    },
-    {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/sales-manager-modern-trade-channel-fmcg.35C8D088.html",
-      "title": "Sales Manager (Modern Trade Channel - FMCG)",
-      "reason": "Tin tuyển dụng hết hạn/đóng"
-    },
-    {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/ha-noi-quan-ly-kinh-doanh-vin-new-horizon.35C8D162.html",
-      "title": "[Hà Nội] - Quản lý Kinh doanh Vin New Horizon",
-      "reason": "Tin tuyển dụng hết hạn/đóng"
-    },
-    {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-thanh-thao-tieng-anh.35C8CF42.html",
-      "title": "Trưởng phòng Kinh doanh (Thành thạo tiếng Anh)",
-      "reason": "Đã ứng tuyển trước đó"
-    },
-    {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-bia-hoi.35C8CC1F.html",
-      "title": "Trưởng phòng Kinh doanh Bia hơi",
-      "reason": "Tin tuyển dụng hết hạn/đóng"
-    },
-    {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh.35C8CCF7.html",
-      "title": "TRƯỞNG PHÒNG KINH DOANH",
-      "reason": "Tin tuyển dụng hết hạn/đóng"
-    },
-    {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/pho-phong-marketing.35C8CC29.html",
-      "title": "Phó phòng Marketing",
-      "reason": "Tin tuyển dụng hết hạn/đóng"
-    },
-    {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/pho-phong-marketing.35C8CC37.html",
-      "title": "Phó phòng Marketing",
-      "reason": "Tin tuyển dụng hết hạn/đóng"
-    },
-    {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-phat-trien-thi-truong-mien-bac.35C8CA74.html",
-      "title": "TRƯỞNG PHÒNG PHÁT TRIỂN THỊ TRƯỜNG - MIỀN BẮC",
-      "reason": "Tin tuyển dụng hết hạn/đóng"
-    },
-    {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/senior-sales-manager.35C8C8CC.html",
-      "title": "Senior Sales Manager",
-      "reason": "Tin tuyển dụng hết hạn/đóng"
-    },
-    {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/hn_pho-phong-kinh-doanh-thu-nhap-canh-tranh.35C8C692.html",
-      "title": "HN_PHÓ PHÒNG KINH DOANH (thu nhập cạnh tranh)",
-      "reason": "Tin tuyển dụng hết hạn/đóng"
-    },
-    {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh.35C8C666.html",
-      "title": "Trưởng Phòng Kinh Doanh",
-      "reason": "Tin tuyển dụng hết hạn/đóng"
-    },
-    {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/pho-tong-giam-doc-kinh-doanh.35C8C545.html",
-      "title": "Phó Tổng Giám đốc Kinh doanh",
-      "reason": "Tin tuyển dụng hết hạn/đóng"
-    },
-    {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/ha-noi-pho-tong-giam-doc-kinh-doanh.35C6540E.html",
-      "title": "Hà Nội - Phó Tổng Giám đốc Kinh doanh",
-      "reason": "Tin tuyển dụng hết hạn/đóng"
-    },
-    {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-tttm-van-phong.35C8BFC8.html",
-      "title": "Trưởng Phòng Kinh Doanh (TTTM & Văn Phòng)",
-      "reason": "Tin tuyển dụng hết hạn/đóng"
-    },
-    {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-nhom-kinh-doanh-mang-truyen-thong-quang-cao.35C88004.html",
-      "title": "Trưởng Nhóm Kinh Doanh Mảng Truyền Thông Quảng Cáo",
-      "reason": "Tin tuyển dụng hết hạn/đóng"
-    },
-    {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/trade-marketing-manager-retail-gt-mt.35C8BD86.html",
-      "title": "Trade Marketing Manager (Retail GT & MT)",
-      "reason": "Tin tuyển dụng hết hạn/đóng"
-    },
     {
       "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-quoc-te.35C8BC34.html",
       "title": "TRƯỞNG PHÒNG KINH DOANH QUỐC TẾ",
       "reason": "FAILED"
-    },
-    {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh.35C8BC2B.html",
-      "title": "Trưởng Phòng Kinh Doanh",
-      "reason": "Tin tuyển dụng hết hạn/đóng"
-    },
-    {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-dich-vu.35C8BAA3.html",
-      "title": "Trưởng phòng kinh doanh dịch vụ",
-      "reason": "Tin tuyển dụng hết hạn/đóng"
     },
     {
       "url": "https://careerviet.vn/vi/tim-viec-lam/134876-sales-manager-ink.35C8B8D1.html",
@@ -293,38 +84,243 @@
       "reason": "FAILED"
     },
     {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/pho-giam-doc-kinh-doanh.35C8B879.html",
-      "title": "Phó Giám đốc Kinh doanh",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-kenh-online.35C89B92.html",
+      "title": "Trưởng Phòng Kinh Doanh Kênh Online",
       "reason": "Tin tuyển dụng hết hạn/đóng"
     },
     {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-kinh-doanh-fdi-bds-cong-nghiep.35C8B904.html",
-      "title": "GIÁM ĐỐC KINH DOANH FDI BĐS CÔNG NGHIỆP",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-ban-le.35C8B32A.html",
+      "title": "TRƯỞNG PHÒNG KINH DOANH BÁN LẺ",
       "reason": "Tin tuyển dụng hết hạn/đóng"
     },
     {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-bds.35C8B7B9.html",
-      "title": "Trưởng phòng kinh doanh BĐS",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/quan-ly-van-hanh-kinh-doanh-som.35C8B228.html",
+      "title": "Quản lý vận hành kinh doanh (SOM)",
       "reason": "Tin tuyển dụng hết hạn/đóng"
     },
     {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/sales-director-oncology.35C8B64A.html",
-      "title": "Sales Director (Oncology)",
-      "reason": "FAILED"
-    },
-    {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh.35C8B4DF.html",
-      "title": "Trưởng phòng Kinh doanh",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-thuc-pham.35C8AD98.html",
+      "title": "Trưởng Phòng Kinh Doanh Thực Phẩm",
       "reason": "Tin tuyển dụng hết hạn/đóng"
     },
     {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh.35C8B4FF.html",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/commercial-director.35C89F1E.html",
+      "title": "Commercial Director",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-kinh-doanh-chuoi-vinwonders-vinpearl-golf.35C8A588.html",
+      "title": "Giám đốc Kinh doanh (Chuỗi VinWonders/ Vinpearl Golf)",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-kinh-doanh-b2b.35C8AB28.html",
+      "title": "Giám đốc Kinh doanh B2B",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/asm-giam-doc-kinh-doanh-vung-thu-do.35C8A5A0.html",
+      "title": "ASM - Giám Đốc Kinh Doanh Vùng Thủ Đô",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-kinh-doanh-mt-mien-bac.35C8ABE8.html",
+      "title": "Giám đốc kinh doanh MT miền Bắc",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/operations-manager-quan-ly-van-hanh.35C8A9AB.html",
+      "title": "Operations Manager / Quản Lý Vận Hành",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-sat-kho.35C8AACD.html",
+      "title": "Giám sát kho",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/ke-toan-truong.35C8A67A.html",
+      "title": "Kế Toán Trưởng",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-sat-hse.35C86C76.html",
+      "title": "Giám sát HSE",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/quality-manager.35C88A63.html",
+      "title": "Quality Manager",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-kinh-doanh-noi-dia.35C8A3E4.html",
+      "title": "Giám Đốc Kinh Doanh Nội Địa",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-ban-hang-b2b-vat-lieu-noi-that.35C89F94.html",
+      "title": "TRƯỞNG PHÒNG BÁN HÀNG B2B - VẬT LIỆU NỘI THẤT",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-du-an-b2b-nganh-vat-lieu.35C89F93.html",
+      "title": "TRƯỞNG PHÒNG KINH DOANH DỰ ÁN B2B - NGÀNH VẬT LIỆU",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-subscription.35C89D85.html",
+      "title": "Trưởng phòng kinh doanh Subscription",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh.35C89F0F.html",
+      "title": "TRƯỞNG PHÒNG KINH DOANH",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/strategic-sourcing-commodity-leader-leads-category-leader.35C8694D.html",
+      "title": "Strategic Sourcing Commodity Leader (Leads Category Leader)",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-phat-trien-san-pham-phi-tin-dung-trung-tam-phat-trien-san-pham-khoi-ngan-hang-doanh-nghiep.35C8306E.html",
+      "title": "Trưởng phòng Phát triển Sản phẩm Phi tín dụng – Trung tâm Phát triển sản Phẩm – Khối Ngân hàng Doanh nghiệp",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/quality-engineer-ky-su-quan-ly-chat-luong-nganh-dien-tu-co-xe-dua-don-tu-tp-ho-chi-minh.35C86B47.html",
+      "title": "Quality Engineer / Kỹ Sư Quản Lý Chất Lượng ngành điện tử (Có xe đưa đón từ TP. Hồ Chí Minh)",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/ke-toan-truong-lam-viec-tai-q-7.35C8882B.html",
+      "title": "Kế toán trưởng  ( Làm việc tại Q.7 )",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/quan-ly-kinh-doanh-vung-kenh-gt.35C86A79.html",
+      "title": "Quản lý kinh doanh vùng kênh GT",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/giam-doc-cong-ty-bao-hiem-mic-thanh-do.35C87B4F.html",
+      "title": "GIÁM ĐỐC CÔNG TY BẢO HIỂM MIC THÀNH ĐÔ",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-hanh-chinh-nhan-su.35C87376.html",
+      "title": "TRƯỞNG PHÒNG HÀNH CHÍNH NHÂN SỰ",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-bac-a-bank-kv-ha-noi.35C83885.html",
+      "title": "Trưởng Phòng Kinh doanh - [BAC A BANK - KV Hà Nội]",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-tool-dao-cu-may-cnc.35C885EB.html",
+      "title": "Trưởng Phòng Kinh Doanh Tool Dao Cụ Máy CNC",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-thiet-bi-y-te.35C80EA6.html",
+      "title": "Trưởng Phòng Kinh Doanh Thiết Bị Y Tế",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-hang-hoa-phai-sinh.35C8273A.html",
+      "title": "Trưởng phòng Kinh doanh Hàng hóa phái sinh",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-kenh-online-tmdt.35C83122.html",
+      "title": "TRƯỞNG PHÒNG KINH DOANH KÊNH ONLINE (TMDT)",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-b2c.35C81747.html",
+      "title": "Trưởng phòng kinh doanh B2C",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-du-an-mang-den.35C802BD.html",
+      "title": "Trưởng phòng kinh doanh dự án - mảng đèn",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-marketing-mang-sach.35C85ADD.html",
+      "title": "Trưởng Phòng Kinh Doanh & Marketing (Mảng Sách)",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-sl-01.35C7FAD1.html",
+      "title": "Trưởng Phòng Kinh Doanh (SL: 01)",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-bia-hoi.35C884F2.html",
+      "title": "Trưởng phòng Kinh doanh Bia hơi",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-kenh-offline.35C86121.html",
+      "title": "Trưởng Phòng Kinh Doanh Kênh Offline",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-ban-le.35C8952B.html",
+      "title": "Trưởng phòng Kinh doanh bán lẻ",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-loc-tong.35C88ECC.html",
+      "title": "Trưởng phòng Kinh doanh - Lọc tổng",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-quoc-te.35C7FC0F.html",
+      "title": "TRƯỞNG PHÒNG KINH DOANH QUỐC TẾ",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-oem-odm.35C8993A.html",
+      "title": "TRƯỞNG PHÒNG KINH DOANH OEM/ODM(MỚI)",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh-online.35C88F39.html",
+      "title": "Trưởng phòng Kinh doanh Online",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh.35C83FD7.html",
+      "title": "Trưởng Phòng Kinh Doanh",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh.35C873DB.html",
+      "title": "Trưởng Phòng Kinh Doanh",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh.35C885E8.html",
+      "title": "TRƯỞNG PHÒNG KINH DOANH",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh.35C86CAF.html",
+      "title": "TRƯỞNG PHÒNG KINH DOANH",
+      "reason": "Tin tuyển dụng hết hạn/đóng"
+    },
+    {
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh.35C8739B.html",
       "title": "Trưởng phòng kinh doanh",
-      "reason": "FAILED"
+      "reason": "Tin tuyển dụng hết hạn/đóng"
     },
     {
-      "url": "https://careerviet.vn/vi/tim-viec-lam/pho-phong-kinh-doanh-ban-le.35C8B32C.html",
-      "title": "PHÓ PHÒNG KINH DOANH BÁN LẺ",
+      "url": "https://careerviet.vn/vi/tim-viec-lam/truong-phong-kinh-doanh.35C7EE55.html",
+      "title": "Trưởng Phòng Kinh Doanh",
       "reason": "Tin tuyển dụng hết hạn/đóng"
     }
   ]
