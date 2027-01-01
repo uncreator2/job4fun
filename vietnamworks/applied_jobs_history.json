@@ -13084,5 +13084,195 @@
     "applied_at": "2027-01-01T15:35:38.591362",
     "status": "EXPIRED_OR_CLOSED",
     "reason": "Redirected"
+  },
+  {
+    "url": "https://www.vietnamworks.com/chuyen-vien-kinh-doanh-giai-phap-1798086725428329370-2145527-jv",
+    "status": "ALREADY_APPLIED_PORTAL",
+    "synced_at": "2027-01-01T17:47:42.665768"
+  },
+  {
+    "url": "https://www.vietnamworks.com/regional-branding-communication-manager-2148543-jv",
+    "status": "ALREADY_APPLIED_PORTAL",
+    "synced_at": "2027-01-01T17:47:42.665781"
+  },
+  {
+    "url": "https://www.vietnamworks.com/sales-director-giam-doc-kinh-doanh-2148970-jv",
+    "status": "ALREADY_APPLIED_PORTAL",
+    "synced_at": "2027-01-01T17:47:42.665783"
+  },
+  {
+    "url": "https://www.vietnamworks.com/lao-lead-infrastructure-cloud-engineer-good-english-2148297-jv",
+    "status": "ALREADY_APPLIED_PORTAL",
+    "synced_at": "2027-01-01T17:47:42.665784"
+  },
+  {
+    "url": "https://www.vietnamworks.com/remote-performance-marketing-2147938-jv",
+    "status": "ALREADY_APPLIED_PORTAL",
+    "synced_at": "2027-01-01T17:47:42.665785"
+  },
+  {
+    "url": "https://www.vietnamworks.com/nhan-vien-tiep-thi-ban-hang-hn-marketing-staff-pre-sales-1797579501179681263-2144009-jv",
+    "status": "ALREADY_APPLIED_PORTAL",
+    "synced_at": "2027-01-01T17:47:42.665786"
+  },
+  {
+    "url": "https://www.vietnamworks.com/chuyen-vien-kinh-doanh-tin-dung-so-digital-credit-business-specialist-khoi-ngan-hang-so-2026td454874-1796808000959234658-2140054-jv",
+    "status": "ALREADY_APPLIED_PORTAL",
+    "synced_at": "2027-01-01T17:47:42.665787"
+  },
+  {
+    "url": "https://www.vietnamworks.com/chuyen-vien-phat-trien-thi-truong-khoi-khach-hang-ca-nhan-chi-nhanh-lieu-giai-1797581547013958014-2144029-jv",
+    "status": "ALREADY_APPLIED_PORTAL",
+    "synced_at": "2027-01-01T17:47:42.665788"
+  },
+  {
+    "url": "https://www.vietnamworks.com/business-development-specialist-joining-date-after-tet-holiday-1797389059056226050-2142663-jv",
+    "status": "ALREADY_APPLIED_PORTAL",
+    "synced_at": "2027-01-01T17:47:42.665788"
+  },
+  {
+    "url": "https://www.vietnamworks.com/nhan-vien-kinh-doanh-b2b-nganh-son-thu-nhap-cao-kcc-han-quoc-1798103790540349177-2145549-jv",
+    "status": "ALREADY_APPLIED_PORTAL",
+    "synced_at": "2027-01-01T17:47:42.665789"
+  },
+  {
+    "id": "",
+    "title": "NHÂN VIÊN KINH DOANH/ DƯỢC SĨ TƯ VẤN LÀM VIỆC TẠI VĂN PHÒNG - LƯƠNG CỨNG 12- 15 TRIỆU - THU NHẬP TRUNG BÌNH 20 - 60 TRIỆU",
+    "company": "",
+    "salary": "",
+    "url": "https://www.vietnamworks.com/nhan-vien-kinh-doanh-duoc-si-tu-van-lam-viec-tai-van-phong-luong-cung-12-15-trieu-thu-nhap-trung-binh-20-60-trieu-2144846-jv#",
+    "applied_at": "2027-01-01T17:49:36.703108",
+    "status": "SUBMITTED",
+    "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798825757.png"
+  },
+  {
+    "id": "",
+    "title": "Quản lý Khách hàng - Thu nhập hấp dẫn",
+    "company": "",
+    "salary": "",
+    "url": "https://www.vietnamworks.com/quan-ly-khach-hang-thu-nhap-hap-dan-1796711018821672318-2137796-jv#",
+    "applied_at": "2027-01-01T17:50:33.239211",
+    "status": "EXPIRED_OR_CLOSED",
+    "reason": "Redirected"
+  },
+  {
+    "id": "",
+    "title": "[Tuyển Gấp] Nhân Viên Kinh Doanh B2B/ Sales Engineer (Lương Cứng Upto 25 Triệu + Hoa Hồng Không Giới Hạn) - Chấp Nhận Sinh Viên Mới Ra Trường",
+    "company": "",
+    "salary": "",
+    "url": "https://www.vietnamworks.com/tuyen-gap-nhan-vien-kinh-doanh-b2b-sales-engineer-luong-cung-upto-25-trieu-hoa-hong-khong-gioi-han-chap-nhan-sinh-vien-moi-ra-truong-1798185553515746953-2145994-jv#",
+    "applied_at": "2027-01-01T17:50:53.979199",
+    "status": "SUBMITTED",
+    "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798825835.png"
+  },
+  {
+    "id": "",
+    "title": "Export Sales/ Nhân Viên Kinh Doanh Xuất Khẩu (Thu Nhập Trung Bình 30 Triệu/ Tháng))",
+    "company": "",
+    "salary": "",
+    "url": "https://www.vietnamworks.com/export-sales-nhan-vien-kinh-doanh-xuat-khau-thu-nhap-trung-binh-30-trieu-thang-1797416586639176014-2143261-jv#",
+    "applied_at": "2027-01-01T17:51:22.693296",
+    "status": "SUBMITTED",
+    "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798825863.png"
+  },
+  {
+    "id": "",
+    "title": "Chuyên viên Kinh doanh Quốc tế (Export Sales Executive)",
+    "company": "",
+    "salary": "",
+    "url": "https://www.vietnamworks.com/chuyen-vien-kinh-doanh-quoc-te-export-sales-executive-2141346-jv#",
+    "applied_at": "2027-01-01T17:52:10.094045",
+    "status": "SUBMITTED",
+    "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798825910.png"
+  },
+  {
+    "id": "",
+    "title": "[Working in Laos] Senior Full-Stack Developer Call Center & Communications",
+    "company": "Navigos Search's Client",
+    "salary": "Thương lượng",
+    "url": "https://www.vietnamworks.com/working-in-laos-senior-full-stack-developer-call-center-andamp-communications-2146803-jv#",
+    "applied_at": "2027-01-01T17:53:47.775902",
+    "status": "SUBMITTED",
+    "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798826008.png"
+  },
+  {
+    "id": "",
+    "title": "Mới Chuyên viên Nhân Sự - (Làm Việc Tại Nước Ngoài - Mozambique) - Mức Lương Từ 2.000 2.400 USD Net/tháng",
+    "company": "Viettel Mozambique (Movitel S.A)",
+    "salary": "$ 2,000-2,400 /tháng",
+    "url": "https://www.vietnamworks.com/chuyen-vien-nhan-su-lam-viec-tai-nuoc-ngoai-mozambique-muc-luong-tu-2-000-2-400-usd-net-thang-2148550-jv#",
+    "applied_at": "2027-01-01T17:54:35.266830",
+    "status": "SUBMITTED",
+    "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798826056.png"
+  },
+  {
+    "id": "",
+    "title": "Business Development Manager (Freight Forwarding)",
+    "company": "Hellmann Worldwide Logistics (Vietnam)",
+    "salary": "Thương lượng",
+    "url": "https://www.vietnamworks.com/business-development-manager-freight-forwarding-1797848364309155640-2144586-jv#",
+    "applied_at": "2027-01-01T17:55:41.664213",
+    "status": "SUBMITTED",
+    "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798826129.png"
+  },
+  {
+    "id": "",
+    "title": "Cybersecurity Sales Manager (Chinese Speaking)",
+    "company": "Navigos Search's Client",
+    "salary": "Thương lượng",
+    "url": "https://www.vietnamworks.com/cybersecurity-sales-manager-chinese-speaking-2140579-jv#",
+    "applied_at": "2027-01-01T17:57:09.460463",
+    "status": "SUBMITTED",
+    "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798826209.png"
+  },
+  {
+    "id": "",
+    "title": "Trưởng Phòng Kinh Doanh",
+    "company": "Công Ty Bảo Việt Tràng An",
+    "salary": "Thương lượng",
+    "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-1797413456027989978-2143197-jv#",
+    "applied_at": "2027-01-01T17:57:54.176069",
+    "status": "SUBMITTED",
+    "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798826254.png"
+  },
+  {
+    "id": "",
+    "title": "Influencer Marketing Thị Trường EU (Fresher - Làm Remote)",
+    "company": "Công Ty TNHH PICKDI Việt Nam",
+    "salary": "",
+    "url": "https://www.vietnamworks.com/influencer-marketing-thi-truong-eu-fresher-lam-remote-2140873-jv#",
+    "applied_at": "2027-01-01T17:59:44.320629",
+    "status": "SUBMITTED",
+    "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798826365.png"
+  },
+  {
+    "id": "",
+    "title": "Mới Partnerships Consultant - Relocation To Hong Kong",
+    "company": "Odoo HK Limited",
+    "salary": "Thương lượng",
+    "url": "https://www.vietnamworks.com/partnerships-consultant-relocation-to-hong-kong-1797417823554111481-2143284-jv#",
+    "applied_at": "2027-01-01T18:00:32.534969",
+    "status": "SUBMITTED",
+    "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798826412.png"
+  },
+  {
+    "id": "",
+    "title": "Trưởng Phòng Kinh Doanh Ngành Dược (Thu nhập 40-60tr/tháng)",
+    "company": "Công Ty Cổ Phần Dược Phẩm Tín Phong",
+    "salary": "",
+    "url": "https://www.vietnamworks.com/truong-phong-kinh-doanh-nganh-duoc-thu-nhap-40-60tr-thang-1797392033469296070-2142557-jv#",
+    "applied_at": "2027-01-01T18:02:03.188400",
+    "status": "SUBMITTED",
+    "proof": "/home/runner/work/job4fun/job4fun/vietnamworks/apply_proof_vnw_1798826504.png"
+  },
+  {
+    "id": "",
+    "title": "Mới Giám Đốc Cao Cấp Đánh Giá Và Quản Lý TSBĐ",
+    "company": "Ngân Hàng TMCP Xuất Nhập Khẩu Việt Nam (Eximbank)",
+    "salary": "Thương lượng",
+    "url": "https://www.vietnamworks.com/giam-doc-cao-cap-danh-gia-va-quan-ly-tsbd-1796035003216509063-2136871-jv#",
+    "applied_at": "2027-01-01T18:04:21.942386",
+    "status": "EXPIRED_OR_CLOSED",
+    "reason": "Redirected"
   }
 ]
