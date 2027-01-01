@@ -6262,5 +6262,67 @@
     "status": "ALREADY_APPLIED",
     "applied_at": "2026-12-29T21:01:14.722361",
     "proof": null
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/nhan-vien-kinh-doanh-lam-viec-tai-van-phong-luong-15-50-trieu-c13p210000172id201030225.html",
+    "id": "201030225",
+    "title": "Nhân Viên Kinh Doanh Làm Việc Tại Văn Phòng - Lương 15 - 50 Triệu",
+    "applied_at": "portal_sync",
+    "status": "APPLIED_PORTAL"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/giam-doc-kinh-doanh-kpp-hvac-mien-bac-c13p210000160id201032672.html",
+    "id": "201032672",
+    "title": "Giám Đốc Kinh Doanh Kpp HVAC Miền Bắc",
+    "company": "Công Ty TNHH Việt Nam Oscar Travel",
+    "salary": "30 - 60 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2027-01-01T08:21:00.879803",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201032672.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/giao-duc-dao-tao/pho-giam-doc-c32p210000160id201032016.html",
+    "id": "201032016",
+    "title": "Phó Giám Đốc",
+    "company": "CÔNG TY TNHH LUYỆN KIM 19 TRUNG QUỐC - VIỆT NAM",
+    "salary": "15 - 19 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2027-01-01T08:21:20.488869",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201032016.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/marketing/truong-phong-digital-ads-c12p210000160id201019762.html",
+    "id": "201019762",
+    "title": "Trưởng Phòng Digital Ads",
+    "company": "Công Ty Cổ Phần Bán Lẻ Kỹ Thuật Số FPT (FRT JSC)",
+    "salary": "8 - 15 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2027-01-01T08:21:37.239458",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201019762.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/senior-partnership-manager-national-heritages-c13p210000160id201031948.html",
+    "id": "201031948",
+    "title": "Senior Partnership Manager – National Heritages",
+    "company": "Công Ty Tnhh Hello Bike Viet Nam",
+    "salary": "9 - 11 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2027-01-01T08:21:56.488277",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201031948.png"
+  },
+  {
+    "url": "https://vieclam24h.vn/ban-hang-kinh-doanh/senior-partnership-manager-social-infrastructure-c13p210000160id201031989.html",
+    "id": "201031989",
+    "title": "Senior Partnership Manager - Social Infrastructure",
+    "company": "Công Ty Tnhh Hello Bike Viet Nam",
+    "salary": "9 - 11 triệu",
+    "location": "Hà Nội",
+    "status": "APPLIED_SUCCESS",
+    "applied_at": "2027-01-01T08:22:15.870592",
+    "proof": "/home/runner/work/job4fun/job4fun/vieclam24h/proofs/apply_proof_v24h_201031989.png"
   }
 ]
